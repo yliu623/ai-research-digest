@@ -1,0 +1,252 @@
+{
+ "date": "2026-11-29",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
+     "url": "https://arxiv.org/abs/2611.33050",
+     "fulltext": "https://arxiv.org/pdf/2611.33050",
+     "date": "2026-11-24",
+     "desc": "Using a French government chatbot arena and 4.4 million WildChat replies, the paper finds a replayed stored answer was 25.8 points less likely to win a blind vote than the same answer streamed, and slower replies made users less likely to continue. [arXiv cs.CL, submitted 2026-11-24]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today's paper asks a surprisingly practical question about AI chatbots: does the speed at which an answer shows up change how people judge it? This is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Right, and it matters because services can either stream a fresh answer word by word, or return a stored answer instantly from a cache. Providers make cost and latency decisions about this every day."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors use three natural sources of variation. The first is compar:IA, a French government chatbot arena where people vote blindly between two answers. For repeated prompts, a random draw decided whether the user got a freshly streamed answer or a stored earlier answer shown all at once."
+      },
+      {
+       "speaker": "B",
+       "text": "And the result is striking. Within the same prompt, a replayed stored answer lowered its chance of winning a decisive blind vote by about twenty-six percentage points. The very same text won fifty-seven percent of its decisive votes when streamed, but only twenty-nine percent when replayed."
+      },
+      {
+       "speaker": "A",
+       "text": "Voters even described the replayed answer as less complete, more superficial and more often incorrect, even though the words were identical."
+      },
+      {
+       "speaker": "B",
+       "text": "The second and third pieces look at slowness. In more than three hundred twenty thousand arena conversations, congestion at the provider slowed streamed answers. Slower answers earned no detectable net credit in the vote, but a slower first exchange made visitors less likely to ask a follow-up question."
+      },
+      {
+       "speaker": "A",
+       "text": "They saw the same thing in over four million ChatGPT replies from the WildChat data: replies slowed by congestion made users less likely to continue the conversation."
+      },
+      {
+       "speaker": "B",
+       "text": "So the caveat is that this is observational variation in real usage, and the abstract doesn't tell us about every control. But the takeaway is clear: delivery style sways blind preference votes, and waiting costs engagement, which matters for how AI services budget latency and how leaderboards rank models."
+      }
+     ]
+    },
+    {
+     "title": "Repricing by Replacement: Pricing Closed Language Models Against a Free Alternative",
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749822",
+     "fulltext": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749822",
+     "date": "2026-11-25",
+     "desc": "The paper prices closed language models against free open-weight alternatives and finds closed models cost about four times as much per task as comparably capable open-weight ones. [SSRN, posted 2026-11-25]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is a finance and economics working paper on SSRN, and we're working from the abstract only. It's about pricing closed language models against a free alternative."
+      },
+      {
+       "speaker": "B",
+       "text": "The title is Repricing by Replacement. The core idea is that when an open-weight model is available for free, the price of a closed, proprietary model has to be justified against it."
+      },
+      {
+       "speaker": "A",
+       "text": "The headline from the abstract is that closed models cost roughly four times as much per task as open-weight models of comparable capability."
+      },
+      {
+       "speaker": "B",
+       "text": "That's a big gap, and it suggests that either buyers are paying a premium for something beyond raw capability, or that prices should come down as people switch."
+      },
+      {
+       "speaker": "A",
+       "text": "As always with a short abstract, we can't judge how robust the comparison is across tasks or providers, or exactly how capability was matched. That's worth checking in the full paper before leaning on the number."
+      },
+      {
+       "speaker": "B",
+       "text": "Still, the framing is useful for anyone budgeting for AI. The relevant question becomes what you get for the extra cost, compared with a model you can run for free."
+      },
+      {
+       "speaker": "A",
+       "text": "The takeaway: open-weight competition puts real pressure on what closed AI vendors can charge, and this paper tries to put a number on it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "A Number Where a Question Should Be: What Language Models Do When a Fund's Documents Do Not State a Rule",
+     "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727340",
+     "fulltext": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7727340",
+     "date": "2026-11-24",
+     "desc": "The paper tests how language models respond when a fund's documents are silent on a rule, finding they often fill the gap with a figure without flagging that it is unstated. [SSRN, posted 2026-11-24]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Our second SSRN paper looks at how language models behave when a fund's documents don't actually state a rule. Again, this is based only on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "The title says it well: A Number Where a Question Should Be. The worry is that when the documents are silent, the model may still produce a confident answer."
+      },
+      {
+       "speaker": "A",
+       "text": "The abstract's finding is that models often fill those gaps with figures, without flagging that the source documents never stated the rule."
+      },
+      {
+       "speaker": "B",
+       "text": "For anyone using AI to read fund prospectuses or compliance documents, that's a risk, because an invented number looks just like a real one."
+      },
+      {
+       "speaker": "A",
+       "text": "We can't say from the abstract how often it happens, which models do it most, or how it varies with the kind of rule that's missing. The full paper would be needed for those details."
+      },
+      {
+       "speaker": "B",
+       "text": "The practical point is about evaluation. A good test of a financial AI isn't only whether it gets answers right, but whether it recognizes when there is no answer to be found in the documents."
+      },
+      {
+       "speaker": "A",
+       "text": "The takeaway: in finance, an AI that answers instead of saying the document doesn't say is a hazard worth testing for."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
+     "url": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
+     "fulltext": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
+     "date": "2026-11-28",
+     "desc": "NYT reports that the president's warm stance toward China's leader and Nvidia's chief executive has surprised China hawks in Washington, in a story tied to chip policy toward China. [NYT, published 2026-11-28]"
+    },
+    {
+     "title": "Don’t Buy the A.I. Bubble Talk. This Is How Markets Should Work.",
+     "url": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
+     "fulltext": "https://www.nytimes.com/2026/11/28/opinion/ai-boom-companies-investments-tech.html",
+     "date": "2026-11-28",
+     "desc": "An NYT opinion column argues that heavy investment in AI companies is how markets are supposed to allocate capital, pushing back on talk of an AI bubble. [NYT, published 2026-11-28]"
+    },
+    {
+     "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+     "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6",
+     "fulltext": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6",
+     "date": "2026-11-29",
+     "desc": "The WSJ says the AI trade has spread into other markets, through both its influence on the economy and its effect on how investors behave. [WSJ, published 2026-11-29]"
+    },
+    {
+     "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+     "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+     "fulltext": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+     "date": "2026-11-29",
+     "desc": "The WSJ reports that investors are pouring billions into AI drug discovery on hopes that stronger models will crack hard problems, but the messiness of biology is proving harder than expected. [WSJ, published 2026-11-29]"
+    },
+    {
+     "title": "AI disruption prompts US law firms to delay private equity deals",
+     "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+     "fulltext": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958",
+     "date": "2026-11-29",
+     "desc": "The FT reports that US law firms are delaying private equity deals as investors seek assurance that the firms will adapt to AI with new billing practices. [Financial Times, published 2026-11-29]"
+    },
+    {
+     "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
+     "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3",
+     "fulltext": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3",
+     "date": "2026-11-29",
+     "desc": "The FT says a jump in UK corporate spending on software and research, which has wrongfooted economists, is stoking hopes of an AI-driven productivity revival. [Financial Times, published 2026-11-29]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, I'm Alex, and this is the AI research digest for November twenty-ninth, twenty twenty-six. Today we have a couple of papers on how AI is priced and used, plus a busy news cycle about AI and markets."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. It's a lighter day for papers, but there's good material. Alex, where do you want to start?"
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a paper on arXiv about how fast chatbots answer. Researchers used a French government chatbot arena and found that when the very same answer was replayed from storage instead of streamed, it was about twenty-six percentage points less likely to win a blind vote."
+  },
+  {
+   "speaker": "B",
+   "text": "That's remarkable, because the text was identical. Voters called the replayed version more superficial and less complete. And in millions of everyday ChatGPT replies, slower answers made people less likely to keep chatting."
+  },
+  {
+   "speaker": "A",
+   "text": "Why does it matter? Because AI services decide every day how to cache, stream and budget latency, and leaderboards that rank models may be partly measuring delivery style."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, an SSRN paper called Repricing by Replacement. It compares closed language models with free open-weight ones and finds the closed models cost about four times as much per task for comparable capability."
+  },
+  {
+   "speaker": "A",
+   "text": "That puts real pressure on vendors. If a free alternative is nearly as good, the premium needs another justification."
+  },
+  {
+   "speaker": "B",
+   "text": "A second SSRN paper looks at what models do when a fund's documents don't state a rule. The finding is that they often fill the gap with a number and don't tell you it was never stated."
+  },
+  {
+   "speaker": "A",
+   "text": "Which in finance is a real hazard. A made-up figure looks just like a real one."
+  },
+  {
+   "speaker": "B",
+   "text": "On to the news. The Wall Street Journal says everything from gold to bonds to toothpaste has become an AI trade, as the AI boom shapes the economy and investor behavior."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also reports that billions are going into AI drug discovery, but biology is proving messier than investors hoped."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile a New York Times opinion column argues that heavy AI investment is exactly how markets should work, and that bubble talk is overdone."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times reports that US law firms are delaying private equity deals while investors look for assurance that the firms will adapt their billing to AI."
+  },
+  {
+   "speaker": "B",
+   "text": "And the FT also looks at a jump in UK corporate investment in software and research that has surprised economists and raised hopes of a productivity revival."
+  },
+  {
+   "speaker": "A",
+   "text": "The New York Times also has a story on how the president's warm stance toward China's leader and Nvidia's chief has surprised China hawks in Washington."
+  },
+  {
+   "speaker": "B",
+   "text": "That's all for today. You can find the full archive and audio on the digest website."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-11-28 (last run) → 2026-11-29. Few papers qualified: most arXiv, NBER and INFORMS candidates were not about AI applied to economics, finance or operations. The Washington Post and Bloomberg feeds returned nothing. News summaries are based on feed teasers; SSRN items rest on abstracts and Crossref creation dates. No newsletters were used."
+}
