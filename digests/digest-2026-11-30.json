@@ -1,0 +1,266 @@
+{
+ "date": "2026-11-30",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+     "url": "https://www.nber.org/papers/w36084",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36084/w36084.pdf",
+     "date": "2026-11-30",
+     "desc": "A large survey and randomized trial study how households use generative AI for macroeconomic advice. The AI mostly recommends cutting back spending and changes how inflation expectations translate into planned and actual spending, though it barely shifts uncertainty or understanding. [NBER w36084, issued 2026-11-30]"
+    },
+    {
+     "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+     "url": "https://www.nber.org/papers/w36083",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36083/w36083.pdf",
+     "date": "2026-11-30",
+     "desc": "A theory paper asks why AI advances haven't yet sped up aggregate productivity growth. It argues a stable balanced-growth regime can hide a coming phase transition once AI reaches a threshold for autonomous innovation, opening a much faster growth path. [NBER w36083, issued 2026-11-30]"
+    },
+    {
+     "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
+     "url": "https://www.nber.org/papers/w36078",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36078/w36078.pdf",
+     "date": "2026-11-30",
+     "desc": "Proposes prediction weights that show how much each training observation's outcome contributes to a prediction, derives them for common econometric and machine learning methods, and illustrates with film-industry and housing data. [NBER w36078, issued 2026-11-30]"
+    },
+    {
+     "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+     "url": "https://arxiv.org/abs/2611.37645",
+     "fulltext": "https://arxiv.org/pdf/2611.37645",
+     "date": "2026-11-27",
+     "desc": "Studies the first eleven weeks of Google's no-penalty opt-out from AI Overviews. More than 99.5% of sites were still cited after week one, and sites that block AI crawlers did not cut citations relative to others. [arXiv econ.GN, submitted 2026-11-27]"
+    },
+    {
+     "title": "The Value of Personalization in Large Language Model Responses",
+     "url": "https://arxiv.org/abs/2611.37536",
+     "fulltext": "https://arxiv.org/pdf/2611.37536",
+     "date": "2026-11-27",
+     "desc": "Estimates user preferences to evaluate LLM routing. A router using prompt plus user preferences reaches a 65% predicted win rate versus 54% for prompt alone, and does so with models with lower benchmark scores. [arXiv cs.AI, submitted 2026-11-27]"
+    },
+    {
+     "title": "Delegation and Oversight: The Design of AI Products",
+     "url": "https://arxiv.org/abs/2611.37517",
+     "fulltext": "https://arxiv.org/pdf/2611.37517",
+     "date": "2026-11-27",
+     "desc": "A theory model of how an AI provider designs and prices a product line for users who differ in readiness to delegate. Richer interfaces and more autonomy go to users with higher readiness. [arXiv econ.TH, submitted 2026-11-27]"
+    },
+    {
+     "title": "Quantifying Human-AI Synergy",
+     "url": "https://arxiv.org/abs/2611.36154",
+     "fulltext": "https://arxiv.org/pdf/2611.36154",
+     "date": "2026-11-26",
+     "desc": "A framework separates individual and collaborative ability. With 667 people and 396 questions, it finds synergy beyond adopting the AI's answers; in a second dataset of 1,621 people it finds gains only where the AI is right. [arXiv cs.AI, submitted 2026-11-26]"
+    },
+    {
+     "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+     "url": "https://arxiv.org/abs/2611.35740",
+     "fulltext": "https://arxiv.org/pdf/2611.35740",
+     "date": "2026-11-26",
+     "desc": "Proposes metering AI inference as price per kilobyte of compressed output and an expert institution grading models, arguing these two fixes let a commodity market for inference assemble itself. [arXiv econ.GN, submitted 2026-11-26]"
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2611.37390",
+     "fulltext": "https://arxiv.org/pdf/2611.37390",
+     "date": "2026-11-27",
+     "desc": "RoleCast trains LLM agents to imitate investor archetypes from 13F disclosures and aggregates their simulated demand into price forecasts through a closed-form equation. [arXiv cs.AI, submitted 2026-11-27]"
+    },
+    {
+     "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+     "url": "https://arxiv.org/abs/2611.37296",
+     "fulltext": "https://arxiv.org/pdf/2611.37296",
+     "date": "2026-11-27",
+     "desc": "Four open-weight LLMs read 15,600 10-K filings for debt covenants; a shared pipeline rule changes every model's output, so agreement among models doesn't certify accuracy. Counting exhibits shrinks measured covenant disclosure growth by about two fifths. [arXiv cs.CL, submitted 2026-11-27]"
+    },
+    {
+     "title": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+     "url": "https://arxiv.org/abs/2611.37293",
+     "fulltext": "https://arxiv.org/pdf/2611.37293",
+     "date": "2026-11-27",
+     "desc": "Using 15,600 10-Ks and four LLM configurations, shows that acceptance, section and label rules change measured shock incidence from 33.7% to 89.4% in one configuration. [arXiv cs.CL, submitted 2026-11-27]"
+    },
+    {
+     "title": "LLM Agent Performance on Obfuscated Financial Data",
+     "url": "https://arxiv.org/abs/2611.37177",
+     "fulltext": "https://arxiv.org/pdf/2611.37177",
+     "date": "2026-11-27",
+     "desc": "Evaluates LLM agents building prediction models and managing capital on obfuscated futures data; none beat the platform benchmark in controlled tests and a New York hackathon, and the LLM explained under half of run-to-run variation on 7 of 10 prompts. [arXiv cs.AI, submitted 2026-11-27]"
+    },
+    {
+     "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
+     "url": "https://arxiv.org/abs/2611.36371",
+     "fulltext": "https://arxiv.org/pdf/2611.36371",
+     "date": "2026-11-26",
+     "desc": "A vision paper proposing claim-level provenance for enterprise LLM outputs, linking each atomic claim to evidence or flagging it unsupported, with preliminary proof-of-concept results in a financial agentic system. [arXiv cs.AI, submitted 2026-11-26]"
+    },
+    {
+     "title": "Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting",
+     "url": "https://arxiv.org/abs/2611.35157",
+     "fulltext": "https://arxiv.org/pdf/2611.35157",
+     "date": "2026-11-25",
+     "desc": "Tests whether rolling multifractal regime features improve an attention LSTM for commodity return forecasting, compared with a baseline LSTM using Diebold-Mariano tests and surrogate shuffle tests. [arXiv q-fin.CP, submitted 2026-11-25]"
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+     "date": "2026-11-29",
+     "desc": "Reinstated Nvidia CEO Jensen Huang faces a more demanding audience in Congress after a warm welcome from employees. [Bloomberg, published 2026-11-29]"
+    },
+    {
+     "title": "Amazon's AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+     "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+     "fulltext": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+     "date": "2026-11-29",
+     "desc": "Amazon is gearing up to sell AI chips to other companies, but must persuade them its silicon is good enough. [Bloomberg, published 2026-11-29]"
+    },
+    {
+     "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+     "date": "2026-11-29",
+     "desc": "Emerging-market bonds have been unusually stable while the AI rout whipsaws global equity markets. [Bloomberg, published 2026-11-29]"
+    },
+    {
+     "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps",
+     "date": "2026-11-30",
+     "desc": "Amazon is launching AI-powered word processing and spreadsheet apps to compete directly with Microsoft's workplace offerings. [Bloomberg, published 2026-11-30]"
+    },
+    {
+     "title": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-backed-ai-chip-designer-mediatek-seeks-1-4-billion-loan",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-backed-ai-chip-designer-mediatek-seeks-1-4-billion-loan",
+     "date": "2026-11-30",
+     "desc": "MediaTek is reportedly in talks with banks for a syndicated loan of about NT$45 billion ($1.4 billion), according to people familiar. [Bloomberg, published 2026-11-30]"
+    },
+    {
+     "title": "UK Grids Plan Huge Spend as Data Centers, EVs Push Up Bills",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/uk-grids-plan-huge-spend-as-data-centers-evs-push-up-bills",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-11-30/uk-grids-plan-huge-spend-as-data-centers-evs-push-up-bills",
+     "date": "2026-11-30",
+     "desc": "UK electricity distribution grids plan to spend billions of pounds on upgrades as electrification and data-center growth raise demand and bills. [Bloomberg, published 2026-11-30]"
+    },
+    {
+     "title": "AI Stocks Look Cheap, but Skeptics Say It's a Mirage",
+     "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
+     "fulltext": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
+     "date": "2026-11-30",
+     "desc": "Many investors distrust the earnings forecasts that suggest AI stocks are cheap. [WSJ, published 2026-11-30]"
+    },
+    {
+     "title": "The Week That Will Show Washington's AI Party Is Over",
+     "url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32",
+     "fulltext": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32",
+     "date": "2026-11-30",
+     "desc": "Jensen Huang returns to Washington under congressional scrutiny and tighter regulation. [WSJ, published 2026-11-30]"
+    },
+    {
+     "title": "US tech stocks set to rise at end of bruising month",
+     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a",
+     "fulltext": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a",
+     "date": "2026-11-30",
+     "desc": "November has been volatile, with conviction in the AI trade under strain. [Financial Times, published 2026-11-30]"
+    },
+    {
+     "title": "Europe can beat US and China in industrial AI race, says EU envoy",
+     "url": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8",
+     "fulltext": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8",
+     "date": "2026-11-30",
+     "desc": "Siemens chair Jim Snabe argues Europe's manufacturing expertise is an advantage for practical industrial AI. [Financial Times, published 2026-11-30]"
+    },
+    {
+     "title": "U.S. should tighten access to AI chips if they're in 'bad hands,' Trump adviser says",
+     "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+     "fulltext": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+     "date": "2026-11-29",
+     "desc": "NEC director Kevin Hassett addressed the Nvidia situation, saying chip access should tighten if chips fall into bad hands. [Washington Post, published 2026-11-29]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the AI Research Digest for November thirtieth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: AI and household finances, growth theory, new finance papers, and a rattled AI trade."
+  },
+  {
+   "speaker": "A",
+   "text": "First, a new NBER paper tests what happens when households ask an AI assistant about inflation."
+  },
+  {
+   "speaker": "B",
+   "text": "The AI mostly told people to cut back on spending, and that changed how expectations turned into planned and actual spending."
+  },
+  {
+   "speaker": "A",
+   "text": "But uncertainty and understanding barely moved."
+  },
+  {
+   "speaker": "B",
+   "text": "Another NBER paper asks why AI hasn't yet lifted aggregate productivity growth, and argues stable growth could hide a coming phase transition once AI can innovate autonomously."
+  },
+  {
+   "speaker": "A",
+   "text": "Over on arXiv, a study found that when Google let websites opt out of AI Overviews without penalty, over ninety-nine and a half percent stayed in after the first week."
+  },
+  {
+   "speaker": "B",
+   "text": "In finance, one paper shows that agreement among several LLMs reading ten-K filings can hide shared errors, and another shows measured shock incidence can swing from about thirty-four to eighty-nine percent depending on extraction rules."
+  },
+  {
+   "speaker": "A",
+   "text": "A third tested LLM agents as traders; none beat the platform benchmark in controlled tests, and results varied hugely between runs."
+  },
+  {
+   "speaker": "B",
+   "text": "Turning to news, Bloomberg reports Jensen Huang faces a hostile Congress, while Amazon is preparing to sell its AI chips to others."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal says skeptics doubt that AI stocks are really cheap, and the Financial Times calls November a bruising month for the AI trade."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg also notes emerging-market bonds have held steady through the AI rout."
+  },
+  {
+   "speaker": "A",
+   "text": "And in the UK, grid operators plan big spending as data centers push up demand."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest for today."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening. Find the full archive on the web page linked in the email."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-11-29 (last run) → 2026-11-30. SSRN was not searched this run, and paper PDFs could not be read, so per-paper audio explainers were skipped. News items are summarized from feed teasers only. No forwarded newsletters were in the inbox."
+}

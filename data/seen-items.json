@@ -8483,5 +8483,130 @@
   "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3",
   "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
   "date_sent": "2026-11-29"
+ },
+ {
+  "url": "https://www.nber.org/papers/w36084",
+  "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.nber.org/papers/w36083",
+  "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.nber.org/papers/w36078",
+  "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37645",
+  "title": "Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37536",
+  "title": "The Value of Personalization in Large Language Model Responses",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37517",
+  "title": "Delegation and Oversight: The Design of AI Products",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.36154",
+  "title": "Quantifying Human-AI Synergy",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.35740",
+  "title": "The Graded Kilobyte: Assembling a Commodity Market for AI Inference",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37390",
+  "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37296",
+  "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37293",
+  "title": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.37177",
+  "title": "LLM Agent Performance on Obfuscated Financial Data",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.36371",
+  "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://arxiv.org/abs/2611.35157",
+  "title": "Multifractal Flexibly Detrended Fluctuation Analysis as Feature Engineering for Attention-Augmented LSTM Commodity Price Forecasting",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+  "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+  "title": "Amazon's AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+  "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/amazon-challenges-microsoft-with-document-spreadsheet-apps",
+  "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-backed-ai-chip-designer-mediatek-seeks-1-4-billion-loan",
+  "title": "Nvidia-Backed AI Chip Designer MediaTek Seeks $1.4 Billion Loan",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/uk-grids-plan-huge-spend-as-data-centers-evs-push-up-bills",
+  "title": "UK Grids Plan Huge Spend as Data Centers, EVs Push Up Bills",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0",
+  "title": "AI Stocks Look Cheap, but Skeptics Say It's a Mirage",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32",
+  "title": "The Week That Will Show Washington's AI Party Is Over",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a",
+  "title": "US tech stocks set to rise at end of bruising month",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8",
+  "title": "Europe can beat US and China in industrial AI race, says EU envoy",
+  "date_sent": "2026-11-30"
+ },
+ {
+  "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+  "title": "U.S. should tighten access to AI chips if they're in 'bad hands,' Trump adviser says",
+  "date_sent": "2026-11-30"
  }
 ]
