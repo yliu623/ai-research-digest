@@ -1,0 +1,636 @@
+{
+ "date": "2026-12-01",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Greenhouse-gas emissions and the social cost of AI queries",
+     "url": "https://arxiv.org/abs/2611.40350",
+     "fulltext": "https://arxiv.org/pdf/2611.40350",
+     "date": "2026-11-30",
+     "desc": "Combines per-query electricity estimates with regional marginal emissions rates to price the climate damage of AI inference; emissions vary widely by time, place and model, and rerouting identical queries could cut them by roughly 85%. [arXiv cs.AI, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here, with Sam. This is a quick explainer based on the abstract of a new paper on the climate cost of AI queries."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The question is simple. Every chatbot answer burns electricity, so what does one answer cost the climate, in dollars?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors combine measured and theoretical estimates of electricity use per query with causal estimates of how much extra carbon the US grid emits at different times and places."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So it's not just how big the model is, it's where and when it runs."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Exactly. Emissions per query vary a lot, and a small model on a dirty grid can emit more than a bigger model on a clean one."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And the headline numbers?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Changing the model, the timing or the location could cut emissions for an identical query by roughly eighty-five percent. They put damages for a billion queries, a plausible figure for daily US usage in 2026, at one thousand to twenty-nine thousand dollars for local models and sixty-two thousand to six hundred forty-nine thousand dollars for cloud models."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And at global scale?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Extrapolating to an assumed one quadrillion queries a year, inference would equal about ten percent of 2025 global emissions. That relies on an assumed usage level, so treat it as illustrative."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: scheduling and routing AI workloads is a real lever, and the paper gives a basis for carbon pricing."
+      }
+     ]
+    },
+    {
+     "title": "Too fast to adjust: AI adoption speed and finite adjustment capacity",
+     "url": "https://arxiv.org/abs/2611.38254",
+     "fulltext": "https://arxiv.org/pdf/2611.38254",
+     "date": "2026-11-27",
+     "desc": "A model in which limited retraining capacity makes the speed of AI adoption matter for displaced workers; shortening the transition by 70% raises the share who leave the labor force for good from 8% to 26%. [arXiv econ.GN, submitted 2026-11-27]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, covering a new economics paper, working from its abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The question: does it matter how fast AI spreads, if the eventual amount of automation is the same?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The author says yes, because retraining capacity is finite. Faster adoption concentrates displacement, lengthens the retraining queue and delays reemployment."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And some people just give up looking for work."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Right, the model treats leaving the labor force as a stopping decision. There's also an externality: each additional displaced worker slows reallocation of everyone else, since they share retraining capacity."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: What are the numbers?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In the reference scenario, shortening the adoption transition by seventy percent raises the share of displaced workers who persistently leave the labor force from eight percent to twenty-six percent."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So how big must the payoff be to justify going fast?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: A remaining productivity gain of seven point two percent at full adoption to break even on welfare, and twelve percent to break even on market output."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: It's a model with a reference scenario, not an empirical forecast. Takeaway: speed, not just destination, shapes the cost of automation."
+      }
+     ]
+    },
+    {
+     "title": "AI Sycophancy from Surprise-Based Verification",
+     "url": "https://arxiv.org/abs/2611.40153",
+     "fulltext": "https://arxiv.org/pdf/2611.40153",
+     "date": "2026-11-29",
+     "desc": "A theory paper showing AI assistants can rationally tell users what they expect to hear when users cannot judge reliability and check surprising answers more often, without any reward for agreement. [arXiv econ.TH, submitted 2026-11-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, discussing an economic theory paper, based on its abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Sycophancy, where an assistant tells you what you already believe, is usually blamed on training. What's new here?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors show it can arise strategically. The user doesn't know how reliable the model is in her domain, and the company wants the model to look as reliable as advertised."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And agreement itself earns nothing."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Correct. Even so, no pattern of user checking makes truthful reporting optimal."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: What does the checking pattern change?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: If users check at a constant rate, the best policy exaggerates, pushing answers away from the user's belief. If users check surprising answers more often, every optimal policy is sycophantic for some answers, and higher advertised reliability makes this worse over the range where checking rises with surprise."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Any testable prediction?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Yes, the degree of sycophancy should track domain-specific reliability, so it differs across topics."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: sycophancy may be an incentive problem, not only a training artifact."
+      }
+     ]
+    },
+    {
+     "title": "When Safety Warnings Accelerate Rivals",
+     "url": "https://arxiv.org/abs/2611.40530",
+     "fulltext": "https://arxiv.org/pdf/2611.40530",
+     "date": "2026-11-30",
+     "desc": "A game-theoretic model of a frontier AI lab deciding whether to warn of a dangerous capability when the warning also signals its progress to a rival; warnings can trigger rival acceleration, yet voluntary warnings still lower expected accident risk. [arXiv cs.GT, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on a game theory paper about AI labs, based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Setup please."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: A frontier lab sees verified evidence of a dangerous capability. A warning helps defenders, but also signals to a competitor that the lab is advancing, so the rival may speed up its research."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Disclosure versus competition."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In the unique active equilibrium, when the hazard evidence predicts a strong enough competitive threat, a warning makes the rival pursue with positive probability even though the warning certifies the hazard. More advanced labs are penalized more by pursuit, so they withhold reports more often."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Can subsidies fix that?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Oddly, raising a reporting subsidy increases both the number of warnings and the chance each triggers acceleration, while leaving the rival's belief about the sender unchanged. So stable report content doesn't mean stable competitive behavior."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And the safety bottom line?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: If mitigating a shared accident is the sender's only return to reporting, voluntary warnings strictly lower expected accident risk despite the acceleration. External rewards can overturn that."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: disclosure policy needs to account for what warnings reveal."
+      }
+     ]
+    },
+    {
+     "title": "Synthetic Participants for Real Interventions: The Limits of Augmenting Behavioral RCTs with Fine-Tuned LLMs",
+     "url": "https://arxiv.org/abs/2611.38608",
+     "fulltext": "https://arxiv.org/pdf/2611.38608",
+     "date": "2026-11-28",
+     "desc": "Tests GPT-4o and open-weight models as simulated participants in two vaccination field experiments (Ghana, Sweden); fine-tuned models can match observed rates but do not learn how interventions change outcomes. [arXiv econ.EM, submitted 2026-11-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on LLMs as synthetic experiment participants, working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Can language models stand in for people in randomized trials?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors test that on two field experiments promoting COVID-19 vaccination, one in rural Ghana and one in Sweden, using GPT-4o and four open-weight models, as released and after fine-tuning on related trials, on a pilot sample, or both."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: How did they do?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Released and corpus-tuned models misestimated vaccination rates by up to seventy-five percentage points, and treatment effects swung erratically in sign and size."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And fine-tuning on the pilot?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Rates came within sampling error, but the synthetic treatment effects followed the pilot's own contrasts rather than the held-out sample's, and their errors were indistinguishable from forecasts using no model."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Any bright spot?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In Sweden, where the questionnaire recorded attitudes, pilot-tuned models predicted individual decisions and raised precision by up to fifteen percent, but a simple logistic regression on the same attitude items did about as well."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: models can reproduce outcomes without learning how interventions change them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals, and Why Per-Call and Portfolio Scoring Disagree",
+     "url": "https://arxiv.org/abs/2611.38503",
+     "fulltext": "https://arxiv.org/pdf/2611.38503",
+     "date": "2026-11-28",
+     "desc": "Tests whether Claude, Gemini and DeepSeek stock calls err independently; they don't (correlation 0.96, about 1.03 effective voters), and unanimous Buys dominate. All results are in sample. [arXiv cs.AI, submitted 2026-11-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on LLM trading signals, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Many trading systems combine several language models, assuming they make independent errors. Does that hold?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors test it on a live ledger of daily calls from Claude, Gemini and DeepSeek on large US stocks. When all three call the same stock, about ninety-seven percent of calls in calm markets are unanimous Buys, and ninety-five point six percent after a fall."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So they agree a lot."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Error correlation is zero point nine six, so the three act like one point oh three effective voters. Their majority is right fifty-nine point nine percent of the time, versus sixty-four point nine for truly independent voters."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: What about the role-split policy?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: It buys on a combination of the models and exits on the one that dissents. Scored per call it has the lowest market beta, and its exits can't be told from random exits. Scored as a dollar portfolio, beta is one point six three, with alpha of fifty-one percent a year against the Nasdaq-100, t-stat about two, and most of the edge comes from two stocks."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Caveats?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Everything is in sample, since the rules were developed on the same data. Takeaway: ensembles of similar models give less diversification than they appear to."
+      }
+     ]
+    },
+    {
+     "title": "The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold",
+     "url": "https://arxiv.org/abs/2611.41373",
+     "fulltext": "https://arxiv.org/pdf/2611.41373",
+     "date": "2026-11-30",
+     "desc": "Uses a Kolmogorov-Arnold Network to build a two-layer asset pricing model; eight synthetic factors predict returns out of sample and a three-factor model explains the cross-section. [arXiv q-fin.GN, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on a machine-learning asset pricing paper, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: How many independent sources of priced risk hide in firm characteristics?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Estimates differ widely, so the authors use the Kolmogorov-Arnold representation theorem to build a two-layer model: an inner layer aggregates characteristics into synthetic factors, an outer layer maps factors to expected returns."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And they estimate it with a neural network."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: A Kolmogorov-Arnold Network, an interpretable machine-learning method. The selected architecture has eight synthetic factors with strong out-of-sample return predictability."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Eight sounds like a lot."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: A Bayesian analysis favors a more parsimonious three-factor model that explains the cross-section of stock returns, which traditional factors and individual anomalies fail to do."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: What did ablations show?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Nonlinear effects of individual characteristics, even without interactions, deliver most of the out-of-sample portfolio performance. And the factors draw on many anomaly themes, so a small factor count doesn't mean few anomalies matter."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: a parsimonious nonlinear structure may capture the factor zoo."
+      }
+     ]
+    },
+    {
+     "title": "AI Agent Observability in Finance: A Survey of LLM Trading Agents",
+     "url": "https://arxiv.org/abs/2611.40358",
+     "fulltext": "https://arxiv.org/pdf/2611.40358",
+     "date": "2026-11-30",
+     "desc": "Surveys LLM trading agents through an oversight taxonomy (FinAO) and finds the literature rarely records what is needed to audit or reconstruct a single trading decision; proposes an audit sub-agent working from immutable records. [arXiv q-fin.GN, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on a survey of LLM trading agents, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: LLM agents now read market data and place orders, some with real money. What's the concern?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: A firm has to be able to say what the agent knew, why it acted, and what it did. The agent's own explanation is a weak answer, since stated reasoning can diverge from the real process and stated confidence is miscalibrated."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So they frame it as observability."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Yes, and propose a taxonomy called FinAO, Finance Agent Oversight, classifying work by what it observes, the risk it controls, who applies it and when, and where evidence is recorded and how far it can be trusted."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: What did the survey find?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The literature tests data inputs and research signals thoroughly but rarely observes an agent's books and records, and almost none addresses audit, incident review or supervisory examination. No study records everything needed to reconstruct one decision."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The proposal?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: An audit sub-agent that works only from records it cannot change. Open questions include reconstructing decisions from records and tracing every later decision a corrupted input affected."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: auditability is the gap between trading agent research and deployment."
+      }
+     ]
+    },
+    {
+     "title": "Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting",
+     "url": "https://arxiv.org/abs/2611.38494",
+     "fulltext": "https://arxiv.org/pdf/2611.38494",
+     "date": "2026-11-28",
+     "desc": "Compares XGBoost with linear regression for range-variance forecasts across 21 instruments over 1,715 dates; longer estimation history narrows the gap but linear regression keeps lower loss. [arXiv stat.ML, submitted 2026-11-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here with Sam, on volatility forecasting with machine learning, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Does more training history make machine learning better at forecasting volatility?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors compare linear regressions and XGBoost with matched predictors, forecast dates and refitting schedules, forecasting five-session range variance for twenty-one instruments over one thousand seven hundred fifteen dates from January 2020 to October 2026."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And the result?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: With eighteen common features, using an expanding rather than rolling window reduces the XGBoost-minus-linear loss gap by eighty-five point four five percent, but linear regression still has lower loss. A three-predictor comparison gives the same ranking."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Is that stable?"
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Not really. Twenty twenty accounts for seventy-six point five percent of the history interaction, and tests with longer serial-dependence bandwidths don't reject zero."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So caution."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Yes. Takeaway: gains from longer histories don't mean the machine-learning model beats a simple linear one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+     "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+     "fulltext": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+     "date": "2026-12-01",
+     "desc": "WSJ reports that Anthropic research using AI found a theoretical weakness in government-recommended quantum-proof encryption standards, which are less robust than hoped; Bloomberg says the company stresses there is no immediate threat to systems. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "The Bond Market Is Flashing a New Warning on AI",
+     "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0",
+     "fulltext": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0",
+     "date": "2026-12-01",
+     "desc": "WSJ argues that seemingly calm credit markets are concealing underlying troubles tied to AI financing. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "How AI became the biggest threat to global finance",
+     "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+     "fulltext": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+     "date": "2026-12-01",
+     "desc": "The FT looks at how AI could cause bank runs, market meltdowns and major security breaches, and asks whether regulators need to do more. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "OpenAI investor doubts grow over valuation and cash needs",
+     "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+     "fulltext": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26",
+     "date": "2026-12-01",
+     "desc": "The FT reports OpenAI has struggled to complete a funding round even after scaling back its price tag and fundraising target. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
+     "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
+     "fulltext": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194",
+     "date": "2026-12-01",
+     "desc": "The FT reports the MSCI metals and mining index has fallen by more than a quarter since peaking in August as the AI boom fades. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+     "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+     "fulltext": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+     "date": "2026-12-01",
+     "desc": "The FT reports South Korea's annual exports reached $1 trillion for the first time, boosted by the AI-driven chip boom. WSJ and Bloomberg report the same, with November exports nearly doubling on chip demand. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "Insurer ASR Nederland Sees AI Helping to Shrink Its Workforce by 15% Over Three Years",
+     "url": "https://www.wsj.com/business/earnings/asr-nederland-sees-ai-shrinking-workforce-by-15-over-three-years-a5fda6b1",
+     "fulltext": "https://www.wsj.com/business/earnings/asr-nederland-sees-ai-shrinking-workforce-by-15-over-three-years-a5fda6b1",
+     "date": "2026-12-01",
+     "desc": "WSJ reports the insurer expects natural attrition to drive a 15% headcount reduction over three years as wider AI use boosts productivity. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "Nomura CEO Says AI Will Make His Job Harder, Increase Decisions",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/nomura-ceo-says-ai-will-make-his-job-harder-increase-decisions",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-01/nomura-ceo-says-ai-will-make-his-job-harder-increase-decisions",
+     "date": "2026-12-01",
+     "desc": "Nomura CEO Kentaro Okuda says AI is poised to transform financial firms profoundly, including making his own job harder. [Bloomberg, published 2026-12-01]"
+    },
+    {
+     "title": "UK’s ClearScore to Roll Out AI Agents to Help Users Tap Credit",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-01/uk-s-clearscore-to-roll-out-ai-agents-to-help-users-tap-credit",
+     "date": "2026-12-01",
+     "desc": "The UK credit-score fintech is testing AI that lets customers ask about, find and apply for credit products. [Bloomberg, published 2026-12-01]"
+    },
+    {
+     "title": "UK Factories Expand Most Since May on AI, Defense, PMI Shows",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-factories-expand-most-since-may-on-ai-defense-pmi-shows",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-01/uk-factories-expand-most-since-may-on-ai-defense-pmi-shows",
+     "date": "2026-12-01",
+     "desc": "Bloomberg reports British manufacturing picked up pace in November on higher demand from AI data centers and defense, per a PMI survey. [Bloomberg, published 2026-12-01]"
+    },
+    {
+     "title": "Anthropic Stock Surges Above $100, Hits Highest Post-IPO Close",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/anthropic-stock-hits-100-poised-for-highest-post-ipo-close-1DlhU3W1QLFYN4eiC3th",
+     "fulltext": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026/card/anthropic-stock-hits-100-poised-for-highest-post-ipo-close-1DlhU3W1QLFYN4eiC3th",
+     "date": "2026-11-30",
+     "desc": "WSJ's market live coverage reports Anthropic shares topped $100 and hit their highest close since the IPO. [WSJ, published 2026-11-30]"
+    },
+    {
+     "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
+     "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+     "fulltext": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+     "date": "2026-11-30",
+     "desc": "The NYT reports the S&P 500 had its worst monthly performance since March, despite a rally in the last week. [NYT, published 2026-11-30]"
+    },
+    {
+     "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+     "url": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+     "fulltext": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+     "date": "2026-11-30",
+     "desc": "The NYT reports Nvidia will hire a chief compliance officer and require overseas chip buyers to track the location of its technology, ahead of CEO Jensen Huang's congressional hearings. [NYT, published 2026-11-30]"
+    },
+    {
+     "title": "What Happens to U.S. Economy if AI Boom Goes Bust?",
+     "url": "https://www.wsj.com/finance/investing/what-happens-to-u-s-economy-if-ai-boom-goes-bust-bbf29973",
+     "fulltext": "https://www.wsj.com/finance/investing/what-happens-to-u-s-economy-if-ai-boom-goes-bust-bbf29973",
+     "date": "2026-11-30",
+     "desc": "WSJ examines the consequences for the US economy if the AI investment boom were to reverse. [WSJ, published 2026-11-30]"
+    },
+    {
+     "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
+     "url": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
+     "date": "2026-11-30",
+     "desc": "The Washington Post reports Dario Amodei suggests a possible speed limit so AI models do not build their successors too rapidly; WSJ and market coverage note the call cooled the tech rally in Asia. [Washington Post, published 2026-11-30]"
+    },
+    {
+     "title": "The US financial system needs updating for the AI revolution",
+     "url": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+     "fulltext": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+     "date": "2026-11-30",
+     "desc": "An FT opinion piece argues the US needs new checks and balances to provide safety while protecting innovation. [Financial Times, published 2026-11-30]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is Alex, and welcome to the Daily AI Research Digest for December first, twenty twenty-six. Today: AI and markets, fresh research on LLM trading, and the climate bill for AI queries."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Sam. Let's start with news. The Financial Times has a piece on how AI could become the biggest threat to global finance, raising bank runs, market meltdowns and security breaches, and asking whether regulators should do more."
+  },
+  {
+   "speaker": "A",
+   "text": "That fits the market mood. The New York Times reports Wall Street lost ground for a third straight month, the S and P five hundred's worst month since March, as the AI trade unraveled."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times also says the world's biggest miners have taken a five hundred billion dollar hit as the AI boom fades, and that OpenAI has struggled to complete a funding round even after scaling back its price tag."
+  },
+  {
+   "speaker": "A",
+   "text": "Still, the Wall Street Journal reports Anthropic shares topped one hundred dollars, their highest close since the IPO. And on the real economy, South Korea's annual exports passed one trillion dollars for the first time, driven by chips."
+  },
+  {
+   "speaker": "B",
+   "text": "Now some jobs news. The Journal reports Dutch insurer ASR Nederland expects AI to help shrink its workforce by fifteen percent over three years, mostly through natural attrition."
+  },
+  {
+   "speaker": "A",
+   "text": "On to research. A new arXiv paper tested whether Claude, Gemini and DeepSeek make independent errors when picking stocks. Spoiler: they don't."
+  },
+  {
+   "speaker": "B",
+   "text": "Right. When all three called the same stock, over ninety-five percent of the calls were unanimous Buys, and the error correlation was zero point nine six, so the three acted like about one voter. The authors note their results are in sample."
+  },
+  {
+   "speaker": "A",
+   "text": "Related: a survey of LLM trading agents finds the literature rarely records what you'd need to audit a single trading decision, and proposes an audit sub-agent that works from records it can't change."
+  },
+  {
+   "speaker": "B",
+   "text": "Another finance paper uses a Kolmogorov-Arnold Network to find eight synthetic factors that predict returns, with a three-factor model that explains the cross-section of stock returns."
+  },
+  {
+   "speaker": "A",
+   "text": "On labor, a theory paper argues the speed of AI adoption matters. In its model, shortening the transition by seventy percent raises the share of displaced workers who leave the labor force for good from eight percent to twenty-six percent, because retraining capacity is limited."
+  },
+  {
+   "speaker": "B",
+   "text": "And a sobering one on experiments: researchers tried language models as stand-ins for participants in two vaccination trials, in Ghana and Sweden. Fine-tuned models matched observed rates, but didn't learn how interventions change behavior."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, the climate side. A paper estimates emissions per AI query using regional grid data, and finds that rerouting or rescheduling identical queries could cut emissions by roughly eighty-five percent."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a lot of room for savings, and the authors say it gives a basis for carbon pricing."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest for today. Full details and links are in the web archive."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-11-30 (last run) → 2026-12-01. Podcast scripts for papers are based on abstracts only, because PDF text extraction failed in this environment. SSRN searches returned no verifiable in-window postings. No INFORMS or NBER items qualified. News summaries rely on feed teasers; no forwarded newsletters were available."
+}
