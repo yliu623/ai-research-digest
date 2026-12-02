@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-02",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "US Economy to Grow at Solid, But Slower Pace in 2027 as AI Boom Fades",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-economy-to-grow-at-solid-but-slower-pace-in-2027-as-ai-boom-fades",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-02/us-economy-to-grow-at-solid-but-slower-pace-in-2027-as-ai-boom-fades",
+     "date": "2026-12-02",
+     "desc": "Year-end forecasts from top Wall Street firms see US growth staying solid but slowing in 2027 as AI-related business investment moves past its peak. [Bloomberg, published 2026-12-02]"
+    },
+    {
+     "title": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/finma-flags-autonomous-ai-as-new-risk-to-swiss-finance",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-02/finma-flags-autonomous-ai-as-new-risk-to-swiss-finance",
+     "date": "2026-12-02",
+     "desc": "Switzerland's financial regulator Finma warned that autonomous AI agents create risks across the industry and said institutions need stronger governance, authorization management and monitoring of these tools. [Bloomberg, published 2026-12-02]"
+    },
+    {
+     "title": "Pine Labs Shifts Hiring to Younger Staff as AI Reshapes Arena",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/pine-labs-shifts-hiring-to-younger-staff-as-ai-reshapes-arena",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-02/pine-labs-shifts-hiring-to-younger-staff-as-ai-reshapes-arena",
+     "date": "2026-12-02",
+     "desc": "Indian fintech Pine Labs is shifting hiring toward younger engineers, betting they can get more out of AI tools for software development than senior colleagues. [Bloomberg, published 2026-12-02]"
+    },
+    {
+     "title": "AI makes Black Friday an even darker moment for retailers",
+     "url": "https://www.ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b",
+     "fulltext": "https://www.ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b",
+     "date": "2026-12-02",
+     "desc": "The FT argues that discount-hunting AI shopping agents could make the Black Friday spending season more painful for retailers. [Financial Times, published 2026-12-02]"
+    },
+    {
+     "title": "US Construction Spending on Data Centers Eclipses $100 Billion",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-01/us-construction-spending-on-data-centers-eclipses-100-billion",
+     "date": "2026-12-01",
+     "desc": "Annualized monthly US construction spending on data centers topped $100 billion for the first time in October, underscoring how much the AI investment boom is driving growth. [Bloomberg, published 2026-12-01]"
+    },
+    {
+     "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+     "url": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+     "fulltext": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+     "date": "2026-12-01",
+     "desc": "New data show AI shopping agents bought only about $20 million of goods for their owners during the busiest shopping week of the year, suggesting little adoption so far. [NYT, published 2026-12-01]"
+    },
+    {
+     "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
+     "url": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+     "fulltext": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
+     "date": "2026-12-01",
+     "desc": "After Anthropic's CEO called for tougher government guardrails on the AI industry, investors still piled into the company's shares, a sign Wall Street is not much worried by calls to slow AI. [NYT, published 2026-12-01]"
+    },
+    {
+     "title": "BlackRock turns bullish on US stocks following tech sell-off",
+     "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda",
+     "fulltext": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda",
+     "date": "2026-12-01",
+     "desc": "BlackRock turned bullish on US stocks after the recent tech sell-off, having downgraded its view in October, saying broader AI adoption has improved the appeal of equities. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "OpenAI’s high-stakes fundraising",
+     "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18",
+     "fulltext": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18",
+     "date": "2026-12-01",
+     "desc": "Investors in OpenAI are increasingly concerned about its valuation and its ability to keep raising cash, according to the FT. [Financial Times, published 2026-12-01]"
+    },
+    {
+     "title": "Why Companies Are Racing to Build Smaller, Custom AI",
+     "url": "https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708",
+     "fulltext": "https://www.wsj.com/cio-journal/why-companies-are-racing-to-build-smaller-custom-ai-9fd49708",
+     "date": "2026-12-01",
+     "desc": "Businesses are relying less on large frontier models and moving to cheaper open models that can be tailored to their needs. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "Amazon’s New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+     "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+     "fulltext": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+     "date": "2026-12-01",
+     "desc": "Under AI chief Peter DeSantis, Amazon is building an AI strategy around open-weight models and its own chips designed to run them. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+     "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46",
+     "fulltext": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46",
+     "date": "2026-12-01",
+     "desc": "South Korea's exports passed $1 trillion for the first time this year, driven by strong demand for chips used in AI. [WSJ, published 2026-12-01]"
+    },
+    {
+     "title": "Youngsters are AI-proofing their future careers",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+     "fulltext": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+     "date": "2026-12-01",
+     "desc": "Young people are changing what they study to make their careers resistant to AI, even before the technology disrupts the jobs market. [The Economist, published 2026-12-01]"
+    },
+    {
+     "title": "America’s new chip controls will hit China’s AI industry hard",
+     "url": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+     "fulltext": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+     "date": "2026-12-01",
+     "desc": "The Economist says America's new chip export controls will hit China's AI industry hard, though it expects the effect to be temporary. [The Economist, published 2026-12-01]"
+    }
+   ]
+  }
+ ],
+ "footnote": "Window: 2026-12-01 (last run) → 2026-12-02. arXiv (econ and q-fin) could not be reached this run (HTTP 403). No NBER or SSRN items with verified in-window dates, and no INFORMS items about AI, qualified. News summaries rely on feed teasers; no forwarded newsletters were available.",
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the AI research digest for December second. Today is a news-heavy edition, so we are looking at how the AI boom is showing up in the economy and in markets."
+  },
+  {
+   "speaker": "B",
+   "text": "And the headline number comes from Bloomberg. Monthly US construction spending on data centers went above one hundred billion dollars on an annualized basis for the first time in October."
+  },
+  {
+   "speaker": "A",
+   "text": "That is a striking figure. And it connects to another Bloomberg story. Top Wall Street firms' year-end forecasts see the US economy growing solidly but more slowly in 2027, as AI-related business investment moves past its peak."
+  },
+  {
+   "speaker": "B",
+   "text": "So the investment boom has been propping up growth, and the worry is what happens when it levels off. Meanwhile the Wall Street Journal reports South Korea's exports topped one trillion dollars for the first time, driven by demand for AI chips."
+  },
+  {
+   "speaker": "A",
+   "text": "On the markets side, the Financial Times says BlackRock turned bullish on US stocks after the tech sell-off, arguing broader AI adoption makes equities more appealing. It had downgraded its view in October."
+  },
+  {
+   "speaker": "B",
+   "text": "But the FT also reports that OpenAI's investors are increasingly concerned about its valuation and its ability to keep raising cash. And the New York Times notes that investors still piled into Anthropic's shares even after its chief executive called for tougher government guardrails."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to how people and companies are actually using AI. The Journal says businesses are moving away from big frontier models toward cheaper, open models they can tailor, and that Amazon is building its strategy around open-weight models and chips made to run them."
+  },
+  {
+   "speaker": "B",
+   "text": "On shopping, the New York Times reports AI agents bought only about twenty million dollars of goods over the busiest shopping week of the year. Hardly anyone used them. Yet the FT argues discount-hunting agents could still make Black Friday harder on retailers over time."
+  },
+  {
+   "speaker": "A",
+   "text": "On work, The Economist says young people are changing what they study to make their careers AI-proof, even before the jobs market is disrupted. And Bloomberg reports fintech firm Pine Labs is shifting hiring toward younger engineers, betting they will get more out of AI tools."
+  },
+  {
+   "speaker": "B",
+   "text": "One more for finance watchers: Switzerland's regulator Finma warned that autonomous AI agents create new risks across the financial industry, and said firms need better governance, authorization management and monitoring."
+  },
+  {
+   "speaker": "A",
+   "text": "And on chips, The Economist says America's new export controls will hit China's AI industry hard, though the effect should be temporary."
+  },
+  {
+   "speaker": "B",
+   "text": "That is the digest for today. Find the full list of items and links in the web archive, and we will be back with the next edition."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and see you next time."
+  }
+ ]
+}
