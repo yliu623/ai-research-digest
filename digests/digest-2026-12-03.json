@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-03",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier",
+     "url": "https://arxiv.org/abs/2612.00902",
+     "fulltext": "https://arxiv.org/pdf/2612.00902",
+     "date": "2026-12-01",
+     "desc": "Builds daily capability ladders from Artificial Analysis leaderboard captures (2024–2026) and links them to OpenRouter token shares, LMArena ratings and Ramp adoption data; finds frontier leads are small and short-lived (about six weeks of trend progress) and that first place earns no clear extra demand premium. [arXiv econ.GN, submitted 2026-12-01]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper asks whether being the best AI model is actually worth anything. This one is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Right, so how do they measure it?"
+      },
+      {
+       "speaker": "A",
+       "text": "They build daily capability rankings from archived leaderboard snapshots between 2024 and 2026, and link them to OpenRouter token shares, LMArena ratings and Ramp business adoption data."
+      },
+      {
+       "speaker": "B",
+       "text": "And the headline?"
+      },
+      {
+       "speaker": "A",
+       "text": "Leads are small and short lived. A typical advance is worth about six weeks of trend progress, and the leading lab changes roughly five times a year."
+      },
+      {
+       "speaker": "B",
+       "text": "Does first place bring extra customers?"
+      },
+      {
+       "speaker": "A",
+       "text": "A lab's share rises as its best model nears the frontier, but there's no additional premium for being first. The tightest designs rule out a premium above roughly a quarter, though not a modest one."
+      },
+      {
+       "speaker": "B",
+       "text": "Do labs rush releases when they lose the lead?"
+      },
+      {
+       "speaker": "A",
+       "text": "No, they don't bring public releases forward in the following four months."
+      },
+      {
+       "speaker": "B",
+       "text": "So the takeaway is that demand responds smoothly to quality, leaving little room for an escape-competition motive."
+      }
+     ]
+    },
+    {
+     "title": "Artificial Intelligence, Screening, and the Promotion Pipeline",
+     "url": "https://arxiv.org/abs/2612.01082",
+     "fulltext": "https://arxiv.org/pdf/2612.01082",
+     "date": "2026-12-01",
+     "desc": "Models a two-tier firm in which generative AI lifts junior productivity but makes junior performance a weaker signal of talent; AI raises firm value only if the productivity gain outweighs worse manager selection, and short-run profit gains can mask long-run losses. [arXiv econ.TH, submitted 2026-12-01]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Junior jobs both produce output and reveal who should be promoted. This episode works from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "And generative AI scrambles that?"
+      },
+      {
+       "speaker": "A",
+       "text": "Yes. It raises junior productivity, more for less able workers, so performance says less about talent."
+      },
+      {
+       "speaker": "B",
+       "text": "What does the model conclude?"
+      },
+      {
+       "speaker": "A",
+       "text": "AI raises firm value only if the productivity gain exceeds the cost of selecting managers less well, so a firm may want AI to do part of the job but not all of it."
+      },
+      {
+       "speaker": "B",
+       "text": "What about the shape of the hierarchy?"
+      },
+      {
+       "speaker": "A",
+       "text": "In process-driven organizations AI calls for a more bottom-heavy structure. In talent-driven ones it's bottom-heavy at low use but top-heavy at high use."
+      },
+      {
+       "speaker": "B",
+       "text": "Any warning about timing?"
+      },
+      {
+       "speaker": "A",
+       "text": "Short-run effects can mislead. Profit rises with AI use even when it falls in the long run, and AI also weakens workers' incentives to invest in their own skills."
+      },
+      {
+       "speaker": "B",
+       "text": "So judge AI adoption over the long run."
+      },
+      {
+       "speaker": "A",
+       "text": "That matters for junior hiring, performance assessment and how firms design their hierarchies, according to the authors."
+      }
+     ]
+    },
+    {
+     "title": "Multilingual Content Production with AI Assistance",
+     "url": "https://arxiv.org/abs/2612.03978",
+     "fulltext": "https://arxiv.org/pdf/2612.03978",
+     "date": "2026-12-02",
+     "desc": "Uses multilingual embeddings and LLMs to compare AI-assisted and independently written Wikipedia articles in ten languages; assisted articles carry about 27% more information from English but add about half as much beyond it, shrinking the pairwise knowledge stock by about 9%. [arXiv cs.CL, submitted 2026-12-02]"
+    },
+    {
+     "title": "Not Worth the Effort: Generative AI and Effort Opacity in Collaborative Work",
+     "url": "https://arxiv.org/abs/2612.00544",
+     "fulltext": "https://arxiv.org/pdf/2612.00544",
+     "date": "2026-11-30",
+     "desc": "Argues AI hides the traces of creator effort so reviewers reciprocate less; on top GitHub projects AI-assisted code gets 25% less detailed feedback and is 30 percentage points more likely to be rejected, and a pre-registered study shows making effort visible restores review priority. [arXiv cs.AI, submitted 2026-11-30]"
+    },
+    {
+     "title": "Reconstructing firm-level production networks through cross-country transfer learning",
+     "url": "https://arxiv.org/abs/2612.01820",
+     "fulltext": "https://arxiv.org/pdf/2612.01820",
+     "date": "2026-12-01",
+     "desc": "A machine-learning model trained on one country's firm network, using only sector, sales and location, reconstructs another's; validated on Ecuador's VAT network and Japan's survey network, and scaled to a VAT-like Japan network. [arXiv econ.GN, submitted 2026-12-01]"
+    },
+    {
+     "title": "Forecast Information: A Practitioner's Guide to Incorporating AI Predictions Into Empirical Measurement",
+     "url": "https://arxiv.org/abs/2612.02894",
+     "fulltext": "https://arxiv.org/pdf/2612.02894",
+     "date": "2026-12-01",
+     "desc": "Develops a framework for using agentic-AI forecasts to augment A/B tests, applied to over 1,500 Amazon product changes; forecasts from a stronger model with in-context examples match increasing each test's sample size by 37–38%. [arXiv econ.EM, submitted 2026-12-01]"
+    },
+    {
+     "title": "Design-Based Inference with AI Predictions",
+     "url": "https://arxiv.org/abs/2611.39336",
+     "fulltext": "https://arxiv.org/pdf/2611.39336",
+     "date": "2026-11-29",
+     "desc": "Extends prediction-powered inference to treatment effects when labels are scarce; on the OpenResearch Unconditional Income Study, stacking few-shot and AI-generated features cuts variance 15.3–45.6% versus labeled-only estimation. [arXiv econ.EM, submitted 2026-11-29]"
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Valid Inference with AI-Generated Covariates in Clustered Business Panels",
+     "url": "https://arxiv.org/abs/2612.02996",
+     "fulltext": "https://arxiv.org/pdf/2612.02996",
+     "date": "2026-12-02",
+     "desc": "Simulation study (149 configurations) of when human-label rectifiers keep language-model covariates valid in firm panels; informative validation biases unweighted rectifiers (+0.097), and inverse-probability weighting removes it. [arXiv cs.LG, submitted 2026-12-02]"
+    },
+    {
+     "title": "Scaling Past Memorization",
+     "url": "https://arxiv.org/abs/2612.03106",
+     "fulltext": "https://arxiv.org/pdf/2612.03106",
+     "date": "2026-12-02",
+     "desc": "Controlled experiment plus 160+ model checkpoints shows scaling training data attenuates but does not eliminate memorization, so frequently repeated content such as macro trends and headline financial results is likely memorized, a look-ahead bias risk. [arXiv cs.AI, submitted 2026-12-02]"
+    },
+    {
+     "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
+     "url": "https://arxiv.org/abs/2612.04137",
+     "fulltext": "https://arxiv.org/pdf/2612.04137",
+     "date": "2026-12-02",
+     "desc": "An RL agent learns active tilts versus a benchmark using a differential information ratio reward; on 11 SPY sector ETFs it beats cap- and equal-weighted benchmarks and active mean-variance strategies. [arXiv q-fin.CP, submitted 2026-12-02]"
+    },
+    {
+     "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+     "url": "https://arxiv.org/abs/2612.03947",
+     "fulltext": "https://arxiv.org/pdf/2612.03947",
+     "date": "2026-12-02",
+     "desc": "A transformer policy discovers symbolic factors that parameterize an Ornstein-Uhlenbeck volatility model; across four Chinese equity universes it tops ten baselines with 97% fewer discovery attempts. [arXiv cs.LG, submitted 2026-12-02]"
+    },
+    {
+     "title": "Augmenting LSTM performance on financial time series forecasting via architecture search",
+     "url": "https://arxiv.org/abs/2612.01811",
+     "fulltext": "https://arxiv.org/pdf/2612.01811",
+     "date": "2026-12-01",
+     "desc": "Shows neural architecture search over LSTMs can match tailored models like DeepLOB with minimal loss across order-book data types, benchmarked with classification-with-rejection. [arXiv cs.LG, submitted 2026-12-01]"
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Data-Innovation Complementarity and Firm Growth",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.05255",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.05255",
+     "date": "2026-11-30",
+     "desc": "Using inventor-level patents and staggered data-breach notification laws, finds firms embedding data-security specialists in R&D teams increase patenting, including AI innovation, and avoid post-regulation contractions in assets and market value. [Management Science, published online 2026-11-30]"
+    },
+    {
+     "title": "Does FinTech Innovation Improve Traditional Banks' Operating Efficiency and Risk? Evidence from Patent Filings",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.03691",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.03691",
+     "date": "2026-11-27",
+     "desc": "Measures bank FinTech innovation by textual similarity of patents to FinTech policy documents and finds higher efficiency, profitability and lower risk (Z-score, liquidity, nonperforming loans). [Management Science, published online 2026-11-27]"
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+     "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+     "fulltext": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+     "date": "2026-12-03",
+     "desc": "Crypto and cybersecurity figures worry AI-fueled discoveries could undermine the encryption protecting digital currencies; WSJ markets coverage the same day reported Bitcoin at a two-year low on the fears. [WSJ, published 2026-12-03]"
+    },
+    {
+     "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
+     "date": "2026-12-03",
+     "desc": "Major tech firms backed a US government call to overhaul encryption because of rapidly evolving AI threats. [Bloomberg, published 2026-12-03]"
+    },
+    {
+     "title": "Risky AI Financing Draws Chinese Warning After Market Spillovers",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-03/china-central-bank-chief-touts-sound-financing-for-nation-s-ai",
+     "date": "2026-12-03",
+     "desc": "China's top central banker used an AI speech to warn against building up financial risks around the technology, joining officials worried about market vulnerability to the AI boom. [Bloomberg, published 2026-12-03]"
+    },
+    {
+     "title": "Nvidia scandal distracts from real dangers in financing of the AI boom",
+     "url": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/03/nvidia-scandal-puts-ai-financing-network-spotlight/",
+     "date": "2026-12-03",
+     "desc": "While Nvidia's CEO testifies to Congress, the Post argues the more direct risk to household finances is whether the AI investment math adds up. [Washington Post, published 2026-12-03]"
+    },
+    {
+     "title": "Your stodgy bond fund may be turning into a bet on AI",
+     "url": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d",
+     "fulltext": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d",
+     "date": "2026-12-03",
+     "desc": "IT and data technology bonds now make up 6.3% of the FTSE US broad investment-grade index, up from 4.2% a year earlier. [Financial Times, published 2026-12-03]"
+    },
+    {
+     "title": "AI to Create Millions of Jobs, But Many Workers Risk Losing Out, WEF Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-02/ai-to-create-millions-of-jobs-but-many-workers-risk-losing-out-wef-says",
+     "date": "2026-12-02",
+     "desc": "The World Economic Forum expects AI to create millions of jobs over five years, though workers whose roles disappear may struggle to find new employment. [Bloomberg, published 2026-12-02]"
+    },
+    {
+     "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
+     "url": "https://www.wsj.com/business/logistics/ups-ceo-eyes-drug-data-center-logistics-as-next-growth-drivers-f52661e9",
+     "fulltext": "https://www.wsj.com/business/logistics/ups-ceo-eyes-drug-data-center-logistics-as-next-growth-drivers-f52661e9",
+     "date": "2026-12-02",
+     "desc": "UPS chief Carol Tomé wants to focus on high-margin areas such as pharmaceutical logistics, data centers and high-end manufacturing. [WSJ, published 2026-12-02]"
+    },
+    {
+     "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
+     "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc",
+     "fulltext": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc",
+     "date": "2026-12-02",
+     "desc": "Snowflake raised its full-year outlook on AI-driven demand. [WSJ, published 2026-12-02]"
+    },
+    {
+     "title": "Wealth Managers Are Racing to Cash In on the Explosion in AI Fortunes",
+     "url": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413",
+     "fulltext": "https://www.wsj.com/finance/banking/ai-companies-wealth-managers-410cb413",
+     "date": "2026-12-02",
+     "desc": "Wealth managers are courting newly rich AI-industry employees, who skew younger and less settled than traditional clients. [WSJ, published 2026-12-02]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the AI Research Digest for December third, 2026. Today: AI frontier economics, AI inside firms, and AI-linked financial risk."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Alex."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Sam. Let's start with a new arXiv paper on what a capability lead at the AI frontier is worth."
+  },
+  {
+   "speaker": "B",
+   "text": "It finds leads are small and short-lived, about six weeks of trend progress, and no clear extra demand premium for first place."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a theory paper on AI and the promotion pipeline."
+  },
+  {
+   "speaker": "B",
+   "text": "The point is that AI makes junior workers more productive but harder to tell apart, so firms may pick worse managers; short-run profit can hide long-run loss."
+  },
+  {
+   "speaker": "A",
+   "text": "Another paper looked at AI-assisted code on GitHub."
+  },
+  {
+   "speaker": "B",
+   "text": "It found AI-assisted work gets about a quarter less detailed feedback and is 30 percentage points more likely to be rejected, because effort is harder to see."
+  },
+  {
+   "speaker": "A",
+   "text": "In supply chains, researchers trained a machine-learning model on Ecuador's firm network to reconstruct Japan's."
+  },
+  {
+   "speaker": "B",
+   "text": "That could help countries without such data study resilience."
+  },
+  {
+   "speaker": "A",
+   "text": "Another paper, on Amazon, finds AI forecasts of A/B tests can be worth about a 38 percent larger sample."
+  },
+  {
+   "speaker": "B",
+   "text": "On the news side, Bitcoin fell to a two-year low on fears that AI advances could undermine encryption, and Anthropic and Apple backed a call to overhaul it."
+  },
+  {
+   "speaker": "A",
+   "text": "China's central bank chief also warned about risks building around AI financing."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Financial Times notes tech bonds are now 6.3 percent of the investment-grade index, up from 4.2."
+  },
+  {
+   "speaker": "A",
+   "text": "The World Economic Forum says AI will create millions of jobs, though many workers could lose out."
+  },
+  {
+   "speaker": "B",
+   "text": "That's all for today."
+  },
+  {
+   "speaker": "A",
+   "text": "Find the full archive on the web site. Thanks for listening."
+  }
+ ],
+ "footnote": "Window: 2026-12-02 (last run) → 2026-12-03. NBER returned no new papers; SSRN searches surfaced no papers with a verified in-window posting date. Podcast scripts are based on abstracts. Newsletter inbox had nothing new."
+}
