@@ -1,0 +1,511 @@
+{
+ "date": "2026-12-04",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
+     "url": "https://arxiv.org/abs/2612.06239",
+     "fulltext": "https://arxiv.org/pdf/2612.06239",
+     "date": "2026-12-03",
+     "desc": "Builds a multi-view representation-learning model with graph diffusion that merges mobility, production and firm-ownership data into one latent space of Swedish industries over three decades. A one-standard-deviation rise in the resulting opportunity density goes with 5.3–6.2 points higher industry-entry probability and 8.9–13.7 points lower exit probability. [arXiv cs.LG, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's first paper asks how a region can tell which new industries it is well placed to develop. It comes from a team at Lund University in Sweden."
+      },
+      {
+       "speaker": "B",
+       "text": "And the approach is machine learning, right? Not the classic relatedness counts economic geographers have used."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. They take three kinds of data on Swedish industries: how workers move between them, how they connect through production, and how firms are owned across them. A multi-view model combines these into a single latent map of industries, and a graph diffusion step lets indirect connections count too."
+      },
+      {
+       "speaker": "B",
+       "text": "What do they do with the map?"
+      },
+      {
+       "speaker": "A",
+       "text": "They combine latent similarity with the local size of each industry into a measure called opportunity density. The idea is that an industry has opportunity if the region already has many similar activities nearby."
+      },
+      {
+       "speaker": "B",
+       "text": "Does it predict anything real?"
+      },
+      {
+       "speaker": "A",
+       "text": "Quite a lot. Across three decades and three industry classification versions, a one standard deviation increase in opportunity density goes with five to six percentage points higher chance an industry enters a region, and nearly nine to fourteen points lower chance it exits. Startup formation also rises by one to two points."
+      },
+      {
+       "speaker": "B",
+       "text": "And does it just repackage one of the data sources?"
+      },
+      {
+       "speaker": "A",
+       "text": "They check that. In 41 of 42 models the measure still matters after controlling for information in each individual data source, so the combination adds something."
+      },
+      {
+       "speaker": "B",
+       "text": "The caveat is that these are associations in one country, Sweden, not causal effects of policy."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly. Still, the takeaway is that blending heterogeneous data in a learned shared space gives a more useful picture of regional industrial opportunity than any single source."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+     "url": "https://arxiv.org/abs/2612.05866",
+     "fulltext": "https://arxiv.org/pdf/2612.05866",
+     "date": "2026-12-03",
+     "desc": "Uses the public launch of GPT-4 as a shock and a triple-difference design across 20 crypto assets to show that LLM-based trading narrows spreads and speeds price discovery but raises intraday flash-crash tail risk by 48.30%, largely via cross-asset algorithmic crowding. [arXiv stat.AP, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Next, a finance paper on what happens when many traders use the same large language models. The title is The Consensus Trap."
+      },
+      {
+       "speaker": "B",
+       "text": "So the worry is a monoculture: everyone reads the same news through the same model and trades the same way."
+      },
+      {
+       "speaker": "A",
+       "text": "Yes. The author treats the public launch of GPT-4 as an outside shock, and compares news-heavy digital assets with news-sparse ones during sudden information arrivals, across twenty major crypto assets. Crypto trades around the clock, so there are no trading halts muddying things."
+      },
+      {
+       "speaker": "B",
+       "text": "And the headline result?"
+      },
+      {
+       "speaker": "A",
+       "text": "A trade-off. Foundation models tighten effective bid-ask spreads and speed up price discovery during news shocks. But intraday flash crash tail risk jumps by 48.30 percent."
+      },
+      {
+       "speaker": "B",
+       "text": "Why would that happen?"
+      },
+      {
+       "speaker": "A",
+       "text": "Using gradient boosting and Shapley values plus a mediation analysis, the paper says cross-asset algorithmic crowding mediates about 47 percent of the tail-risk increase, while fine-grained order splitting acts as a benign liquidity source. Synchronization also raises contagion regime occupancy and expands co-crash breadth by about 55 percent."
+      },
+      {
+       "speaker": "B",
+       "text": "Any practical angle?"
+      },
+      {
+       "speaker": "A",
+       "text": "A backtest where market-making exposure is cut when real-time crowding signals rise substantially reduces flash crash drawdowns."
+      },
+      {
+       "speaker": "B",
+       "text": "Though this is one event study in one market, so extrapolating to equities is a stretch."
+      },
+      {
+       "speaker": "A",
+       "text": "Fair. The takeaway is that model homogeneity in AI trading can be a new source of systemic fragility, which argues for crowding-aware risk controls."
+      }
+     ]
+    },
+    {
+     "title": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+     "url": "https://arxiv.org/abs/2612.05014",
+     "fulltext": "https://arxiv.org/pdf/2612.05014",
+     "date": "2026-12-03",
+     "desc": "A transformer model (Forma-Comps) trained on 78 quarterly financial-statement items picks comparable firms by financial similarity; averaging their multiples lifts out-of-sample R² for valuation multiples from below 33% to 69%, and it selects same-industry peers only 11% of the time. [arXiv cs.LG, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper challenges a habit nearly every analyst has: choosing comparable companies from the same industry when valuing a firm."
+      },
+      {
+       "speaker": "B",
+       "text": "Which is how the textbooks say to do it. Surveys show over 92 percent of CFA charterholders use relative valuation."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors, at the University of Texas at Austin, argue similarity in financial statements matters more than industry. They train a transformer model called Forma-Comps on quarterly histories of 78 financial statement items to predict how similar two firms' valuation ratios are."
+      },
+      {
+       "speaker": "B",
+       "text": "And how does it do?"
+      },
+      {
+       "speaker": "A",
+       "text": "Averaging the multiples of the comps it picks predicts cross-firm variation in multiples with about 65 to 69 percent out-of-sample R squared. Within-industry heuristics get roughly 15 to 33 percent."
+      },
+      {
+       "speaker": "B",
+       "text": "Does the model still lean on industry?"
+      },
+      {
+       "speaker": "A",
+       "text": "Barely. It picks same-industry comps only about 11 percent of the time at the finest level, and forcing it to ignore industry actually raises performance slightly, by 0.3 percentage points. Forcing it to stay within industry costs 18 to 20 points."
+      },
+      {
+       "speaker": "B",
+       "text": "It also beats other machine learning, earlier academic approaches, text-based similarity, and frontier language models."
+      },
+      {
+       "speaker": "A",
+       "text": "Yes, and the sample runs 2010 to 2025 with models trained only on strictly earlier data from separate firms."
+      },
+      {
+       "speaker": "B",
+       "text": "The limit is that it is about explaining multiples, not guaranteeing mispricing profits."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. The one-line takeaway: pick comps by financial position, not by industry label."
+      }
+     ]
+    },
+    {
+     "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
+     "url": "https://arxiv.org/abs/2612.04972",
+     "fulltext": "https://arxiv.org/pdf/2612.04972",
+     "date": "2026-12-03",
+     "desc": "Five pre-release LLMs forecast the Nasdaq-100 daily from September 2025 to November 2026 (32,527 forecasts); they extrapolate the latest return, their 80% intervals cover only 57–67% of outcomes, and none beats a no-change forecast. [arXiv cs.LG, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Can language models forecast markets? This paper tries a clean test that avoids the memorization problem."
+      },
+      {
+       "speaker": "B",
+       "text": "Meaning backtests where the model may have seen the answer in its training data."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly. So the author, at Georgia Tech, had five LLMs, all released before the test began, forecast the Nasdaq-100 every trading day from September 2025 through late November 2026, at one, five and twenty-one day horizons, with 80 percent intervals. That is 32,527 forecasts. A scramble test certifies that no future information leaks into the prompts."
+      },
+      {
+       "speaker": "B",
+       "text": "And what did they find?"
+      },
+      {
+       "speaker": "A",
+       "text": "The models chase trends. The one-day forecast loads positively on the latest daily return in 41 of 45 model, framing and window combinations, while the realized relationship is slightly negative, about minus 0.083."
+      },
+      {
+       "speaker": "B",
+       "text": "How long is their memory?"
+      },
+      {
+       "speaker": "A",
+       "text": "The weights on past returns have a median half-life of 1.8 trading days, and showing more history does not lengthen it. It just dilutes the latest return."
+      },
+      {
+       "speaker": "B",
+       "text": "What about the intervals?"
+      },
+      {
+       "speaker": "A",
+       "text": "They are overconfident. The 80 percent intervals cover 67, 60 and 57 percent of outcomes at the three horizons, and follow a textbook rule centered on the extrapolated point."
+      },
+      {
+       "speaker": "B",
+       "text": "So no trading edge."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. No configuration beats a no-change forecast in squared error, direction is at chance, and no long-short rule beats buy and hold. The takeaway: LLM forecasters behave like extrapolative human investors, not oracles."
+      }
+     ]
+    },
+    {
+     "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+     "url": "https://arxiv.org/abs/2612.05165",
+     "fulltext": "https://arxiv.org/pdf/2612.05165",
+     "date": "2026-12-03",
+     "desc": "Surveys two ways to curb lookahead bias when using LLMs in finance research—entity neutering of inputs and chronologically consistent models trained only on pre-period data—and illustrates both on predicting stock returns from news. [arXiv q-fin.GN, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is a methods paper for researchers using language models in finance, about lookahead bias."
+      },
+      {
+       "speaker": "B",
+       "text": "That is when a model analyzing a 2010 news article already knows what happened to the company in 2012."
+      },
+      {
+       "speaker": "A",
+       "text": "Right, and that can inflate the apparent power of text-based trading strategies. The authors, from several universities including UC San Diego and Washington University in St. Louis, survey two fixes."
+      },
+      {
+       "speaker": "B",
+       "text": "What are they?"
+      },
+      {
+       "speaker": "A",
+       "text": "The first changes the text. Entity neutering uses the language model itself to iteratively strip out identifying information so it cannot link the article to what it learned in training. The second changes the model: chronologically consistent language models trained only on data available before each historical period, both for pretraining and instruction tuning."
+      },
+      {
+       "speaker": "B",
+       "text": "And they test them?"
+      },
+      {
+       "speaker": "A",
+       "text": "They illustrate both on predicting stock returns from news, and offer guidance on which tool fits which research context. This is based on the abstract and the introduction."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does it matter?"
+      },
+      {
+       "speaker": "A",
+       "text": "Because simple masking of company names often fails, since models can infer firms from context. Any benchmark used to judge lookahead bias must itself be free of it."
+      },
+      {
+       "speaker": "B",
+       "text": "So the message is to choose your mitigation deliberately."
+      },
+      {
+       "speaker": "A",
+       "text": "Yes, and not to trust LLM backtests that skip this step."
+      }
+     ]
+    },
+    {
+     "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting",
+     "url": "https://arxiv.org/abs/2612.05357",
+     "fulltext": "https://arxiv.org/pdf/2612.05357",
+     "date": "2026-12-03",
+     "desc": "Proposes ReC-SDE and a heteroskedastic variant, neural controlled SDEs with learnable mean reversion, and proves well-posedness and stability properties; both beat competing methods in mean squared error across the evaluated volatility series. [arXiv cs.LG, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A more technical paper now: forecasting financial volatility with neural stochastic differential equations."
+      },
+      {
+       "speaker": "B",
+       "text": "Volatility is persistent, nonstationary and jumpy, so it is hard to forecast."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors, at IIT Guwahati and IIT Bombay, argue existing neural SDEs feed in observations through learned transformations rather than letting changes in the observed path drive the hidden dynamics."
+      },
+      {
+       "speaker": "B",
+       "text": "So what is new?"
+      },
+      {
+       "speaker": "A",
+       "text": "Their ReC-SDE splits the hidden drift into a learnable mean-reverting term and a neural term controlled by the observed path, which keeps latent states from blowing up. A second version, HReC-SDE, adds a variance-augmented diffusion motivated by continuous-time GARCH limits."
+      },
+      {
+       "speaker": "B",
+       "text": "Do they back it with theory?"
+      },
+      {
+       "speaker": "A",
+       "text": "Yes: under stated assumptions they prove well-posedness, variance positivity, dissipativity and perturbation bounds, plus exponential stability for ReC-SDE under stronger conditions."
+      },
+      {
+       "speaker": "B",
+       "text": "And performance?"
+      },
+      {
+       "speaker": "A",
+       "text": "Both models beat all competitors in mean squared error across the evaluated volatility series and get the best average ranks. HReC-SDE also has the lowest QLIKE on most series. Ablations support the design, and ReC-SDE holds up across horizons and missing observations. This summary relies on the abstract and introduction."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway is a more stable neural approach to volatility for risk management."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+     "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+     "fulltext": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+     "date": "2026-12-03",
+     "desc": "Bitcoin fell to its lowest level in more than two years after federal agencies warned that A.I. could threaten the cryptographic systems digital assets rely on. [NYT, published 2026-12-03]"
+    },
+    {
+     "title": "U.S. Manufacturing Shows Signs of a Rebound Thanks to the A.I. Build-Out",
+     "url": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+     "fulltext": "https://www.nytimes.com/2026/12/03/us/us-manufacturing-rebound.html",
+     "date": "2026-12-03",
+     "desc": "The Times reports signs of a rebound in U.S. manufacturing, driven by demand tied to the build-out of A.I. infrastructure. [NYT, published 2026-12-03]"
+    },
+    {
+     "title": "Is AI to blame for the graduate recession?",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+     "fulltext": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+     "date": "2026-12-03",
+     "desc": "The Economist examines whether weak hiring of recent graduates is due to A.I., suggesting the trouble may have started with the shift to remote work rather than ChatGPT. [The Economist, published 2026-12-03]"
+    },
+    {
+     "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+     "fulltext": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+     "date": "2026-12-04",
+     "desc": "OpenAI ended November with about $50 billion in annualized revenue, roughly where it stood two months earlier, and is trailing an internal target for the fourth quarter. [WSJ, published 2026-12-04]"
+    },
+    {
+     "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+     "url": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e",
+     "fulltext": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e",
+     "date": "2026-12-04",
+     "desc": "The OECD expects stronger-than-expected U.S. growth to lift global activity next year as the impact of the A.I. boom broadens. [WSJ, published 2026-12-04]"
+    },
+    {
+     "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+     "date": "2026-12-04",
+     "desc": "Reports that OpenAI is trailing a fourth-quarter revenue goal set off a global slump in A.I. stocks on concern the technology's payoff may disappoint. [Bloomberg, published 2026-12-04]"
+    },
+    {
+     "title": "Anthropic to Join Nasdaq 100, Paving Way for Passive Fund Buying",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review",
+     "date": "2026-12-04",
+     "desc": "Anthropic is set to join the Nasdaq 100, setting up billions of dollars of buying from index-tracking funds and underscoring A.I.'s weight in global equities. [Bloomberg, published 2026-12-04]"
+    },
+    {
+     "title": "Global Growth Resilient But AI Risks to Test Buffers, OECD Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says",
+     "date": "2026-12-04",
+     "desc": "The OECD's outlook describes resilient global growth but warns that A.I.-related risks could test economic buffers. [Bloomberg, published 2026-12-04]"
+    },
+    {
+     "title": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+     "date": "2026-12-03",
+     "desc": "MiniMax shares rose 48%, the biggest move since its IPO this year, after it launched a foundation model designed to run better on Chinese chips. [Bloomberg, published 2026-12-03]"
+    },
+    {
+     "title": "Largest ByteDance Data Center Outside China Faces Loan Delay",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+     "date": "2026-12-03",
+     "desc": "Banks are reassessing a $1.2 billion project loan for ByteDance's largest data center outside China in light of new U.S. export controls on A.I. chips. [Bloomberg, published 2026-12-03]"
+    },
+    {
+     "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+     "date": "2026-12-04",
+     "desc": "AirTrunk plans to invest about ¥3 trillion ($19 billion) in Japanese data centers, targeting roughly 900 megawatts of added capacity. [Bloomberg, published 2026-12-04]"
+    },
+    {
+     "title": "AI job cuts in tech sector are a signal of what is to come",
+     "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561",
+     "fulltext": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561",
+     "date": "2026-12-03",
+     "desc": "An FT piece argues that A.I.-linked job cuts in the tech sector offer lessons for other industries as the technology spreads. [Financial Times, published 2026-12-03]"
+    },
+    {
+     "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+     "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+     "fulltext": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56",
+     "date": "2026-12-04",
+     "desc": "TeraWulf is offering bonds to fund construction of a Kentucky facility, its first deal since its IPO, for Anthropic. [Financial Times, published 2026-12-04]"
+    },
+    {
+     "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+     "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b",
+     "fulltext": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b",
+     "date": "2026-12-03",
+     "desc": "Regulators have urged lenders to move faster on encryption technology before rapid advances in A.I. undermine it, which is expected to cost banks billions. [Financial Times, published 2026-12-03]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, and welcome to the Daily AI Research Digest for December fourth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: new research on language models in markets, plus a shaky day for AI stocks."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with the news. The Wall Street Journal reports that OpenAI ended November with about fifty billion dollars in annualized revenue, roughly where it was two months earlier, and that it is trailing an internal fourth-quarter target."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg says that report fueled a global selloff in AI stocks, on worries that the payoff from the technology may disappoint."
+  },
+  {
+   "speaker": "A",
+   "text": "At the same time, Bloomberg reports Anthropic is set to join the Nasdaq one hundred, which means billions of dollars of buying from index-tracking funds."
+  },
+  {
+   "speaker": "B",
+   "text": "Another big story: Bitcoin fell to its lowest level in more than two years after federal agencies warned that AI could threaten the cryptography digital assets rely on. The Financial Times adds that banks are bracing for a multibillion-dollar bill to speed up their encryption upgrades."
+  },
+  {
+   "speaker": "A",
+   "text": "On the real economy, the New York Times reports signs of a rebound in American manufacturing tied to the AI build-out, and Bloomberg says AirTrunk plans about nineteen billion dollars for data centers in Japan."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile the OECD expects global growth to pick up next year as the AI boom broadens, though it warns that AI-related risks could test economic buffers."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the research. A new paper called The Consensus Trap studies what happens when many traders use the same language models. Using the launch of GPT-4 as a shock across twenty crypto assets, it finds spreads narrow and price discovery speeds up, but flash-crash tail risk jumps by about forty-eight percent."
+  },
+  {
+   "speaker": "B",
+   "text": "So efficiency and fragility arrive together. Crowding appears to explain nearly half of that tail-risk increase."
+  },
+  {
+   "speaker": "A",
+   "text": "A second paper tested whether language models can forecast the Nasdaq one hundred. Five models made more than thirty-two thousand daily forecasts, and they mostly chased the latest return. Their eighty percent intervals covered only fifty-seven to sixty-seven percent of outcomes, and none beat a simple no-change forecast."
+  },
+  {
+   "speaker": "B",
+   "text": "Related is a methods paper on lookahead bias, which is when a model has already seen the future in its training data. It surveys two fixes: scrubbing identifying details from the text, and training models only on data from before the period studied."
+  },
+  {
+   "speaker": "A",
+   "text": "There's also good news for deep learning in valuation. A transformer model that picks comparable firms by financial statements, not industry, raises out-of-sample R squared for valuation multiples from under thirty-three percent to sixty-nine percent, and it picks same-industry peers only eleven percent of the time."
+  },
+  {
+   "speaker": "B",
+   "text": "In labor, The Economist asks whether AI is behind the weak market for new graduates, and suggests the trouble may have started with remote work rather than ChatGPT."
+  },
+  {
+   "speaker": "A",
+   "text": "And one regional-economics paper uses machine learning on Swedish data to measure which industries a region is ready to grow, and finds that higher opportunity density goes with more entry and fewer exits."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest for today. A volatility-forecasting paper with neural stochastic differential equations is also in the written version."
+  },
+  {
+   "speaker": "A",
+   "text": "You can find everything, with links and audio, in the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-03 (last run) → 2026-12-04. NBER returned no new papers; SSRN searches surfaced no papers with a verified in-window posting date. Washington Post and news items are summarized from feed teasers. Newsletter inbox had nothing new. Podcast scripts draw on the paper text (abstract and introduction)."
+}
