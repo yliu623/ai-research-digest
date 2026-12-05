@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-05",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Distribution-Aligned M-Estimation",
+     "url": "https://arxiv.org/abs/2611.41857",
+     "fulltext": "https://arxiv.org/pdf/2611.41857",
+     "date": "2026-11-30",
+     "desc": "Proposes a way to combine a small labeled sample with large amounts of AI-generated surrogate outcomes, such as LLM labels, unifying prediction-powered inference and agentic economic modeling. The estimator matches the efficiency of the prediction-powered benchmark and has a debiased version for neural-network estimates, supported by simulations. [arXiv econ.EM, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper comes from econometrics, and it is about a very current problem: what to do when you use a large language model to fill in an outcome you can't afford to measure directly. This summary is based on the abstract and the opening of the paper."
+      },
+      {
+       "speaker": "B",
+       "text": "Right. Imagine you have a small set of observations with the true outcome, and a huge set where you only have an AI-generated stand-in. If you just plug in the stand-in, you change what you're actually estimating, and your confidence intervals can't be trusted."
+      },
+      {
+       "speaker": "A",
+       "text": "Two literatures have tackled this separately. Statisticians and machine learning researchers built prediction-powered inference, and economists proposed something called agentic economic modeling. The authors, a team including researchers at the University of Washington and the Chinese University of Hong Kong, say both are really working with the same object."
+      },
+      {
+       "speaker": "B",
+       "text": "That object is the conditional distribution of the true outcome, given the covariates and the AI surrogate. They estimate it using the labeled data, then use it to fill in the unlabeled data by averaging the original loss function over that fitted distribution. They call it distribution alignment."
+      },
+      {
+       "speaker": "A",
+       "text": "What do they get for that? The abstract says the method keeps the convex structure of the original loss, and it matches the efficiency of the current benchmark in prediction-powered inference."
+      },
+      {
+       "speaker": "B",
+       "text": "And when the usual no-bias condition might fail, particularly when the conditional distribution is learned with deep neural networks, they offer a debiased version, plus a multiplier bootstrap for inference. Their evidence is simulations, which support the theory."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat worth saying out loud: this is a methods paper, so it tells you how to do valid inference, not what any particular AI surrogate can or cannot do."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: if your data mixes a few true labels with many model-generated ones, there is a principled way to combine them without fooling yourself about uncertainty."
+      }
+     ]
+    },
+    {
+     "title": "Variational autoencoders for anomaly detection in choice modelling datasets",
+     "url": "https://arxiv.org/abs/2611.41652",
+     "fulltext": "https://arxiv.org/pdf/2611.41652",
+     "date": "2026-11-30",
+     "desc": "Uses variational autoencoders with mixed-effects neural networks to flag anomalous observations in choice data. In a synthetic test it finds 48% of induced anomalies versus 20% for univariate checks, and dropping the top anomalies shifts real-data values of time by up to 54%. [arXiv econ.EM, submitted 2026-11-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper brings deep learning to a very practical corner of economics: choice modelling, the kind used to estimate things like values of time and demand elasticities. This is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The worry is that choice data contain odd observations, either data errors or unusual people, and those can distort the estimates. Current checks, like looking for dominant alternatives, are univariate or rule-based."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors use a variational autoencoder, a neural network that learns to compress and reconstruct each observation. Observations it reconstructs badly get a high anomaly score. They adapt it for panel data with mixed-effects neural networks, and they break the score into variable-level pieces so you can see which variables make a case odd."
+      },
+      {
+       "speaker": "B",
+       "text": "In a synthetic test, the mixed-effects version detects forty-eight percent of the induced anomalies, versus thirty percent without mixed effects, twenty percent for univariate checks, and twenty-nine percent for a Mahalanobis distance approach."
+      },
+      {
+       "speaker": "A",
+       "text": "On real stated and revealed preference datasets, dropping the most anomalous one to ten percent of observations shifts values of time by up to ten percent and fifty-four percent respectively, and elasticities by up to eleven and fifty-five percent."
+      },
+      {
+       "speaker": "B",
+       "text": "They stress that an anomaly isn't automatically an error; it could be genuine heterogeneity, so this is a diagnostic, not an automatic cleaner."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: a few strange observations can move your key estimates a lot, and this gives modellers a way to find them."
+      }
+     ]
+    },
+    {
+     "title": "Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms",
+     "url": "https://arxiv.org/abs/2611.38133",
+     "fulltext": "https://arxiv.org/pdf/2611.38133",
+     "date": "2026-11-27",
+     "desc": "Simulates Cournot markets where firms learn by Q-learning to test which causal estimators recover direct, spillover and market-wide policy effects. Within-market estimators show 12-22% bias against the direct effect, and exposure-aware double machine learning and causal forests get the global effect within 10% absent selection. [arXiv econ.GN, submitted 2026-11-27]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one asks a simple but tricky question: if a competition policy changes how some firms behave, how do you measure its effect on the whole market? This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The problem is spillovers. If treated firms change their output, the market price moves, and that affects untreated firms too. So comparing treated and untreated firms doesn't give you the market-wide effect."
+      },
+      {
+       "speaker": "A",
+       "text": "The author builds a simulated market where firms play a Cournot quantity game and learn with Q-learning, a reinforcement learning method. Because it's a simulation, they know the true effects and can define four of them: the direct effect, the total effect on treated firms, the spillover onto untreated firms, and the total effect for everyone."
+      },
+      {
+       "speaker": "B",
+       "text": "Then they test which standard estimators recover which effect: naive contrasts, within-market regressions, difference-in-differences, double machine learning, causal forests, and versions that account for exposure."
+      },
+      {
+       "speaker": "A",
+       "text": "In markets with four to eight firms, slow learning, and no selection into treatment, the within-market estimators capture the total effect on treated firms minus the spillover. Their average absolute bias against the direct effect runs from twelve to twenty-two percent."
+      },
+      {
+       "speaker": "B",
+       "text": "The global effect can't be estimated when every market has the same treated share. When shares differ, the exposure-aware estimators get within ten percent without selection, but with selection the bias grows with market size. Double machine learning and causal forests perform similarly."
+      },
+      {
+       "speaker": "A",
+       "text": "The obvious limit is that this is a simulated world with learning algorithms as firms, so real markets may differ. The code and protocol are released with the paper."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: in markets with algorithmic competitors, the estimator you choose decides which effect you're measuring."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Regulating Adaptive New Products: Can Less Oversight Lead to Better Development Practices?",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.08402",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.08402",
+     "date": "2026-12-01",
+     "desc": "A game-theoretic model of regulating AI-enabled products that keep improving after launch, motivated by FDA change-control plans for AI medical devices. It finds a 'Goldilocks zone' where streamlined oversight raises user welfare, while strong detection with high improvement potential favors reclearance. [Management Science, published online 2026-12-01]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper, published in Management Science, tackles how to regulate AI products that keep improving after they hit the market. This is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The setting is motivated by the FDA's Predetermined Change Control Plan for AI-enabled medical devices. Regulators can require reclearance for every update, or let pre-specified updates go ahead without extra review."
+      },
+      {
+       "speaker": "A",
+       "text": "The tension is that reclearance slows beneficial improvements, but looser oversight may invite misreporting or noncompliance, especially when true performance is hard for anyone to verify."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors build a two-stage game-theoretic model comparing the two pathways, and they find what they call a Goldilocks zone where the streamlined pathway gives users higher welfare."
+      },
+      {
+       "speaker": "A",
+       "text": "That zone appears when improvement potential is moderate, or when it's high and the regulator's ability to detect problems is moderate."
+      },
+      {
+       "speaker": "B",
+       "text": "The mechanism is dynamic: letting prespecified updates proceed raises the payoff from improving after launch, and since initial approval controls access to that opportunity, it can also strengthen incentives to report truthfully at launch."
+      },
+      {
+       "speaker": "A",
+       "text": "But when improvement potential is high and detection is strong, reclearance is better, because it deters and catches noncompliance without slowing updates much."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: regulatory flexibility can complement oversight rather than weaken it, but only under particular conditions. It's a theoretical model, not an empirical test."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+     "date": "2026-12-05",
+     "desc": "The AI chip maker said failures in reporting executives' relationships mean past audit reports cannot be relied upon, and it missed its SEC filing deadline. The news weighed on Nvidia shares as the board's probe of its CEO widened. [WSJ, published 2026-12-05]",
+     "fulltext": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+    },
+    {
+     "title": "OpenAI Misses Targets",
+     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458",
+     "date": "2026-12-04",
+     "desc": "A growth stall at OpenAI spooked investors, with Nvidia shares falling, crypto sliding and equities lower. The WSJ's market coverage that day tied the tech selloff to doubts over OpenAI revenue and the Nvidia controversy. [WSJ, published 2026-12-04]",
+     "fulltext": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458"
+    },
+    {
+     "title": "Wall Street's AI Revival Is Running on Fumes",
+     "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361",
+     "date": "2026-12-04",
+     "desc": "Nvidia and other AI stocks slumped after sharp questioning from lawmakers and a scare over slowing OpenAI growth, undercutting a recent rally in AI shares. [WSJ, published 2026-12-04]",
+     "fulltext": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361"
+    },
+    {
+     "title": "Cognition's $3 Billion Fundraising Reflects 'Massive Market for Intelligence'",
+     "url": "https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409",
+     "date": "2026-12-04",
+     "desc": "AI coding startup Cognition's roughly $3 billion fundraising is presented as evidence of strong demand for AI intelligence, even as OpenAI's growth stall spooked investors elsewhere. [WSJ, published 2026-12-04]",
+     "fulltext": "https://www.wsj.com/cio-journal/cognitions-3-billion-fundraising-reflects-massive-market-for-intelligence-d74e8409"
+    },
+    {
+     "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+     "date": "2026-12-04",
+     "desc": "Bitcoin fell below $42,000 for the first time in almost three years amid fears that AI advances could threaten cryptographic security, deepening a selloff that erased gains since Wall Street opened crypto to new investors. [Bloomberg, published 2026-12-04]",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+    },
+    {
+     "title": "In the Wreckage of Crypto, a Warning for Wall Street's Tech Boom",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+     "date": "2026-12-04",
+     "desc": "Tech stocks came under renewed pressure Friday, capping a week in which investors faced fresh doubts about AI economics and new fears over the security of the digital economy. [Bloomberg, published 2026-12-04]",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
+    },
+    {
+     "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+     "date": "2026-12-05",
+     "desc": "Hon Hai Precision's monthly sales rose 49% from a year earlier, signaling that demand from the global AI infrastructure buildout remained strong. [Bloomberg, published 2026-12-05]",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand"
+    },
+    {
+     "title": "AI boom means the world now has more billionaires than ever",
+     "url": "https://www.washingtonpost.com/business/2026/12/04/number-global-billionaires-surges-ai-boom/",
+     "date": "2026-12-04",
+     "desc": "The number of global billionaires passed 3,000 for the first time as the AI boom mints new members of the ultra-wealthy. [Washington Post, published 2026-12-04]",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/04/number-global-billionaires-surges-ai-boom/"
+    },
+    {
+     "title": "Anthropic to join Nasdaq 100 on December 21",
+     "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+     "date": "2026-12-04",
+     "desc": "The AI group will join the Nasdaq 100 index of tech stocks after the exchange operator loosened entry requirements. [Financial Times, published 2026-12-04]",
+     "fulltext": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d"
+    },
+    {
+     "title": "AI-led attacks pose 'significant' threat to economies, OECD warns",
+     "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab",
+     "date": "2026-12-04",
+     "desc": "The Paris-based forecaster says AI can cause real-world harm even as it drives global economic growth. [Financial Times, published 2026-12-04]",
+     "fulltext": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab"
+    },
+    {
+     "title": "Google data centres in Saudi Arabia buy political violence cover",
+     "url": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63",
+     "date": "2026-12-04",
+     "desc": "Insurance prices are surging in Gulf countries, where repair bills are expected to exceed $200bn, as Google's data centres in Saudi Arabia buy political violence cover. [Financial Times, published 2026-12-04]",
+     "fulltext": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63"
+    },
+    {
+     "title": "Economists study AI's effect on labour. Now it is coming for their jobs",
+     "url": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da",
+     "date": "2026-12-05",
+     "desc": "Soft skills that technology cannot replicate may become more important in economics teaching as AI reshapes the profession. [Financial Times, published 2026-12-05]",
+     "fulltext": "https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, I'm Alex, and this is the AI research digest for December fifth, twenty twenty-six. Today: new methods papers, a regulation model, and a rough week for AI markets."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. The market news dominates, so let's start there. The Wall Street Journal reports that Nvidia delayed its quarterly report, citing material weaknesses in internal controls."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal says failures in reporting executives' relationships mean past audit reports can't be relied upon. Nvidia missed its SEC filing deadline, and its shares fell."
+  },
+  {
+   "speaker": "B",
+   "text": "Same day, the Journal wrote that OpenAI missed targets. A growth stall spooked investors, and Nvidia shares dropped, crypto slid, and equities fell."
+  },
+  {
+   "speaker": "A",
+   "text": "Another Journal piece says Wall Street's AI revival is running on fumes, with AI stocks slumping after sharp questions from lawmakers and the OpenAI slowdown scare."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg adds a crypto angle. Bitcoin fell below forty-two thousand dollars, the first time in almost three years, amid fears that AI advances could threaten encryption."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg also noted that this week investors faced fresh doubts about AI economics and new worries about digital security."
+  },
+  {
+   "speaker": "B",
+   "text": "Not everything is gloomy. Bloomberg reports Hon Hai's monthly sales rose forty-nine percent from a year earlier, showing demand from the AI infrastructure buildout remains strong."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Journal says AI coding startup Cognition is raising about three billion dollars. The Washington Post reports the number of global billionaires passed three thousand for the first time, thanks to the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times says Anthropic will join the Nasdaq one hundred on December twenty-first, after the exchange loosened entry requirements."
+  },
+  {
+   "speaker": "A",
+   "text": "Now research. A new arXiv econometrics paper proposes distribution-aligned M-estimation, a way to combine a small labeled sample with large amounts of AI-generated surrogate outcomes, like labels from a language model."
+  },
+  {
+   "speaker": "B",
+   "text": "Why does that matter? If you just plug in model-generated outcomes, you change what you're estimating and your uncertainty is wrong. The authors say their method matches the efficiency of the prediction-powered inference benchmark."
+  },
+  {
+   "speaker": "A",
+   "text": "Another arXiv paper simulates markets where firms learn with Q-learning, and asks which causal estimators recover policy effects. Within-market estimators show twelve to twenty-two percent bias against the direct effect."
+  },
+  {
+   "speaker": "B",
+   "text": "A third uses variational autoencoders to find anomalous observations in choice data. In a synthetic test it finds forty-eight percent of induced anomalies, versus twenty percent for univariate checks."
+  },
+  {
+   "speaker": "A",
+   "text": "And in Management Science, a game-theoretic model of regulating AI products that keep improving after launch, motivated by FDA plans for AI medical devices."
+  },
+  {
+   "speaker": "B",
+   "text": "The finding is a Goldilocks zone where streamlined oversight raises user welfare, but where detection is strong and improvement potential is high, reclearance is still better."
+  },
+  {
+   "speaker": "A",
+   "text": "One more from the Financial Times: the OECD warns that AI-led attacks pose a significant threat to economies, even as AI drives growth."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest. Find the full list and audio explainers in the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "A",
+   "text": "See you next time."
+  }
+ ],
+ "footnote": "Window: 2026-12-04 (last run) → 2026-12-05. All sources were reachable. No SSRN papers with a verified in-window posting date were found this run, and the NBER and Economist feeds returned nothing in the window. Paper podcasts are based on abstracts."
+}
