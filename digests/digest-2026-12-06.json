@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-06",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Nvidia reveals management failures as it investigates CEO, shipments in Taiwan",
+     "url": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/04/nvidia-reveals-internal-management-failures-it-probes-ceo-chip-shipments/",
+     "date": "2026-12-05",
+     "desc": "Nvidia is delaying its report to investors while it looks into policy violations and chip shipments in Taiwan, as scrutiny of the chipmaker's CEO grows. Separate coverage says the filing was pushed back and that the company flagged weaknesses in its financial controls. [Washington Post, published 2026-12-05]"
+    },
+    {
+     "title": "Why Jensen Huang's Affair Is Now an Accounting Nightmare for Nvidia",
+     "url": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27",
+     "fulltext": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27",
+     "date": "2026-12-06",
+     "desc": "Investors want assurance that Nvidia's historical financial numbers are still reliable and that its auditor stands behind them after the CEO controversy. The piece frames the episode as a test of the AI-chip leader's reporting credibility. [WSJ, published 2026-12-06]"
+    },
+    {
+     "title": "Chipmakers seek to reduce dependence on Nvidia",
+     "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
+     "fulltext": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63",
+     "date": "2026-12-06",
+     "desc": "Suppliers such as SK Hynix and TSMC get nearly a fifth of their revenue from Nvidia, and the story describes their efforts to lessen that dependence. It highlights how concentrated the AI chip supply chain has become. [Financial Times, published 2026-12-06]"
+    },
+    {
+     "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac",
+     "fulltext": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac",
+     "date": "2026-12-05",
+     "desc": "Bitcoin fell sharply on worries that advances in AI could threaten its cryptographic security. The token is seen as uniquely vulnerable because no single person or group holds decision-making power over it. [Financial Times, published 2026-12-05]"
+    },
+    {
+     "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+     "date": "2026-12-05",
+     "desc": "Anthropic and OpenAI said they will accelerate migrating their systems to post-quantum cryptography standards, targeting the end of the first half of 2027, after warning of weaknesses in existing encryption. [Bloomberg, published 2026-12-05]"
+    },
+    {
+     "title": "'Buying a fire extinguisher from the arsonists': Bankers fume about Big Tech's AI risk",
+     "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1",
+     "fulltext": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1",
+     "date": "2026-12-06",
+     "desc": "Bankers are frustrated by the cost of protecting the financial system from cyber attacks tied to AI, and see Big Tech as both source of the risk and seller of the defenses. [Financial Times, published 2026-12-06]"
+    },
+    {
+     "title": "The mighty dollar is back",
+     "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094",
+     "fulltext": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094",
+     "date": "2026-12-06",
+     "desc": "The US dollar has sharply turned around, driven by the AI boom and a reversal in expectations for US interest rates. [Financial Times, published 2026-12-06]"
+    },
+    {
+     "title": "Big Tech's Borrowing Slowdown Offers Relief to US Bond Investors",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+     "date": "2026-12-05",
+     "desc": "After a headlong rush of borrowing to fund the AI race, Big Tech may finally be easing off the largest corporate bond market, giving bond investors some relief. [Bloomberg, published 2026-12-05]"
+    },
+    {
+     "title": "China's Top Fund Managers Pivot Beyond AI After Painful Reversal",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+     "date": "2026-12-06",
+     "desc": "After a year of AI booms and busts, China's top-performing fund managers are spreading their bets while keeping faith that the technology will matter. [Bloomberg, published 2026-12-06]"
+    },
+    {
+     "title": "China's Moore Threads Delivers 20,000 GPUs for AI Cluster",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+     "date": "2026-12-06",
+     "desc": "Moore Threads said it finished delivering 20,000 GPUs for a single AI computing cluster, its largest batch to date. [Bloomberg, published 2026-12-06]"
+    },
+    {
+     "title": "Veteran Workers Are the Winners in America's AI Economy",
+     "url": "https://www.wsj.com/lifestyle/careers/veteran-workers-are-the-winners-in-americas-ai-economy-5c961698",
+     "fulltext": "https://www.wsj.com/lifestyle/careers/veteran-workers-are-the-winners-in-americas-ai-economy-5c961698",
+     "date": "2026-12-06",
+     "desc": "The WSJ reports that experienced workers are faring best in the AI-driven US labor market. [WSJ, published 2026-12-06]"
+    },
+    {
+     "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+     "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+     "fulltext": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+     "date": "2026-12-05",
+     "desc": "As two superpowers remake the economic order around AI, much of the world is left on the outside and the upheaval is dividing countries into camps. [NYT, published 2026-12-05]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Good morning, this is the Daily AI Research Digest for December sixth, twenty twenty six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. No new research papers cleared the bar today, so it's an all-news edition, and the Nvidia story dominates."
+  },
+  {
+   "speaker": "A",
+   "text": "Right. The Washington Post reports Nvidia is delaying its report to investors while it investigates policy violations and chip shipments in Taiwan, amid growing scrutiny of its CEO."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Wall Street Journal adds the accounting angle. Investors want assurance that Nvidia's historical numbers are still solid and that its auditor stands behind them."
+  },
+  {
+   "speaker": "A",
+   "text": "That matters because Nvidia is the center of the AI trade. The Financial Times notes SK Hynix and TSMC get nearly a fifth of their revenue from Nvidia, and those suppliers are now trying to reduce that dependence."
+  },
+  {
+   "speaker": "B",
+   "text": "It shows how concentrated the whole chip supply chain has become. One firm's governance problem becomes everyone's problem."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a markets story. The Financial Times says Bitcoin plunged on fears that AI could crack its security, since no single party can make decisions to patch it."
+  },
+  {
+   "speaker": "B",
+   "text": "That ties into a Bloomberg report that Anthropic and OpenAI will speed up their move to post-quantum cryptography, aiming for the end of the first half of twenty twenty seven."
+  },
+  {
+   "speaker": "A",
+   "text": "And bankers are not thrilled. The Financial Times quotes frustration about paying to defend the financial system from AI-related cyber risk, likening it to buying a fire extinguisher from the arsonists."
+  },
+  {
+   "speaker": "B",
+   "text": "On the money side, the Financial Times also says the dollar is back, helped by the AI boom and a reversal in interest rate expectations."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg reports Big Tech may be easing off its borrowing in the corporate bond market after a headlong rush to fund the AI race. That's relief for bond investors."
+  },
+  {
+   "speaker": "B",
+   "text": "In China, Bloomberg says top fund managers are spreading their bets beyond AI after a painful reversal, while Moore Threads says it delivered twenty thousand GPUs for a single AI cluster."
+  },
+  {
+   "speaker": "A",
+   "text": "On labor, the Wall Street Journal reports that experienced workers are the winners in America's AI economy."
+  },
+  {
+   "speaker": "B",
+   "text": "And the New York Times looks at the U.S.-China AI race leaving much of the world nervous, outside as two superpowers remake the economic order."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest for today. Find the full archive and links on the web archive."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-05 (last run) → 2026-12-06. No papers qualified this run (one arXiv LLM paper concerned clinical trials, out of scope). NBER and Economist feeds returned nothing new. News summaries are based on feed teasers."
+}
