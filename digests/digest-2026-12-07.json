@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-07",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+     "url": "https://arxiv.org/abs/2612.07868",
+     "fulltext": "https://arxiv.org/pdf/2612.07868",
+     "date": "2026-12-04",
+     "desc": "Proposes a multi-agent reinforcement learning algorithm with fictitious-play beliefs and proves convergence to approximate Nash equilibria, then simulates pricing and market-making agents. Collusion emerges only under some initial policies and discount factors, and rising informed trading pushes market-maker quotes back toward competitive levels. [arXiv q-fin.MF, submitted 2026-12-04]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Can pricing algorithms learn to collude without talking to each other? This paper introduces an algorithm called BATTLE to study exactly that. It's based on the abstract and the conclusions, to be clear."
+      },
+      {
+       "speaker": "B",
+       "text": "Prior work used simple Q-learning to show algorithms can reach supra-competitive prices. But Q-learning assumes a stationary world, which fails when rivals are learning too, and it lacks convergence guarantees."
+      },
+      {
+       "speaker": "A",
+       "text": "So what does BATTLE do differently?"
+      },
+      {
+       "speaker": "B",
+       "text": "It's a multi-agent reinforcement learning method that combines a perturbed best response, a belief about rivals built from watching only their actions, and a two-timescale schedule where values update faster than policies and beliefs. The authors prove it converges with high probability to an approximate Nash equilibrium from the basin of a stable rest point."
+      },
+      {
+       "speaker": "A",
+       "text": "And the collusion findings?"
+      },
+      {
+       "speaker": "B",
+       "text": "They say collusion is contingent, not inevitable. Initial policies and the agents' patience decide which equilibrium the market reaches. Explicit beliefs separate durable reward and punishment collusion from fragile pseudo-collusion that heavy exploration can dissolve."
+      },
+      {
+       "speaker": "A",
+       "text": "What about market making?"
+      },
+      {
+       "speaker": "B",
+       "text": "They find adverse selection disciplines collusion. As informed trading grows, learned quotes retreat toward the competitive benchmark, so tacit collusion is likeliest where uninformed liquidity traders dominate."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveats?"
+      },
+      {
+       "speaker": "B",
+       "text": "The theory assumes finite states and actions, basins of attraction are found by simulation, and nothing is tested against field data yet."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: algorithmic collusion depends on market structure and design, which matters for regulators."
+      }
+     ]
+    },
+    {
+     "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+     "url": "https://arxiv.org/abs/2612.07863",
+     "fulltext": "https://arxiv.org/pdf/2612.07863",
+     "date": "2026-12-04",
+     "desc": "Evaluates GPT-4o as an emotion annotator for earnings-call utterances using a two-stage prompt with explanations, across ten configurations varying temperature and acoustic features. Low temperatures give stable, grounded labels, and experts show only a small, order-confounded preference for them. [arXiv cs.CL, submitted 2026-12-04]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper asks whether a large language model can label emotions in earnings calls reliably. Sam, why would anyone want that?"
+      },
+      {
+       "speaker": "B",
+       "text": "Because tone on an earnings call can move markets, but human annotators with finance expertise are scarce and expensive. So researchers at the University of Illinois tried GPT-4o as the annotator."
+      },
+      {
+       "speaker": "A",
+       "text": "How did they set it up?"
+      },
+      {
+       "speaker": "B",
+       "text": "A two-stage prompt. First the model summarizes the prepared remarks, then it labels each utterance conditioned on that summary, and writes a natural-language explanation for each label. They tested ten system configurations, adding acoustic features to some prompts and varying the temperature setting."
+      },
+      {
+       "speaker": "A",
+       "text": "And what counts as reliable when there's no gold standard?"
+      },
+      {
+       "speaker": "B",
+       "text": "They measure internal consistency across repeated responses, and also how consistent and well grounded the explanations are. Low temperature systems gave stable, grounded outputs. Explanation consistency moved only weakly, but consistently, with label agreement."
+      },
+      {
+       "speaker": "A",
+       "text": "Did people prefer the low temperature output?"
+      },
+      {
+       "speaker": "B",
+       "text": "Graduate students with domain expertise showed a small preference for it, though order effects confounded the result. They found no reliable preference between prompts with and without acoustic features. The authors also looked at Llama 3.3 and Claude Sonnet 4.6 for directional patterns."
+      },
+      {
+       "speaker": "A",
+       "text": "Any caveats?"
+      },
+      {
+       "speaker": "B",
+       "text": "Yes. Explanation consistency at low temperature did not help predict which labels would change at higher temperatures, beyond simple label agreement. So explanations are a weak diagnostic, not a magic one."
+      },
+      {
+       "speaker": "A",
+       "text": "So the takeaway is that careful prompt design and low temperature give steadier LLM annotations, and the paper offers an evaluation protocol for tasks without ground truth."
+      },
+      {
+       "speaker": "B",
+       "text": "Exactly, and for finance researchers that is a practical recipe for scaling up subjective text labeling."
+      }
+     ]
+    },
+    {
+     "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection",
+     "url": "https://arxiv.org/abs/2612.06476",
+     "fulltext": "https://arxiv.org/pdf/2612.06476",
+     "date": "2026-12-03",
+     "desc": "Presents a transformer pre-trained on merchant-level payment sequences for card fraud detection. On about 5M out-of-time payments it raises PR-AUC by 105% and recall at 1% false positives by 27% over a gradient-boosted tree baseline with 300+ engineered features. [arXiv cs.LG, submitted 2026-12-03]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Every card payment gets screened for fraud before approval. This paper, from the payment company Mollie with NVIDIA researchers, proposes a transformer called Chopper. Sam, what's new?"
+      },
+      {
+       "speaker": "B",
+       "text": "Most fraud models score a payment using features engineered by hand, like counts over fixed time windows. But patterns such as card testing, where a fraudster tries many stolen cards on one merchant within minutes, only show up across the merchant's stream of payments."
+      },
+      {
+       "speaker": "A",
+       "text": "So Chopper reads that stream directly."
+      },
+      {
+       "speaker": "B",
+       "text": "Right. It takes up to 512 recent payments for a merchant, each with many attributes, and alternates two kinds of attention: across the attributes of one payment, and across payments through a small set of summary tokens, which keeps cost manageable."
+      },
+      {
+       "speaker": "A",
+       "text": "Fraud labels are scarce, so how do they train it?"
+      },
+      {
+       "speaker": "B",
+       "text": "They pre-train on unlabeled payment sequences by masking rectangular patches that span consecutive payments and groups of related attributes, then fine-tune on the fraud labels. Masking single cells would be too easy because values can be copied from neighbors."
+      },
+      {
+       "speaker": "A",
+       "text": "There were two other design ideas."
+      },
+      {
+       "speaker": "B",
+       "text": "One is rank tokenization. Identity fields like card number or email have millions of values, so instead of embedding each, the model records how frequently a value repeats within the sequence. The other pairs the merchant's recent payments with a fraud-enriched historical block, built so no label leaks."
+      },
+      {
+       "speaker": "A",
+       "text": "Results?"
+      },
+      {
+       "speaker": "B",
+       "text": "On an out-of-time month of about five million payments, Chopper beat a gradient-boosted tree baseline that had more than 300 engineered context features. It improved precision-recall AUC by 105 percent, recall by 27 percent and partial ROC AUC by 12 percent at a one percent false positive rate, averaged over five seeds."
+      },
+      {
+       "speaker": "A",
+       "text": "Limits?"
+      },
+      {
+       "speaker": "B",
+       "text": "The ablations are single runs, some hyperparameters were set heuristically, and it was only tested as a standalone model at one company."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: sequence models can beat feature engineering in payment fraud."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Nvidia shares fall 4% in pre-market trading after delay to quarterly report",
+     "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a",
+     "fulltext": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a",
+     "date": "2026-12-07",
+     "desc": "Nvidia stock fell about 4% before the open after the chipmaker postponed its quarterly report. Other coverage ties the delay to a board investigation into CEO Jensen Huang and export-control practices, following his Senate testimony. [Financial Times, published 2026-12-07]"
+    },
+    {
+     "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+     "date": "2026-12-07",
+     "desc": "Neoclouds that supply AI computing to firms such as Microsoft, Meta and Anthropic are now forecast to spend roughly 40% less through 2030 than previously projected. Financing, permitting and construction challenges for data centers are the cause. [Bloomberg, published 2026-12-07]"
+    },
+    {
+     "title": "Samsung’s Pricey Modexus Deal Shows Heated AI Cooling Race",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-pricey-modexus-deal-shows-heated-race-for-ai-cooling",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-07/samsung-s-pricey-modexus-deal-shows-heated-race-for-ai-cooling",
+     "date": "2026-12-07",
+     "desc": "Samsung's potential takeover of Modexus Solutions at a $15 billion enterprise value reflects the premium the memory maker will pay for a bigger share of AI infrastructure. [Bloomberg, published 2026-12-07]"
+    },
+    {
+     "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+     "url": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f",
+     "fulltext": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f",
+     "date": "2026-12-07",
+     "desc": "AI breakthroughs in cryptography have set off an effort to reinforce bitcoin and similar digital currencies. A related WSJ report says bitcoin recovered after OpenAI and Anthropic sought to ease concerns about newly found weaknesses; published research so far describes paper attacks with no real-world impact. [WSJ, published 2026-12-07]"
+    },
+    {
+     "title": "Severe Encryption Risks Spur Rare Show of Unity Among AI Titans",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
+     "date": "2026-12-06",
+     "desc": "Fears that frontier AI models could breach systems protecting private data have led top US AI labs to comply with stern warnings from Washington, with the NSA reportedly weighing curbs on AI-powered cryptography work. [Bloomberg, published 2026-12-06]"
+    },
+    {
+     "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
+     "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+     "fulltext": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+     "date": "2026-12-07",
+     "desc": "A WPP Media forecast raises 2026 ad growth to 11%, with generative search the fastest-growing category and expected to reach nearly $23 billion next year. [WSJ, published 2026-12-07]"
+    },
+    {
+     "title": "Ackman’s Hedge Fund Invested in Legora After Legal Team’s Switch",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch",
+     "date": "2026-12-07",
+     "desc": "Bill Ackman's fund put $20 million into Swedish legal-AI startup Legora after its own legal team moved to the software from rival Harvey, he said on X. [Bloomberg, published 2026-12-07]"
+    },
+    {
+     "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "fulltext": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "date": "2026-12-07",
+     "desc": "A Times analysis finds dozens of Southeast Asian data center projects with deep ties to China, many backed by billions in American investment. [NYT, published 2026-12-07]"
+    },
+    {
+     "title": "Can A.I. Help Houses Go Up Faster?",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+     "fulltext": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+     "date": "2026-12-07",
+     "desc": "Companies are selling AI tools to cut the bureaucratic delays in home-building permitting, a major cause of slow housing construction. [NYT, published 2026-12-07]"
+    },
+    {
+     "title": "Asset managers revamp their websites to lure AI agents",
+     "url": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1",
+     "fulltext": "https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1",
+     "date": "2026-12-07",
+     "desc": "Fund groups including BlackRock and Vanguard are redesigning their sites to attract traffic as consumers turn to AI for financial advice. [Financial Times, published 2026-12-07]"
+    },
+    {
+     "title": "Will AI kill the fine art of bank dealmaking?",
+     "url": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf",
+     "fulltext": "https://www.ft.com/content/5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf",
+     "date": "2026-12-07",
+     "desc": "Financial institutions are launching training programmes to preserve personal skills among staff after AI-related job cuts. [Financial Times, published 2026-12-07]"
+    },
+    {
+     "title": "Europe’s carmakers in AI face off with Chinese",
+     "url": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5",
+     "fulltext": "https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5",
+     "date": "2026-12-07",
+     "desc": "Volkswagen, Renault and other groups are using AI to raise productivity and match Chinese rivals' development speed. [Financial Times, published 2026-12-07]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the Daily AI Research Digest for December seventh, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today is heavy on markets and infrastructure, plus three new finance papers."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with news. The Financial Times reports Nvidia shares fell about four percent before the open after it delayed its quarterly report."
+  },
+  {
+   "speaker": "B",
+   "text": "Other coverage links the delay to a board investigation into the chief executive's export control practices after his Senate testimony. It's a reminder of how much of the market rides on one company."
+  },
+  {
+   "speaker": "A",
+   "text": "Related, Bloomberg says neoclouds, the firms renting AI computing to Microsoft, Meta and Anthropic, are forecast to spend about forty percent less through twenty thirty than previously expected."
+  },
+  {
+   "speaker": "B",
+   "text": "The reasons are financing, permitting and construction hurdles for data centers. Cooling is the opposite story: Samsung is in talks to buy Modexus at a fifteen billion dollar enterprise value."
+  },
+  {
+   "speaker": "A",
+   "text": "Then there's the bitcoin scare. The Wall Street Journal reports backers are racing to reinforce defenses amid fears about AI and cryptography."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg adds that top AI labs are cooperating with Washington warnings, and the NSA is reportedly weighing curbs. But published research so far describes attacks on paper only, with no real-world impact."
+  },
+  {
+   "speaker": "A",
+   "text": "On adoption, WPP Media raised its twenty twenty-six advertising growth forecast to eleven percent, with generative search the fastest-growing category, near twenty-three billion dollars next year."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, Bill Ackman's fund invested twenty million dollars in the legal AI startup Legora after his own legal team switched to it from Harvey."
+  },
+  {
+   "speaker": "A",
+   "text": "The New York Times has two stories: AI tools to speed up home building permits, and an analysis showing many Southeast Asian data centers have deep ties to China, with big American investment behind them."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Financial Times says asset managers like BlackRock and Vanguard are redesigning websites for AI agents, while banks train staff to keep personal dealmaking skills after AI job cuts."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the papers. First, BATTLE, a reinforcement learning algorithm for studying algorithmic collusion."
+  },
+  {
+   "speaker": "B",
+   "text": "The authors find collusion is contingent, not inevitable. It depends on initial policies and patience, and in market making, more informed trading pushes quotes back toward competitive levels."
+  },
+  {
+   "speaker": "A",
+   "text": "Second, a study using GPT-4o to label emotions in earnings calls. Low temperature settings gave stable, grounded labels."
+  },
+  {
+   "speaker": "B",
+   "text": "And third, Chopper, a transformer for card fraud detection from Mollie and NVIDIA researchers. On about five million payments it more than doubled precision-recall AUC versus a tree model with over three hundred engineered features."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a big gain, though it's from one company's data."
+  },
+  {
+   "speaker": "B",
+   "text": "True. Overall, the theme today is that AI's economic footprint is showing up in capital spending, security worries and everyday finance."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening. Full summaries and audio explainers are in the web archive."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-06 (last run) → 2026-12-07. All sources reachable; SSRN searches and newsletters were not used this run (no forwarded newsletters in the inbox). News summaries rely on feed teasers plus web searches."
+}
