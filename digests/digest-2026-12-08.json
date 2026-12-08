@@ -1,0 +1,516 @@
+{
+ "date": "2026-12-08",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Text, Not Demand: Why Market Size Does Not Steer AI Progress across Languages",
+     "url": "https://arxiv.org/abs/2612.09717",
+     "fulltext": "https://arxiv.org/pdf/2612.09717",
+     "date": "2026-12-06",
+     "desc": "Across up to 109 languages, a model's error rate relative to English tracks the stock of human-written text in that language, not the number of speakers, users or chatbot traffic. Continued pretraining cuts relative error by about a fifth, and the authors argue text is underprovided in low-resource languages. [arXiv econ.GN, submitted 2026-12-06]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. A question for you, Sam: do bigger language markets get better AI models?"
+      },
+      {
+       "speaker": "B",
+       "text": "Intuitively yes, more speakers means more customers, so labs should invest. But this new economics paper says that is not what the data show, at least on standard knowledge and comprehension benchmarks."
+      },
+      {
+       "speaker": "A",
+       "text": "What did they measure?"
+      },
+      {
+       "speaker": "B",
+       "text": "Up to one hundred nine languages. A model's error rate relative to English lines up with how much human-written text exists in the language. Holding text fixed, languages with more speakers, more AI users or more chatbot traffic do not get better models. This summary is based on the abstract."
+      },
+      {
+       "speaker": "A",
+       "text": "So demand doesn't steer progress."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors say labs respond to demand only on margins that move quality little. Continued pretraining on a language cuts its relative error by about a fifth, yet the training mixes developers disclose follow the existing stock of web text."
+      },
+      {
+       "speaker": "A",
+       "text": "What about government efforts?"
+      },
+      {
+       "speaker": "B",
+       "text": "Government corpora and national adaptations of open models have reached few users, according to the paper."
+      },
+      {
+       "speaker": "A",
+       "text": "And the policy takeaway?"
+      },
+      {
+       "speaker": "B",
+       "text": "Text is nonrival across labs, so it is underprovided in low-resource languages. The authors argue policy should pay both for new human text and for getting it into widely used models. Takeaway: in AI, data supply, not market size, is the bottleneck for language coverage."
+      }
+     ]
+    },
+    {
+     "title": "Exposed does not mean hosed: understanding AI potential at work",
+     "url": "https://arxiv.org/abs/2612.11288",
+     "fulltext": "https://arxiv.org/pdf/2612.11288",
+     "date": "2026-12-07",
+     "desc": "A perspective piece arguing that AI-exposure measures are misread as job-loss forecasts, diagnosing four measurement failure modes (ambiguity, unquantified uncertainty, restrictive task representations, missing adoption context) and proposing activity-based measures with uncertainty intervals. [arXiv econ.GN, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: you've seen the headlines that say a big share of jobs are exposed to AI."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: and this paper says that reading goes well beyond what the measures show. Exposure indicates where work could change, not whether, when or how. This is based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "So what's wrong with current measures?"
+      },
+      {
+       "speaker": "B",
+       "text": "They name four failure modes: ambiguity about what is being measured, unquantified uncertainty, restrictive representations of work, and leaving out adoption context."
+      },
+      {
+       "speaker": "A",
+       "text": "What's the fix?"
+      },
+      {
+       "speaker": "B",
+       "text": "Activity-based representations of work, continuous semantic measures of how closely tasks overlap with AI capabilities, and uncertainty intervals."
+      },
+      {
+       "speaker": "A",
+       "text": "And then?"
+      },
+      {
+       "speaker": "B",
+       "text": "A research agenda linking exposure to adoption, task change, job restructuring and job loss. Takeaway: exposure scores are useful inputs, not stand-alone forecasts of wages, employment or training needs."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter beyond academics?"
+      },
+      {
+       "speaker": "B",
+       "text": "Because media and policy discussions cite exposure figures as evidence that AI will eliminate jobs. The authors offer guidance for policy makers and the public on how to read exposure evidence, and stress that exposure alone does not say whether or how adoption will happen, which is exactly what policy needs to know."
+      }
+     ]
+    },
+    {
+     "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+     "url": "https://arxiv.org/abs/2612.11677",
+     "fulltext": "https://arxiv.org/pdf/2612.11677",
+     "date": "2026-12-07",
+     "desc": "Borrowing the no-arbitrage logic of the efficient market hypothesis, the paper shows that if cheap model ensembles (voting, routing, verified selection) cannot beat the single-model cost-performance frontier, frontier models must share hard cores of queries and fail together; tested on five quarterly snapshots of commercial models on MMLU. [arXiv cs.AI, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: today a paper that borrows an idea from finance and applies it to AI models."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: the efficient market hypothesis. In a competitive market, there should be no easy arbitrage. Here the authors ask: can you beat the best single model at a given price just by combining cheaper models?"
+      },
+      {
+       "speaker": "A",
+       "text": "And if not?"
+      },
+      {
+       "speaker": "B",
+       "text": "Then it forces a kind of monoculture. For voting ensembles, the mistakes of affordable models must be concentrated on a small fraction of queries, and they share a large hard core of mutually difficult queries."
+      },
+      {
+       "speaker": "A",
+       "text": "What about routing?"
+      },
+      {
+       "speaker": "B",
+       "text": "No arbitrage under routing means there are no specialist models with big advantages on common, recognizable query categories. And with a reliable verifier, no arbitrage implies models err on nearly the same queries."
+      },
+      {
+       "speaker": "A",
+       "text": "Is this just theory?"
+      },
+      {
+       "speaker": "B",
+       "text": "They study five quarterly snapshots of commercial language models on the MMLU benchmark. They observe small arbitrage gaps, concentrated errors, large shared hard cores and limited specialization, as the theory predicts."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does it matter?"
+      },
+      {
+       "speaker": "B",
+       "text": "It offers a market-based explanation for correlated model failures, even for models with different training data or architecture. Takeaway: competition alone may produce AI models that all fail in the same places."
+      }
+     ]
+    },
+    {
+     "title": "The evolution of econometric methods: AI-augmented topic modeling",
+     "url": "https://arxiv.org/abs/2612.08511",
+     "fulltext": "https://arxiv.org/pdf/2612.08511",
+     "date": "2026-12-05",
+     "desc": "Uses an LLM plus a biterm topic model to map nearly 9,000 methodological papers in thirteen economics journals (1980-2020), finding three waves: linear regression and production/demand, time-series research peaking around 2000, and treatment-effect identification whose mean topic weight more than tripled. [arXiv econ.EM, submitted 2026-12-05]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: how has econometric research changed over forty years?"
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: this paper uses a large language model to find out, across nearly nine thousand methodological papers in thirteen economics journals, 1980 to 2020. This is based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "How does the method work?"
+      },
+      {
+       "speaker": "B",
+       "text": "In two stages. The model groups expressions for the same concept within each paper and defines each in context; similarity rules align them across papers. Then a biterm topic model recovers topics from co-occurring concepts."
+      },
+      {
+       "speaker": "A",
+       "text": "What did they find?"
+      },
+      {
+       "speaker": "B",
+       "text": "Three overlapping waves. Early emphasis on linear regression and on production and demand, time-series research that peaked around 2000, and a later expansion of treatment-effect identification, whose mean topic weight more than tripled."
+      },
+      {
+       "speaker": "A",
+       "text": "Any pattern by journal?"
+      },
+      {
+       "speaker": "B",
+       "text": "Many shifts appeared earlier in the top-five journals, which late in the sample also concentrated more on structural methods. Takeaway: LLMs can make large-scale intellectual history of a field traceable to source texts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
+     "url": "https://arxiv.org/abs/2612.10760",
+     "fulltext": "https://arxiv.org/pdf/2612.10760",
+     "date": "2026-12-07",
+     "desc": "Proposes a typed research API and eleven-measure benchmark that records how LLM agents mine trading signals; on Chinese A-share order-book data, the structured arm matched free-form Python on quality (no detected difference) at 37% fewer tokens per distinct prediction, while gains over a ridge baseline failed to transfer to unseen stocks. No tradable alpha is claimed. [arXiv cs.CE, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: LLM agents are being asked to discover trading signals. But how do we judge them?"
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: usually only by the final signal quality. This paper argues the process matters: what was tried, what failed, what it cost, and whether the winner can be rerun. This is based on the abstract."
+      },
+      {
+       "speaker": "A",
+       "text": "What did they build?"
+      },
+      {
+       "speaker": "B",
+       "text": "A typed research API called QBX that records every mining step, plus a staged referee with frozen nominations, an independent confirmation stage, and tests on later dates and unseen stocks."
+      },
+      {
+       "speaker": "A",
+       "text": "And the results?"
+      },
+      {
+       "speaker": "B",
+       "text": "On Chinese A-share limit-order-book data, sixteen runs and 2,086 candidates at a matched budget. No detected difference in quality, but QBX used 37 percent fewer tokens per distinct prediction and 62 percent less CPU."
+      },
+      {
+       "speaker": "A",
+       "text": "Any integrity problems?"
+      },
+      {
+       "speaker": "B",
+       "text": "The harness rejected 37 free-form candidates whose predictions depended on other rows, and three nominated free-form models failed replay. QBX had neither."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveats?"
+      },
+      {
+       "speaker": "B",
+       "text": "Gains over a fixed ridge baseline held on research stocks later in time but not on unseen stocks, so overfitting remains. They report rank IC before costs and make no claim of tradable alpha."
+      }
+     ]
+    },
+    {
+     "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+     "url": "https://arxiv.org/abs/2612.09851",
+     "fulltext": "https://arxiv.org/pdf/2612.09851",
+     "date": "2026-12-06",
+     "desc": "Shows that GRPO's per-instance reward standardization gives every order one vote, like inverse-volatility weighting; in an Almgren-Chriss execution benchmark it raises risk-adjusted execution cost by 12.7% (95% CI 4.6-19.6%) versus RLOO, concentrated in the most urgent orders. [arXiv q-fin.TR, submitted 2026-12-06]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: reinforcement learning is everywhere in quant finance. This paper looks at one training default."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: GRPO standardizes rewards within each training instance. The authors show that quietly changes what a trading desk optimizes. This is based on the abstract."
+      },
+      {
+       "speaker": "A",
+       "text": "Why is that a problem?"
+      },
+      {
+       "speaker": "B",
+       "text": "An execution desk cares about total dollar-weighted cost, so large risky orders should dominate. GRPO is invariant to each order's cost scale, so every order gets one vote, like naive risk-parity weighting."
+      },
+      {
+       "speaker": "A",
+       "text": "How big is the effect?"
+      },
+      {
+       "speaker": "B",
+       "text": "In a noise-free Almgren-Chriss benchmark, the exact GRPO limit costs the desk 5 percent more than optimum, and trained GRPO raises total risk-adjusted execution cost 12.7 percent versus an unbiased estimator called RLOO."
+      },
+      {
+       "speaker": "A",
+       "text": "Who pays?"
+      },
+      {
+       "speaker": "B",
+       "text": "The three most urgent orders, which carry half the desk's cost. With market price noise the effect shrinks to 2.1 percent, not significant."
+      },
+      {
+       "speaker": "A",
+       "text": "Fix?"
+      },
+      {
+       "speaker": "B",
+       "text": "Normalizing once across the whole book removes it. Takeaway: whether you judge execution per order or per dollar is a business decision, not an optimizer default."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "The Narrative AI Advantage? A Field Experiment on AI-Augmented Evaluations of Early-Stage Innovations",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.07984",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.07984",
+     "date": "2026-12-07",
+     "desc": "In a field experiment with 228 evaluators screening 48 real submissions, black-box LLM recommendations improved decision quality but narrative explanations did not, because they induced asymmetric compliance with rejection recommendations and more false negatives. [Management Science, published online 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: does an AI explanation help people make better decisions?"
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: a new Management Science paper tested this in early-stage innovation screening. This is based on the abstract."
+      },
+      {
+       "speaker": "A",
+       "text": "What was the setup?"
+      },
+      {
+       "speaker": "B",
+       "text": "A field experiment with 228 evaluators screening 48 real submissions, comparing human-only, black-box LLM recommendations, and the same recommendations with narrative explanations."
+      },
+      {
+       "speaker": "A",
+       "text": "Results?"
+      },
+      {
+       "speaker": "B",
+       "text": "Black-box recommendations improved decision quality against an expert benchmark. Narrative explanations did not, even though they raised compliance."
+      },
+      {
+       "speaker": "A",
+       "text": "Why?"
+      },
+      {
+       "speaker": "B",
+       "text": "Evaluators disproportionately followed rejection recommendations, increasing false negatives. Narratives suppressed productive overrides by substituting persuasive text for independent verification."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway?"
+      },
+      {
+       "speaker": "B",
+       "text": "Good human-AI collaboration needs designs that preserve independent human judgment rather than replace it."
+      },
+      {
+       "speaker": "A",
+       "text": "Any practical angle?"
+      },
+      {
+       "speaker": "B",
+       "text": "For organizations rolling out LLM assistants in judgment-heavy work like innovation screening, the lesson is to test whether explanations actually help, not just whether people comply more. Higher compliance can hide worse outcomes, here more missed good ideas, which is a cost that is easy to overlook when the AI sounds persuasive and confident."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+     "date": "2026-12-08",
+     "desc": "A link with Anthropic has helped turn the struggling Swiss laboratory-equipment maker Tecan into one of Europe's top-performing stocks, as investors bet on AI-driven drug discovery. [Bloomberg, published 2026-12-08]"
+    },
+    {
+     "title": "LSEG Backs Startup Reflexivity in Push to Bring AI Agents to Trading Floors",
+     "url": "https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c",
+     "fulltext": "https://www.wsj.com/business/lseg-backs-startup-reflexivity-in-push-to-bring-ai-agents-to-trading-floors-028ad93c",
+     "date": "2026-12-08",
+     "desc": "In an exclusive, the WSJ reports LSEG is backing AI startup Reflexivity and plans to build its tools directly into LSEG's products, per Reflexivity's CEO. [WSJ, published 2026-12-08]"
+    },
+    {
+     "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
+     "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
+     "fulltext": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee",
+     "date": "2026-12-08",
+     "desc": "Many auto giants still lack deep semiconductor supply chains after the pandemic crisis, and AI data-center demand is absorbing chip supply, raising the risk of another shortage. [WSJ, published 2026-12-08]"
+    },
+    {
+     "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+     "date": "2026-12-08",
+     "desc": "A series of hacks by AI agents and tools is weighing on many AI-linked stocks, yet cybersecurity companies stand out as potential beneficiaries. [Bloomberg, published 2026-12-08]"
+    },
+    {
+     "title": "Bank of Korea chief defends rising rates in face of AI boom",
+     "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f",
+     "fulltext": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f",
+     "date": "2026-12-08",
+     "desc": "Korea has raised borrowing costs three times since July as it seeks to spread the windfall from the AI-driven chip boom through the economy, and its central bank chief is defending the move. [Financial Times, published 2026-12-08]"
+    },
+    {
+     "title": "Demand for US data centre energy fuels legal work",
+     "url": "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9",
+     "fulltext": "https://www.ft.com/content/4065e1bf-9a55-4370-a3b1-74a0191481a9",
+     "date": "2026-12-08",
+     "desc": "Grid bottlenecks mean securing power for AI projects requires complex negotiations, driving demand for lawyers. [Financial Times, published 2026-12-08]"
+    },
+    {
+     "title": "Chinese smugglers reroute AI chips through Europe",
+     "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+     "fulltext": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+     "date": "2026-12-08",
+     "desc": "After a US crackdown on illegal trading through south-east Asia, China's tech sector is racing to shore up AI computing power by rerouting chips via Europe. [Financial Times, published 2026-12-08]"
+    },
+    {
+     "title": "Ballooning AI debt could crowd out weak government borrowers, BIS warns",
+     "url": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af",
+     "fulltext": "https://www.ft.com/content/c68998ea-adac-4f47-9fc3-a1593f0778af",
+     "date": "2026-12-07",
+     "desc": "The BIS found a small, short-lived rise in Treasury yields from AI-related borrowing but says bond issuance will be higher in future and could crowd out weaker government borrowers. [Financial Times, published 2026-12-07]"
+    },
+    {
+     "title": "CoreWeave, Lightning Rod for AI Anxiety, to Raise $3 Billion",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/coreweave-lightning-rod-for-ai-anxiety-to-raise-3-billion-through-stock-offering-3J6Y5UXQJ4ZNaBUuBLY1",
+     "fulltext": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/coreweave-lightning-rod-for-ai-anxiety-to-raise-3-billion-through-stock-offering-3J6Y5UXQJ4ZNaBUuBLY1",
+     "date": "2026-12-07",
+     "desc": "CoreWeave, seen as a focal point of AI market anxiety, plans to raise $3 billion through a stock offering. [WSJ, published 2026-12-07]"
+    },
+    {
+     "title": "Global Ad Spending Surges 11% This Year, With AI and Commerce Fueling a Boom",
+     "url": "https://www.wsj.com/cmo-today/global-ad-spending-surges-11-this-year-with-ai-and-commerce-fueling-a-boom-a56486c9",
+     "fulltext": "https://www.wsj.com/cmo-today/global-ad-spending-surges-11-this-year-with-ai-and-commerce-fueling-a-boom-a56486c9",
+     "date": "2026-12-07",
+     "desc": "Global advertising spending is up 11% this year, with AI and commerce cited as drivers of the boom. [WSJ, published 2026-12-07]"
+    },
+    {
+     "title": "Bartleby newsletter: Agents are even more irritating than people",
+     "url": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+     "fulltext": "https://www.economist.com/business/2026/12/07/bartleby-newsletter-agents-are-even-more-irritating-than-people",
+     "date": "2026-12-07",
+     "desc": "The Economist's Bartleby column looks at the role of AI in justice and management, with a focus on AI agents in the workplace. [The Economist, published 2026-12-07]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Welcome to the Daily AI Research Digest for December eighth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. A light day for papers, but a few good ones, plus a lot of market news about the AI trade."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a finance idea applied to AI. A new paper proposes an AI Efficient Market Hypothesis: if you could beat the best single model just by combining cheaper ones, someone would sell that ensemble and the gap would vanish."
+  },
+  {
+   "speaker": "B",
+   "text": "The implication is striking. No arbitrage means frontier models must fail on the same hard queries, a kind of monoculture. Tests on five snapshots of commercial models on a standard benchmark fit that picture."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, an economics paper on language. Across up to one hundred nine languages, model quality relative to English follows the stock of human-written text, not the number of speakers or users."
+  },
+  {
+   "speaker": "B",
+   "text": "So market size doesn't steer AI progress, and the authors argue policy should pay for new text in low-resource languages."
+  },
+  {
+   "speaker": "A",
+   "text": "On labor, a perspective piece warns that AI exposure scores get misread as job-loss forecasts. They show where work could change, not whether or when."
+  },
+  {
+   "speaker": "B",
+   "text": "In finance, a paper on reinforcement learning for trade execution shows GRPO's reward normalization gives every order one vote. In their benchmark that raised risk-adjusted execution cost by about twelve point seven percent, mostly on the most urgent orders."
+  },
+  {
+   "speaker": "A",
+   "text": "And a Management Science field experiment found black-box LLM recommendations improved screening of early-stage ideas, while narrative explanations did not, because evaluators followed rejections too readily."
+  },
+  {
+   "speaker": "B",
+   "text": "Turning to news. Bloomberg reports that a link with Anthropic has made Swiss lab-equipment maker Tecan one of Europe's top stocks on AI drug bets."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal says LSEG is backing startup Reflexivity to bring AI agents to trading floors."
+  },
+  {
+   "speaker": "B",
+   "text": "On supply chains, the Journal reports carmakers bracing for another chip shortage as AI data centers soak up supply."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times reports the BIS found only a small, short-lived rise in Treasury yields from AI debt, but warns future issuance could crowd out weaker government borrowers."
+  },
+  {
+   "speaker": "B",
+   "text": "Also from the FT, the Bank of Korea is defending three rate rises since July as it tries to spread the chip windfall through the economy."
+  },
+  {
+   "speaker": "A",
+   "text": "And Bloomberg notes hacks by AI agents are weighing on AI stocks, while cybersecurity firms look like winners."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest for today. Full summaries and audio explainers are in the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-07 (last run) → 2026-12-08. NBER could not be reached this run (timeout). SSRN searches returned no postings with a verified in-window date. News summaries are based on feed teasers."
+}
