@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-09",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "The Carbon Cost of Computing: AI, Data Externalities, and Climate Policy",
+     "url": "https://arxiv.org/abs/2612.13560",
+     "fulltext": "https://arxiv.org/pdf/2612.13560",
+     "date": "2026-12-08",
+     "desc": "A dynamic general-equilibrium model of AI built on carbon-intensive compute and unpriced household data, calibrated to the US, finds AI raises emissions by 6.3-22.9 percent at the first best and that the welfare-maximizing carbon tax is 62 percent below the Pigouvian benchmark when market power and the data externality go uncorrected; combining carbon pricing with a markup subsidy and a payment for data yields gains equal to $152 billion of annual consumption. [arXiv econ.GN, submitted 2026-12-08]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today we're looking at a new arXiv paper on the carbon cost of computing. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The question is how AI adoption changes emissions, and what the right carbon price should be when AI is built on energy-hungry compute."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors build a dynamic general-equilibrium model where AI services use carbon-intensive compute and also use household-generated data that nobody pays for."
+      },
+      {
+       "speaker": "B",
+       "text": "Calibrated to the United States, AI raises emissions in every productivity scenario. At the first best, emissions rise by about six to twenty-three percent."
+      },
+      {
+       "speaker": "A",
+       "text": "And the social cost of carbon goes up too, to roughly twenty-four to thirty-two dollars per tonne for domestic damages, and over a hundred and twenty for global damages."
+      },
+      {
+       "speaker": "B",
+       "text": "The twist is policy. If a government can only add a carbon tax while market power and the data externality remain, the best tax is sixty-two percent below the textbook level, because taxing carbon also chokes off productive AI use."
+      },
+      {
+       "speaker": "A",
+       "text": "Fixing all three together, carbon pricing, a subsidy for the generative AI markup, and payment for data, gives welfare gains worth about a hundred and fifty-two billion dollars of annual consumption."
+      },
+      {
+       "speaker": "B",
+       "text": "Caveat: it's a calibrated model, so results depend on its assumptions. Takeaway: climate policy for AI shouldn't be set in isolation from market power and data."
+      }
+     ]
+    },
+    {
+     "title": "When Better AI Negotiators Make Worse Markets",
+     "url": "https://arxiv.org/abs/2612.11839",
+     "fulltext": "https://arxiv.org/pdf/2612.11839",
+     "date": "2026-12-06",
+     "desc": "A model of delegation shows loyal AI delegates keep principals candid while socially concerned ones undermine truthful disclosure; in bilateral-trade tests of eight frontier models, seven capture 99.5-100% of available surplus when principals are candid, yet principals gain from shading reports, and a one-sided communication equilibrium collapses welfare below no-chat levels. [arXiv econ.TH, submitted 2026-12-06]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Next, a paper asking what happens when AI agents negotiate for us. This is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The core issue: a delegate needs information from the principal, but the principal has their own incentives over what that information does."
+      },
+      {
+       "speaker": "A",
+       "text": "In their model, loyal delegates keep principals candid, while giving AIs social concern makes truthful disclosure break down."
+      },
+      {
+       "speaker": "B",
+       "text": "They also show that if you can redesign the rules, social goals can be achieved with loyal delegates and truthful reporting. So those goals belong in the institution."
+      },
+      {
+       "speaker": "A",
+       "text": "Empirically, they test eight frontier language models as delegates in a bilateral trade game. When principals are candid, seven of eight get ninety-nine and a half to a hundred percent of the available surplus, better than human strangers."
+      },
+      {
+       "speaker": "B",
+       "text": "But because the price moves with what the delegate learns, principals gain by shading what they report."
+      },
+      {
+       "speaker": "A",
+       "text": "Holding the other side fixed, communication collapses to one coarse message plus exit, and welfare falls below what the models achieve without talking."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: evaluating AI delegates with fixed user preferences may miss how the incentives to disclose change."
+      }
+     ]
+    },
+    {
+     "title": "Chat-First Data Analytics",
+     "url": "https://arxiv.org/abs/2612.11415",
+     "fulltext": "https://arxiv.org/pdf/2612.11415",
+     "date": "2026-12-07",
+     "desc": "Proposes prompt2analytics, a Rust econometrics library exposed via the Model Context Protocol in which an LLM only interprets intent and picks tools while 143 pre-validated methods compute results; an end-to-end evaluation completes 95.8% of scored steps, and a 3B-parameter model scores 84% on a 96-prompt benchmark, about nine points below the best cloud model. [arXiv econ.EM, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is about using chat to do econometrics, based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Many people upload data to a chatbot and ask for an analysis, but the generated code is hard to verify, hard to reproduce, and raises privacy problems."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors propose chat-first analytics: the language model interprets intent and selects tools, but pre-validated methods do the computing, and only metadata and aggregates are sent, never the dataset."
+      },
+      {
+       "speaker": "B",
+       "text": "Their library, prompt2analytics, is written in Rust and connects through the Model Context Protocol. It exposes one hundred forty-three statistical methods, with core estimators checked against R reference cases."
+      },
+      {
+       "speaker": "A",
+       "text": "In an end-to-end test it completes ninety-five point eight percent of scored steps with perfect context retention."
+      },
+      {
+       "speaker": "B",
+       "text": "In a benchmark of six models and ninety-six prompts, even a three-billion-parameter model scores eighty-four percent, about nine points below the best cloud model."
+      },
+      {
+       "speaker": "A",
+       "text": "So private, local use on consumer hardware looks practical. Takeaway: separate the language from the math."
+      }
+     ]
+    },
+    {
+     "title": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
+     "url": "https://arxiv.org/abs/2612.07826",
+     "fulltext": "https://arxiv.org/pdf/2612.07826",
+     "date": "2026-12-04",
+     "desc": "Compares VAR, tree ensembles, support vector regression and LSTM networks on five simulated scenarios and seven Italian monthly macro indicators; VAR wins in linear stationary settings, boosting and SVR in sharp or irregular series, and LSTMs in nonlinear, cyclical and time-varying-volatility settings, including best forecasts for three Italian indicators. [arXiv econ.EM, submitted 2026-12-04]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A forecasting horse race now, based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors compare classic VAR models, tree ensembles like random forests and XGBoost, support vector regression, and LSTM neural networks."
+      },
+      {
+       "speaker": "A",
+       "text": "They use five simulated scenarios, such as seasonality, outliers and changing volatility, plus seven monthly Italian macroeconomic indicators."
+      },
+      {
+       "speaker": "B",
+       "text": "The pattern is consistent: VAR is strong in linear, stationary settings; boosting and support vector methods hold up when series are jumpy or irregular."
+      },
+      {
+       "speaker": "A",
+       "text": "LSTMs do best with nonlinear patterns, persistent cycles and time-varying volatility."
+      },
+      {
+       "speaker": "B",
+       "text": "In the Italian data, LSTMs forecast best for the business production balance, the composite leading indicator and order books, capturing both the COVID contraction and rebound."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: no single model wins; the right tool depends on the data's behavior."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does this matter for economists? Forecasting macro indicators is routine work at central banks and firms, and people often assume newer deep learning methods must beat older econometrics."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper's answer is that it depends. Where the data are linear and stationary, plain vector autoregression is hard to beat, and it is also simple and transparent."
+      },
+      {
+       "speaker": "B",
+       "text": "The study's caveat is that the simulations are stylized and the empirical test covers only seven Italian series, so the ranking may not carry over everywhere. The abstract is all we have here, so details of the tuning are unknown."
+      },
+      {
+       "speaker": "A",
+       "text": "So the practical lesson is to match the model to the data's features, and to keep a simple benchmark in the lineup."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Look-Ahead Bias and Point-in-Time Modeling in LLM-Based Financial Forecasting: A Survey",
+     "url": "https://arxiv.org/abs/2612.13003",
+     "fulltext": "https://arxiv.org/pdf/2612.13003",
+     "date": "2026-12-08",
+     "desc": "The first survey on look-ahead bias in financial LLM applications, organizing work on point-in-time language models, mitigation for existing models and methods for detecting bias, and weighing trade-offs among temporal validity, capability, information preservation and cost. [arXiv q-fin.GN, submitted 2026-12-08]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A survey on a quiet problem in finance AI, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Language models are used for forecasting and investment analysis, but historical backtests are vulnerable to look-ahead bias, because the model may already encode information from after the decision date."
+      },
+      {
+       "speaker": "A",
+       "text": "This paper says it is the first survey dedicated to the issue, organizing three lines of work: point-in-time language models, mitigation for models not built that way, and methods to detect and measure the bias."
+      },
+      {
+       "speaker": "B",
+       "text": "It separates evidence of information availability, of forecasting use, and of actual performance impact."
+      },
+      {
+       "speaker": "A",
+       "text": "It also examines trade-offs among temporal validity, model capability, information preservation and compute cost."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: be skeptical of impressive LLM backtests until the leakage question is answered."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter? If a model was trained on text from after a historical test date, it may seem to predict well simply because it has effectively seen the answers."
+      },
+      {
+       "speaker": "B",
+       "text": "The survey's point is that the evidence is fragmented, because studies use different tasks and designs, so it tries to give a common structure."
+      },
+      {
+       "speaker": "A",
+       "text": "One approach is to train models only on data available up to a given date, another is to patch existing models, and a third is to build tests that detect leakage."
+      },
+      {
+       "speaker": "B",
+       "text": "The honest caveat is trade-offs: strict point-in-time models can be less capable or costlier, so there is no free fix. For anyone evaluating a financial AI product, ask how look-ahead was handled."
+      }
+     ]
+    },
+    {
+     "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+     "url": "https://arxiv.org/abs/2612.12087",
+     "fulltext": "https://arxiv.org/pdf/2612.12087",
+     "date": "2026-12-07",
+     "desc": "A dynamic competing-risks survival framework jointly models when a limit order fills and whether the fill is adversely selected, comparing GRU, Transformer, GRU-Transformer and Mamba encoders; all improve fill-timing prediction, toxicity detection is horizon-dependent, and Mamba is fastest and gives the largest toxic-cost reduction in a passive-order backtest. [arXiv q-fin.TR, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Now a market microstructure paper using deep learning, based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Passive limit orders risk adverse selection: informed traders fill you just before prices move against you."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors build a survival model that jointly predicts when an order fills and whether the fill will be toxic, updating as the order book changes."
+      },
+      {
+       "speaker": "B",
+       "text": "They compare four sequence encoders: GRU, Transformer, a hybrid, and Mamba."
+      },
+      {
+       "speaker": "A",
+       "text": "All improve fill-timing prediction. Toxicity detection depends on horizon: big gains at short horizons, none when a long horizon meets a rare toxic class."
+      },
+      {
+       "speaker": "B",
+       "text": "Mamba is fastest at small batch sizes and delivers the largest reduction in toxic cost in a backtest."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: linear-time models look attractive for live order management."
+      },
+      {
+       "speaker": "B",
+       "text": "Why should anyone care? Execution costs matter to every trader, and a limit order that fills only when the price is about to move against you is quietly expensive."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors point out that the popular Transformer approach is costly to re-evaluate each time the book updates, which is a problem for live trading."
+      },
+      {
+       "speaker": "B",
+       "text": "That is why the linear-time Mamba architecture is attractive: it keeps up with a fast-moving order book and cuts toxic cost the most in their backtest."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveat: no encoder wins both tasks, and toxicity detection fades at long horizons with rare toxic fills. This is from the abstract, so exact numbers are not covered."
+      }
+     ]
+    },
+    {
+     "title": "Structural Attention and Sentiment",
+     "url": "https://arxiv.org/abs/2612.09376",
+     "fulltext": "https://arxiv.org/pdf/2612.09376",
+     "date": "2026-12-06",
+     "desc": "Using over 500 million posts from Chinese investor platforms Guba and Xueqiu and machine-learning models with 415 firm characteristics, finds characteristics explain nearly half of attention variation but under one-tenth of sentiment, while characteristic-explained sentiment strongly predicts returns (negatively on Guba, positively on Xueqiu) and residual sentiment predicts higher returns on both. [arXiv q-fin.GN, submitted 2026-12-06]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Last finance paper, from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Researchers analyze more than five hundred million posts from two Chinese investor platforms, Guba and Xueqiu."
+      },
+      {
+       "speaker": "A",
+       "text": "They split attention and sentiment into a part explained by firm characteristics and a residual, using machine-learning models with four hundred fifteen characteristics."
+      },
+      {
+       "speaker": "B",
+       "text": "Attention is highly correlated across platforms and largely explained by characteristics, nearly half. Sentiment is barely correlated and less than a tenth is explained."
+      },
+      {
+       "speaker": "A",
+       "text": "Yet the explained part of sentiment predicts returns strongly, negatively on Guba and positively on Xueqiu, while residual sentiment predicts higher returns on both."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: how an investor community weighs profitability and investment shapes what sentiment means for returns."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter? Social media sentiment is a popular return signal, but this paper asks what sentiment actually captures once you account for what is already known about the firm."
+      },
+      {
+       "speaker": "B",
+       "text": "The finding that sentiment is mostly unexplained by characteristics, yet its explained part predicts returns, is surprising, and the sign differs across the two platforms."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors tie that to how each investor community weights characteristics such as profitability and investment, so the same words can carry different information in different communities."
+      },
+      {
+       "speaker": "B",
+       "text": "Caveat: this is Chinese retail investor data, so it may not generalize, and we are working only from the abstract. Still, it shows that machine-learning decompositions can reveal structure in noisy text signals."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+     "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+     "fulltext": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+     "date": "2026-12-09",
+     "desc": "Key usage measures reportedly show companies and developers shifting most of their AI usage from American frontier labs' models to cheaper models from Chinese upstarts, pressuring the US labs' business. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+     "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
+     "fulltext": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0",
+     "date": "2026-12-09",
+     "desc": "Per the teaser, many of the hottest AI-related stocks have lost nearly half their value within months, weighing on the broader market. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push",
+     "date": "2026-12-08",
+     "desc": "Samsung agreed to buy Modexus for $14.5 billion in a push into data-center infrastructure; the FT describes the target as a US data-centre cooling group and the deal as a record. [Bloomberg, published 2026-12-08]"
+    },
+    {
+     "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+     "date": "2026-12-09",
+     "desc": "British data-center startup Nscale is dropping its $1.65 billion deal for software startup Anyscale to ease a cash crunch, after delays in a credit backstop with Nvidia and a postponed IPO. [Bloomberg, published 2026-12-09]"
+    },
+    {
+     "title": "Cracks Emerge in Memory Supercycle After Threat to AI Demand",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
+     "date": "2026-12-08",
+     "desc": "The AI-fueled memory-chip supercycle that was expected to run into the next decade is starting to fray as threats to AI demand emerge. [Bloomberg, published 2026-12-08]"
+    },
+    {
+     "title": "U.S. Trade Deficit Spikes in October, Defying Trump's Goals",
+     "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+     "fulltext": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+     "date": "2026-12-08",
+     "desc": "The US trade deficit kept climbing in October as the country imports expensive AI chips to feed a data-center boom. [NYT, published 2026-12-08]"
+    },
+    {
+     "title": "AI Rush to Fuel Double-Digit Asia Bond Sales Gain, Banks Say",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-demand-to-drive-double-digit-asia-bond-sale-growth-banks-say",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-08/ai-demand-to-drive-double-digit-asia-bond-sale-growth-banks-say",
+     "date": "2026-12-08",
+     "desc": "Bankers expect soaring demand for AI computing capacity to drive double-digit growth in Asia-Pacific bond issuance next year, despite tighter US chip rules and volatile markets. [Bloomberg, published 2026-12-08]"
+    },
+    {
+     "title": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-09/private-lenders-push-neocloud-to-drop-chinese-client-xiaohongshu",
+     "date": "2026-12-09",
+     "desc": "Lenders to neocloud startup PaleBlueDot AI are reportedly pressing it to replace Chinese customers at some Asia facilities with non-Chinese clients to cut regulatory risk from recent US chip curbs. [Bloomberg, published 2026-12-09]"
+    },
+    {
+     "title": "German Manufacturers Eye Opportunity in AI Boom",
+     "url": "https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b",
+     "fulltext": "https://www.wsj.com/tech/ai/german-manufacturers-eye-opportunity-in-ai-boom-2f47012b",
+     "date": "2026-12-09",
+     "desc": "Rewiring German industry around AI faces steep hurdles, and business groups warn a lasting upswing will require deep structural reform. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Could A.I. Help Struggling American Farmers?",
+     "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+     "fulltext": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+     "date": "2026-12-08",
+     "desc": "As agriculture muddles through a debt-fueled crisis, some farmers see AI agents, robots and other tools as a possible way out. [NYT, published 2026-12-08]"
+    },
+    {
+     "title": "AI poses a greater jobs threat to women",
+     "url": "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af",
+     "fulltext": "https://www.ft.com/content/957b24d6-8271-445c-be50-5189c65182af",
+     "date": "2026-12-08",
+     "desc": "An FT piece argues AI poses a greater threat to women's jobs. [Financial Times, published 2026-12-08]"
+    },
+    {
+     "title": "Nvidia's Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+     "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+     "fulltext": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6",
+     "date": "2026-12-09",
+     "desc": "Whether PwC can rely on the Nvidia CEO's word could make or break his return to the company, as the chip-smuggling case widens. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Scotland sets out plans to 'significantly limit' new data centres",
+     "url": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee",
+     "fulltext": "https://www.ft.com/content/90fd63b5-b68b-4a38-bbc5-f0eee85bdbee",
+     "date": "2026-12-08",
+     "desc": "Scotland has set out plans to significantly limit new data centres. [Financial Times, published 2026-12-08]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Good morning, it's December ninth, twenty twenty-six, and this is your Daily AI Research Digest. Today: AI's climate bill, AI negotiators, and a shaky week for AI stocks."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Alex."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Sam. Let's start with research. A new arXiv paper models the carbon cost of computing."
+  },
+  {
+   "speaker": "B",
+   "text": "It finds AI raises emissions in every scenario, by roughly six to twenty-three percent at the first best, and the best feasible carbon tax is sixty-two percent below the textbook level when market power and the data externality remain."
+  },
+  {
+   "speaker": "A",
+   "text": "Interesting that fixing all three together is worth about a hundred and fifty-two billion dollars of annual consumption."
+  },
+  {
+   "speaker": "B",
+   "text": "Another paper asks when better AI negotiators make worse markets. Seven of eight frontier models capture nearly all the surplus in a bargaining game."
+  },
+  {
+   "speaker": "A",
+   "text": "But principals then have an incentive to shade what they tell their delegates, and communication can collapse, leaving welfare below no-chat levels."
+  },
+  {
+   "speaker": "B",
+   "text": "On finance, a new survey covers look-ahead bias in language model forecasting, the risk that a model already knows the future in a backtest."
+  },
+  {
+   "speaker": "A",
+   "text": "And a paper on limit orders finds the Mamba architecture the fastest option for predicting fills and toxic trades."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the news. The Wall Street Journal reports many of the hottest AI stocks have lost nearly half their value within months."
+  },
+  {
+   "speaker": "A",
+   "text": "It also reports usage shifting from American frontier labs to cheaper Chinese models, which pressures OpenAI and Anthropic."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg says cracks are appearing in the memory chip supercycle, and Nscale is dropping a one point six five billion dollar acquisition amid a cash crunch."
+  },
+  {
+   "speaker": "A",
+   "text": "Meanwhile Samsung is buying Modexus for fourteen and a half billion dollars in a data center push."
+  },
+  {
+   "speaker": "B",
+   "text": "And the New York Times says the US trade deficit jumped in October as the country imports expensive AI chips for the data center boom."
+  },
+  {
+   "speaker": "A",
+   "text": "There's a real tension: heavy AI infrastructure spending, but investors getting nervous."
+  },
+  {
+   "speaker": "B",
+   "text": "Also a note on labor: the Financial Times argues AI poses a greater jobs threat to women."
+  },
+  {
+   "speaker": "A",
+   "text": "One more: bankers expect AI demand to drive double-digit growth in Asian bond sales next year."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the picture for today. Full summaries and audio explainers are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-08 (last run) → 2026-12-09. NBER could not be reached this run (timed out). SSRN searches returned no papers with a verified in-window posting date. News summaries are based on feed teasers and headlines; paper audio explainers are based on abstracts only."
+}
