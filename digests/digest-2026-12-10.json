@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-10",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+     "url": "https://arxiv.org/abs/2612.15329",
+     "fulltext": "https://arxiv.org/pdf/2612.15329",
+     "date": "2026-12-09",
+     "desc": "In repeated Bertrand duopoly experiments, firms choosing among twelve pricing algorithms end up adopting a Gemini-based LLM agent in the unique equilibrium, which lifts prices from about 35-39 percent to 88 percent of the monopoly markup; the agents also undercut before a known end date in 78 of 80 runs despite theory predicting marginal-cost pricing. [arXiv cs.GT, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper asks whether firms would actually choose large language model agents to set prices, and what happens to prices if they do. It comes from a team at the Technical University of Munich. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does it matter? Earlier work showed language model agents can drift to high prices without talking to each other. But that says nothing about whether competing firms would pick them in the first place."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. The authors set up repeated price competition between two sellers of identical goods. Each firm can choose among twelve pricing algorithms: four language model setups and eight standard methods like rule-based repricers and learning algorithms."
+      },
+      {
+       "speaker": "B",
+       "text": "And the answer?"
+      },
+      {
+       "speaker": "A",
+       "text": "Swapping in a Gemini agent that reads the period-by-period price history only raises profit significantly if you replace a simple rule-based repricer. Yet it is a best reply to itself, so both firms adopting it is the unique equilibrium of the estimated game."
+      },
+      {
+       "speaker": "B",
+       "text": "What does that do to prices?"
+      },
+      {
+       "speaker": "A",
+       "text": "Quite a lot. When that option is available, prices rise from roughly thirty-five to thirty-nine percent of the monopoly markup up to eighty-eight percent, and buyers' share of the surplus falls from about sixty-three percent to twelve."
+      },
+      {
+       "speaker": "B",
+       "text": "Do the agents punish cheaters, the way classic collusion requires?"
+      },
+      {
+       "speaker": "A",
+       "text": "Only partly. After forced price cuts, they show a one-period matching response that deters cutting only for patient firms. Agents reading summaries of the same data do not respond. And with an announced end date, they undercut one or two periods early in 78 of 80 runs, even though theory says prices should collapse earlier."
+      },
+      {
+       "speaker": "B",
+       "text": "The caveat is that results are about these specific deployments, not all language model agents."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly. The takeaway: head-to-head profit gains don't predict adoption, and adoption of language model pricing could push markets toward much higher prices."
+      }
+     ]
+    },
+    {
+     "title": "Structural Macroeconomics with AI Agents",
+     "url": "https://arxiv.org/abs/2612.14106",
+     "fulltext": "https://arxiv.org/pdf/2612.14106",
+     "date": "2026-12-08",
+     "desc": "Replaces the rational household's decision rule in a calibrated two-asset life-cycle model with a frozen pre-trained LLM; the resulting AI agents match standard moments and reproduce consumption puzzles such as the spending cliff at unemployment-benefit exhaustion and high marginal propensities to consume, then are used to evaluate social-insurance reforms. [arXiv econ.GN, submitted 2026-12-08]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper from Chicago Booth and Berkeley proposes a new way to do macroeconomic modeling: let a language model make the household's decisions. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Make that concrete for me. What stays the same and what changes?"
+      },
+      {
+       "speaker": "A",
+       "text": "They keep a standard life-cycle model of consumption and saving with unemployment risk, including the budget constraints and the economic environment. The only change is the decision rule. Instead of solving for the rational optimum, they feed the situation to a frozen, pre-trained language model and take its choice."
+      },
+      {
+       "speaker": "B",
+       "text": "Why would that help?"
+      },
+      {
+       "speaker": "A",
+       "text": "Because rational models miss some stubborn facts. People cut spending sharply when unemployment benefits run out, they spend a lot of large windfalls, and they react to payments they could have anticipated."
+      },
+      {
+       "speaker": "B",
+       "text": "And the language model gets those right?"
+      },
+      {
+       "speaker": "A",
+       "text": "According to the authors, frontier models match standard life-cycle and cross-sectional moments that were not targeted, and jointly reproduce those puzzles, including widespread pre-retirement withdrawals from retirement accounts, with no parameters or prompts tuned to the spending responses."
+      },
+      {
+       "speaker": "B",
+       "text": "So what's it good for?"
+      },
+      {
+       "speaker": "A",
+       "text": "They use it to evaluate counterfactual reforms to social insurance design, where the rational model's poor fit limits its usefulness."
+      },
+      {
+       "speaker": "B",
+       "text": "A caveat is that this is a method proposal, and it depends on the behavior of particular language models."
+      },
+      {
+       "speaker": "A",
+       "text": "Yes. The takeaway: language model agents inside a disciplined structural model could become a tool for behavioral macro."
+      }
+     ]
+    },
+    {
+     "title": "Learning to Compete: Intellectual Property and Generative AI",
+     "url": "https://arxiv.org/abs/2612.15389",
+     "fulltext": "https://arxiv.org/pdf/2612.15389",
+     "date": "2026-12-09",
+     "desc": "A theoretical model treats generative AI as a prompt-responsive technology learned from existing works and finds that individual input rights can let AI competition shrink the very production that feeds its learning, collective rights can make training data commercially infeasible to acquire, and output protection can raise both human output and AI accuracy. [arXiv econ.TH, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This theory paper from the University of York asks how intellectual property rights should work when an AI learns from the very creators it then competes with. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "That's the core tension: the works that earn artists income also teach the AI to imitate them."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly. The author models generative AI as a technology you steer with prompts, whose abilities depend on the quantity and mix of training works. Creators choose how much to produce, knowing the AI will learn from it."
+      },
+      {
+       "speaker": "B",
+       "text": "What happens under different rights regimes?"
+      },
+      {
+       "speaker": "A",
+       "text": "With individual input rights, each creator controls whether their works are used for training. Competition from AI can still cut human production enough to limit the AI's own learning."
+      },
+      {
+       "speaker": "B",
+       "text": "What about creators bargaining together?"
+      },
+      {
+       "speaker": "A",
+       "text": "Collective input rights sustain production incentives, but they can make acquiring the training information commercially infeasible. And protecting outputs can do something surprising: it can raise human production and improve AI accuracy together, by encouraging informative works."
+      },
+      {
+       "speaker": "B",
+       "text": "So there's no single best rule."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. The best assignment depends on how differentiated the works are, how efficiently the AI learns, and whether compensating creators is commercially feasible. It's a theoretical framework rather than an empirical test."
+      }
+     ]
+    },
+    {
+     "title": "Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs",
+     "url": "https://arxiv.org/abs/2612.15240",
+     "fulltext": "https://arxiv.org/pdf/2612.15240",
+     "date": "2026-12-09",
+     "desc": "Reviews usage-data studies from Anthropic, OpenAI, Microsoft and Google, identifies eight limitations (chiefly poor cross-platform comparability), and proposes a two-tier framework of comparable public releases plus controlled researcher access linkable to job postings and employment records. [arXiv cs.CY, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper looks at how data on what people ask AI systems to do could inform policy on AI and jobs. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Several big AI developers already publish findings from anonymized usage records. What's the problem?"
+      },
+      {
+       "speaker": "A",
+       "text": "The author reviews those studies and finds eight limitations. The most important is that statistics aren't comparable across platforms and can't be combined."
+      },
+      {
+       "speaker": "B",
+       "text": "Are those all fixable?"
+      },
+      {
+       "speaker": "A",
+       "text": "Two are mainly reporting problems that a common standard could largely solve. Six are measurement problems, which a standard can only contain, and they need more research and outside data."
+      },
+      {
+       "speaker": "B",
+       "text": "So what do they propose?"
+      },
+      {
+       "speaker": "A",
+       "text": "Two tiers. First, public releases built on shared definitions so adoption and uses are comparable across developers. Second, controlled access for accredited researchers, with much more detailed tables that could be linked to job postings, official statistics and confidential employment records."
+      },
+      {
+       "speaker": "B",
+       "text": "And who has a role?"
+      },
+      {
+       "speaker": "A",
+       "text": "Developers, cloud intermediaries, statistical agencies and international organizations, plus safeguards for evidence produced by commercial actors. It also speaks to the Global AI Adoption Index being developed by the World Bank, IMF and OECD with technology companies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates",
+     "url": "https://arxiv.org/abs/2612.09638",
+     "fulltext": "https://arxiv.org/pdf/2612.09638",
+     "date": "2026-12-06",
+     "desc": "Combines a semi-analytical path-integral pricer, 3.7 to 15 times faster than Monte Carlo at comparable accuracy, with neural-network surrogates for fast calibration, tested on sixteen trading days of S&P 500 option data under four desk-specific calibration objectives. [arXiv q-fin.MF, submitted 2026-12-06]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper is about pricing options faster using a mix of physics-style math and neural networks. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "What's the setup?"
+      },
+      {
+       "speaker": "A",
+       "text": "They work with the Merton-Garman stochastic volatility model. Using Feynman path integrals, they integrate out the asset price path analytically, leaving a lower-dimensional numerical problem involving only volatility."
+      },
+      {
+       "speaker": "B",
+       "text": "And is it better than the standard approach?"
+      },
+      {
+       "speaker": "A",
+       "text": "Versus Monte Carlo at comparable statistical accuracy, it is three point seven to fifteen times faster and uses about half the memory, with the biggest gains for deep out-of-the-money options and long maturities."
+      },
+      {
+       "speaker": "B",
+       "text": "Where do neural networks come in?"
+      },
+      {
+       "speaker": "A",
+       "text": "Calibration needs many pricing evaluations. They train neural surrogates that emulate the pricing operator, so each evaluation is a single network inference, and automatic differentiation gives closed-form Greeks."
+      },
+      {
+       "speaker": "B",
+       "text": "Did they test it on real data?"
+      },
+      {
+       "speaker": "A",
+       "text": "Sixteen trading days of S&P 500 index options, with four calibration objectives reflecting market makers, risk managers, structurers and exotics desks. The choice of objective materially changes which parts of the volatility surface fit best."
+      },
+      {
+       "speaker": "B",
+       "text": "So the takeaway is fast, application-aware calibration, though the test sample is short."
+      }
+     ]
+    },
+    {
+     "title": "Correlated Risk in Agentic Liability",
+     "url": "https://arxiv.org/abs/2612.13783",
+     "fulltext": "https://arxiv.org/pdf/2612.13783",
+     "date": "2026-12-07",
+     "desc": "A theoretical insurance model prices claims and producer compensation jointly under Knightian uncertainty, showing the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate as the assessed tail narrows, and that common-loss ambiguity can exhaust the evidence budget before filling the tail. [arXiv econ.TH, submitted 2026-12-07]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This theory paper looks at insurance for liability from AI agents and how correlated risk limits what can be financed. This summary is based on the abstract, and the math is dense."
+      },
+      {
+       "speaker": "B",
+       "text": "What's the basic idea?"
+      },
+      {
+       "speaker": "A",
+       "text": "Insurance pays for evidence out of premium savings. The author prices claims and producer compensation together for a fixed covered portfolio, when the insurer faces Knightian uncertainty, meaning risk it can't assign precise probabilities to."
+      },
+      {
+       "speaker": "B",
+       "text": "What comes out?"
+      },
+      {
+       "speaker": "A",
+       "text": "As the assessed tail of losses narrows, the affordable unit cost of enforceable evidence falls at an inverse-logarithmic rate. Because compensation can't be negative, there is a linear upper bound on private production, and an example attains it."
+      },
+      {
+       "speaker": "B",
+       "text": "And correlated risk?"
+      },
+      {
+       "speaker": "A",
+       "text": "When ambiguity is about common losses, the evidence budget gets used up before the tail is filled. With risk-averse participants, the procurement ceiling has a positive interior maximum and goes to zero at high risk aversion."
+      },
+      {
+       "speaker": "B",
+       "text": "So correlated agent failures can make enforceable assurance unaffordable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "DeepSeek Plans IPO at $250 Billion Valuation, Reuters Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+     "date": "2026-12-10",
+     "desc": "Citing a Reuters report, Bloomberg says the Chinese AI developer is planning an IPO at a valuation of around $250 billion, setting up one of the most anticipated Chinese market debuts in years. [Bloomberg, published 2026-12-10]"
+    },
+    {
+     "title": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs",
+     "date": "2026-12-10",
+     "desc": "The latest US push to keep Chinese firms from Nvidia's advanced AI hardware has driven black-market chip prices up 30 percent and led some traders to adjust their strategies. [Bloomberg, published 2026-12-10]"
+    },
+    {
+     "title": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-10/blue-owl-said-to-shelve-25-billion-sale-of-stack-data-centers",
+     "date": "2026-12-10",
+     "desc": "Blue Owl Capital is reportedly shelving a planned sale of Stack Infrastructure's Asia Pacific data centers, a deal that would have fetched $20 billion to $25 billion including debt. [Bloomberg, published 2026-12-10]"
+    },
+    {
+     "title": "Will an AI Crash Resemble the Dot-Com Bust or the Financial Crisis?",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/will-an-ai-crash-resemble-the-dot-com-bust-or-the-financial-crisis",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-10/will-an-ai-crash-resemble-the-dot-com-bust-or-the-financial-crisis",
+     "date": "2026-12-10",
+     "desc": "The piece argues a tech selloff alone may not do much damage, and that the bigger risk is trouble spreading into credit markets. [Bloomberg, published 2026-12-10]"
+    },
+    {
+     "title": "Nscale Pauses Work on Anthropic Data Hub After Cash Crunch",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+     "date": "2026-12-09",
+     "desc": "Nscale is pausing construction of a West Virginia data center that will support Anthropic, drawing attention to a deepening cash crunch at the AI infrastructure provider. [Bloomberg, published 2026-12-09]"
+    },
+    {
+     "title": "EU to ensure nobody gets fired by an AI agent",
+     "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+     "fulltext": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+     "date": "2026-12-10",
+     "desc": "EU employment commissioner Roxana Mînzatu says companies should not delegate HR processes to AI without human oversight. [Financial Times, published 2026-12-10]"
+    },
+    {
+     "title": "UK banks must ‘urgently’ boost defences against AI, says City minister",
+     "url": "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5",
+     "fulltext": "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5",
+     "date": "2026-12-10",
+     "desc": "City minister Lucy Rigby warned UK banks to urgently strengthen defences against AI-enabled threats, as fears grow over the future of encryption systems. [Financial Times, published 2026-12-10]"
+    },
+    {
+     "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+     "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93",
+     "fulltext": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93",
+     "date": "2026-12-09",
+     "desc": "Apollo's Marc Rowan highlights the risk of Silicon Valley's dependence on Nvidia for capital as well as computing power. [Financial Times, published 2026-12-09]"
+    },
+    {
+     "title": "The rating agencies fuelling the AI boom",
+     "url": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922",
+     "fulltext": "https://www.ft.com/content/6b0fef7b-8d13-4424-932a-cb49d2072922",
+     "date": "2026-12-09",
+     "desc": "Investment-grade-rated deals are helping private capital pour into AI, and the piece asks how sturdy those ratings are. [Financial Times, published 2026-12-09]"
+    },
+    {
+     "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
+     "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c",
+     "fulltext": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c",
+     "date": "2026-12-10",
+     "desc": "The U.K. company paused work on a massive West Virginia project and earlier called off a planned software startup acquisition. [WSJ, published 2026-12-10]"
+    },
+    {
+     "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+     "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61",
+     "fulltext": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61",
+     "date": "2026-12-10",
+     "desc": "OpenAI and Anthropic are teaming up with the city to unstick stalled housing development in a market where AI-driven demand has sparked fierce bidding wars. [WSJ, published 2026-12-10]"
+    },
+    {
+     "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
+     "url": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f",
+     "fulltext": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f",
+     "date": "2026-12-09",
+     "desc": "Investors are dumping the most popular AI stocks as the selloff deepens. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
+     "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
+     "fulltext": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37",
+     "date": "2026-12-09",
+     "desc": "The memory-chip maker is expanding into infrastructure for AI data centers with a $14.5 billion acquisition. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+     "url": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
+     "fulltext": "https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16",
+     "date": "2026-12-09",
+     "desc": "Broadcom reported a $15.72 billion quarterly profit versus $8.52 billion a year earlier, as AI demand lifted revenue. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+     "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
+     "fulltext": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
+     "date": "2026-12-09",
+     "desc": "Spotify is laying off about 400 employees, roughly 5 percent of its workforce, citing a major shift in the streaming industry. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+     "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1",
+     "fulltext": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1",
+     "date": "2026-12-09",
+     "desc": "U.K. antitrust officials opened an investigation into whether Meta's Muse AI agent might stifle competition. [WSJ, published 2026-12-09]"
+    },
+    {
+     "title": "AI-powered cyber attacks threaten the financial system, Fed chief says",
+     "url": "https://www.washingtonpost.com/business/2026/12/09/fed-chair-warsh-worries-ai-cyberattacks-could-disrupt-financial-system/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/09/fed-chair-warsh-worries-ai-cyberattacks-could-disrupt-financial-system/",
+     "date": "2026-12-09",
+     "desc": "Fed Chair Kevin Warsh warned that bad actors are using advanced AI to try to disrupt the financial system, and said the Fed is working with bankers on the concerns. [Washington Post, published 2026-12-09]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, I'm Alex, and this is your AI research digest for December tenth, twenty twenty-six."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: new research on language model pricing agents and macro modeling, plus a news cycle dominated by strain in AI financing."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with research. A paper from the Technical University of Munich asks whether firms would choose language model agents to set prices."
+  },
+  {
+   "speaker": "B",
+   "text": "And the answer is yes. In an estimated game with twelve pricing algorithms, both firms adopting a Gemini-based agent is the unique equilibrium, and that pushes prices from about thirty-five to thirty-nine percent of the monopoly markup up to eighty-eight percent."
+  },
+  {
+   "speaker": "A",
+   "text": "Which is bad news for buyers, whose share of the surplus drops to about twelve percent. The agents also undercut one or two periods before a known end date in seventy-eight of eighty runs."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a Chicago Booth and Berkeley paper that puts a frozen language model in the role of the household inside a standard life-cycle model."
+  },
+  {
+   "speaker": "A",
+   "text": "The AI agents reproduce puzzles the rational model misses, like the spending cliff when unemployment benefits run out, and large spending out of windfalls. Then they use it to evaluate social insurance reforms."
+  },
+  {
+   "speaker": "B",
+   "text": "Two more. A theory paper on intellectual property finds that giving individual creators control over training data may not stop AI competition from shrinking the human production the AI learns from."
+  },
+  {
+   "speaker": "A",
+   "text": "And a proposal for a two-tier standard for AI usage data, so researchers can compare findings from different developers on AI and jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the news. The big thread is financing strain. Nscale, backed by Nvidia, paused construction of an Anthropic data center in West Virginia, according to Bloomberg, the Wall Street Journal and the Financial Times."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal says investors are fleeing the hottest AI stocks and the selloff is getting worse, and Bloomberg reports Blue Owl is shelving a sale of data centers that would have fetched twenty to twenty-five billion dollars."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times has Apollo's Marc Rowan warning that turmoil at Nvidia could undermine the AI investment boom, and a piece on how rating agencies are fueling it."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg asks whether an AI crash would look like the dot-com bust or the financial crisis, and argues the bigger risk is spread into credit markets."
+  },
+  {
+   "speaker": "B",
+   "text": "On the other side, Broadcom reported a quarterly profit of about fifteen point seven billion dollars versus eight and a half billion a year earlier, and Samsung agreed to buy Modexus for fourteen and a half billion."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg also reports DeepSeek is planning an IPO at around two hundred fifty billion dollars, citing Reuters."
+  },
+  {
+   "speaker": "B",
+   "text": "And on policy, the Washington Post says Fed Chair Kevin Warsh warned about AI-powered cyberattacks on the financial system, while the Financial Times reports the EU wants human oversight so nobody is fired by an AI agent."
+  },
+  {
+   "speaker": "A",
+   "text": "Plus Spotify is cutting about five percent of its workforce, around four hundred jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "That's it for today. Full summaries, links and audio explainers are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-09 (last run) → 2026-12-10. NBER could not be reached this run. SSRN searches returned no papers with a verified in-window posting date. News summaries are based on feed teasers and headlines; paper audio explainers are based on abstracts only."
+}
