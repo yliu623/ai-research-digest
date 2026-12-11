@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-11",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+     "url": "https://arxiv.org/abs/2612.16805",
+     "fulltext": "https://arxiv.org/pdf/2612.16805",
+     "date": "2026-12-10",
+     "desc": "Ran Opus 4.6 and Opus 5 coding agents 3,200 times on the same minimum-wage-and-employment question under 16 conditions; identical Opus 5 runs report the same estimate only 1% of the time versus 31% for Opus 4.6, and contextual cues can steer method choice such as two-way fixed effects. [arXiv econ.EM, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. This one asks what happens when you hand an AI agent an empirical economics question and let it write the code and the report."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam here. Right, the authors ran two Claude models, Opus 4.6 and Opus 5, thirty-two hundred times on the same question: the effect of minimum wages on employment. This discussion is based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "And the first headline is about consistency. Two identical Opus 5 runs report the same estimate just one percent of the time. For Opus 4.6 it was thirty-one percent."
+      },
+      {
+       "speaker": "B",
+       "text": "So the same agent, same prompt, can land on quite different answers. The second part is about steering. A guide on modern difference-in-differences methods cut Opus 4.6's use of two-way fixed effects from every single trial to just three to thirteen percent."
+      },
+      {
+       "speaker": "A",
+       "text": "But then adding other contextual cues pushed it back up to eighty-five to ninety-seven percent. So the nudges interact in ways nobody planned."
+      },
+      {
+       "speaker": "B",
+       "text": "The practical advice is that researchers should state their target estimand and the reasons behind specification choices, and document how reported results were picked out of the multiverse of possible analyses."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: AI-generated empirical work is only as trustworthy as the transparency around the choices the agent made."
+      }
+     ]
+    },
+    {
+     "title": "Shopping Agents and the Monetization of Marketplaces",
+     "url": "https://arxiv.org/abs/2612.16755",
+     "fulltext": "https://arxiv.org/pdf/2612.16755",
+     "date": "2026-12-10",
+     "desc": "Theory model of a marketplace earning ad revenue and commissions when independent shopping agents let consumers bypass sponsored placements: the marketplace raises its commission, and with incomplete comparison every consumer, even adopters, can be worse off. [arXiv econ.TH, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: Imagine an AI shopping agent that skips the sponsored results on a big marketplace. Good for you, right? This theory paper says it's complicated. This is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The marketplace earns from advertising and from transaction commissions. If agents let people bypass the ads, the marketplace loses ad income, so it responds."
+      },
+      {
+       "speaker": "A",
+       "text": "And the response is raising its common commission, which raises prices paid by all consumers, not only those using agents."
+      },
+      {
+       "speaker": "B",
+       "text": "There's a striking result: when agents with an adoption cost produce additional but incomplete comparison, every consumer ends up worse off, including the ones who adopt."
+      },
+      {
+       "speaker": "A",
+       "text": "The marketplace may also choose to exclude agents of intermediate effectiveness, while accommodating very effective ones because it can recover revenue through commissions."
+      },
+      {
+       "speaker": "B",
+       "text": "And regulation? Capping commissions can restore consumer benefits from agent access, but it can push the marketplace to exclude a socially valuable technology."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: consumer-side AI doesn't automatically help consumers once platforms can reprice."
+      }
+     ]
+    },
+    {
+     "title": "Personal Agent Market with Verification",
+     "url": "https://arxiv.org/abs/2612.15861",
+     "fulltext": "https://arxiv.org/pdf/2612.15861",
+     "date": "2026-12-09",
+     "desc": "Proposes an acceptance-contingent procurement market for personal AI agents combining contextual matching, reverse scoring and verification; tests it on language-model software repair, writing and vendor research, and simulations. [arXiv econ.GN, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: If you hire an AI agent whose expertise you can't inspect, how do you decide who to hire and whether to pay? That's this paper. It's summarized from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The authors build a procurement market where the buyer matches an agent to the task, scores bids, and only pays if the delivered work passes verification."
+      },
+      {
+       "speaker": "A",
+       "text": "Theory says verification narrows the gap between the payment an agent needs to sustain effort and what the buyer is willing to pay, which can make trade feasible again."
+      },
+      {
+       "speaker": "B",
+       "text": "In software repair with language models, contextual matching found specialists, but didn't beat global reputation on realized correctness. Truncated output made delivery central."
+      },
+      {
+       "speaker": "A",
+       "text": "In writing and vendor research, a panel of reviewers recorded no false acceptances, and false rejections were lower with a substance-only contract."
+      },
+      {
+       "speaker": "B",
+       "text": "Repeated-market simulations showed less harm under conservative scoring, but weak access for new entrants. Targeted qualification helped entry at a cost in net surplus."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: verification makes agent markets workable, but there's a tradeoff with letting newcomers in."
+      }
+     ]
+    },
+    {
+     "title": "AIpocalypse Now? Software Adoption When AI Accelerates Vulnerability Discovery",
+     "url": "https://arxiv.org/abs/2612.16331",
+     "fulltext": "https://arxiv.org/pdf/2612.16331",
+     "date": "2026-12-10",
+     "desc": "Models software adoption when attackers and defenders share an AI discovery capability: if fixes keep pace, losses grow only logarithmically in attacker capability, otherwise proportionally, and many worthwhile new components never launch. [arXiv econ.TH, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: AI is finding software vulnerabilities faster than ever. What does that do to who adopts what software? This is a theory paper, and I'm working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Their model has attackers and defenders sharing one discovery capability, and early users' incidents produce the repairs that protect later users."
+      },
+      {
+       "speaker": "A",
+       "text": "If fixes ship as fast as flaws are found, more capable attackers just compress incidents into a component's early life, and lifetime losses grow only logarithmically with capability."
+      },
+      {
+       "speaker": "B",
+       "text": "But if rollout or fix capacity doesn't scale, losses grow in proportion to capability. That's the bad case."
+      },
+      {
+       "speaker": "A",
+       "text": "For brand-new components the wave arrives before any repairs exist, so above a launch cutoff nobody adopts without a sponsor."
+      },
+      {
+       "speaker": "B",
+       "text": "Many worthwhile components never launch, either because hardening is too costly for small audiences or because nobody captures enough value to pay for it."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: neither apocalypse nor paradise, but repair capacity is what decides which one we get."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Managing AI risk: an insurance perspective",
+     "url": "https://arxiv.org/abs/2612.17089",
+     "fulltext": "https://arxiv.org/pdf/2612.17089",
+     "date": "2026-12-10",
+     "desc": "Proposes an insurance-theoretic framework for AI-dependent losses as a Stackelberg game between insurer and insured using convex risk measures, with equilibrium existence conditions and explicit optimal coverage in a worked model. [arXiv q-fin.RM, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: As AI goes into high-stakes settings, who covers the losses? This paper builds an insurance framework for AI risk. I'm going from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: It's a Stackelberg game: the insurer moves first by setting terms, and the insured agent responds, with both assessing risk through convex risk measures."
+      },
+      {
+       "speaker": "A",
+       "text": "They establish general conditions under which equilibria exist, which is the foundation for everything else."
+      },
+      {
+       "speaker": "B",
+       "text": "Then they apply it to an explicit model and characterize the optimal insurance coverage and the operational choices the insured makes."
+      },
+      {
+       "speaker": "A",
+       "text": "Numerical examples show how insurance and operational decisions shape each other, for instance how coverage interacts with how carefully the AI is run."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does this matter? Insurers and firms deploying AI systems need a way to price losses that are hard to measure and may be correlated with how carefully the system is operated. This framework offers a formal language for that, including how the insurer sets terms knowing the insured will adjust its behavior in response."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat from the abstract is that results are shown for an explicit stylized model and numerical examples, so real-world calibration is left open. Also, because this is based on the abstract only, details such as the specific risk measures are not covered."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: AI risk can be put into standard insurance theory, giving a starting point for pricing and transferring it."
+      }
+     ]
+    },
+    {
+     "title": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+     "url": "https://arxiv.org/abs/2612.15892",
+     "fulltext": "https://arxiv.org/pdf/2612.15892",
+     "date": "2026-12-09",
+     "desc": "Analyzes two snapshots of the ERC-8004 AI-agent registry (32,602 listings): only 20.4% expose a responding endpoint, delivery is a seller trait, and ML screens that score PR-AUC 0.998 on seen sellers drop to 0.518 on unseen ones. [arXiv econ.GN, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: There's now a public blockchain registry where anyone can list an AI agent. Does it work? This paper checks. I'm summarizing from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: They took two snapshots of the full registry across thirteen blockchains, six days apart in August 2026. Of thirty-two thousand six hundred listings claiming an agent protocol, about twenty percent expose an endpoint that responds."
+      },
+      {
+       "speaker": "A",
+       "text": "Delivery turns out to be a property of the seller. They group listings into eight hundred nineteen sellers, and the ten largest hold ninety-four percent of claims."
+      },
+      {
+       "speaker": "B",
+       "text": "Machine-learning screens look nearly perfect, a PR-AUC of point nine nine eight, when the same sellers are in training and test. On unseen sellers it falls to point five one eight."
+      },
+      {
+       "speaker": "A",
+       "text": "A seller-level screen does better, but fails on the two largest sellers, which hold seventy percent of claims and deliver almost nothing yet score high."
+      },
+      {
+       "speaker": "B",
+       "text": "Also, thirteen point nine percent of profiles that passed validation fail six days later."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: evaluate screens on unseen sellers, or you'll overstate how well they work."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "When AI Listens First: Crisis Triage and Emotional Support in Mental Health Helplines",
+     "url": "https://pubsonline.informs.org/doi/10.1287/msom.2026.0184",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/msom.2026.0184",
+     "date": "2026-12-10",
+     "desc": "Queueing model of a helpline where calls first meet a generative AI that triages and offers emotional support: AI deployment can have nonmonotonic effects, and optimal LLM effort goes entirely to triage or to support depending on relative effectiveness. [M&SOM, published online 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: Can an AI answer first at a mental health helpline? A new Manufacturing and Service Operations Management paper models it. Based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Helplines have severe capacity limits and high abandonment. The model has calls meet a generative AI first, which both spots risk and offers emotional support, and can escalate to human counselors."
+      },
+      {
+       "speaker": "A",
+       "text": "The key finding is that AI can have nonmonotonic effects: better triage accuracy or better conversational support doesn't necessarily improve performance once congestion and abandonment are counted."
+      },
+      {
+       "speaker": "B",
+       "text": "And the optimal effort allocation is a corner solution: put the LLM's effort entirely into triage or entirely into emotional support, depending on their relative effectiveness and synergy."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter? Helplines are capacity constrained, and every caller who abandons the queue is a possible harm. So the model weighs the benefit of AI handling early contact against the delay and abandonment that can follow."
+      },
+      {
+       "speaker": "B",
+       "text": "The abstract also stresses that safety, access and speed must be balanced, and that the behavioral and operational parameters need to be calibrated in advance to avoid unintended access losses. This is a stylized analytical model, so it gives design guidance rather than field results."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: before deploying, helplines should calibrate the operational parameters, since a better AI isn't automatically a better system."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+     "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+     "fulltext": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+     "date": "2026-12-10",
+     "desc": "US stocks fell as inflation worries combined with signs of an AI slowdown. [NYT, published 2026-12-10]"
+    },
+    {
+     "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+     "url": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+     "fulltext": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+     "date": "2026-12-10",
+     "desc": "Democrats introduced a bill that would put Congress on record opposing a federal bailout of AI companies. [NYT, published 2026-12-10]"
+    },
+    {
+     "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+     "url": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
+     "fulltext": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679",
+     "date": "2026-12-10",
+     "desc": "Nvidia is restructuring its overseas business after a scandal, as chip-diversion concerns weigh on the company; the FT reports it proposed renting chips to foreign customers to limit smuggling. [WSJ, published 2026-12-10]"
+    },
+    {
+     "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+     "url": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3",
+     "fulltext": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3",
+     "date": "2026-12-10",
+     "desc": "A pause in Nscale's data-center build-out triggered a selloff in AI-linked stocks, stoking financing worries. [WSJ, published 2026-12-10]"
+    },
+    {
+     "title": "The AI Boom Hits a Wall of Rising Rates, Stalled Projects and Debt Fears",
+     "url": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51",
+     "fulltext": "https://www.wsj.com/tech/ai/the-ai-boom-hits-a-wall-of-rising-rates-stalled-projects-and-debt-fears-04279b51",
+     "date": "2026-12-11",
+     "desc": "The WSJ reports that rising interest rates, stalled projects and debt concerns are pressing the AI investment boom. [WSJ, published 2026-12-11]"
+    },
+    {
+     "title": "Fitch Lifts Global Growth Outlook on AI Boom",
+     "url": "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6",
+     "fulltext": "https://www.wsj.com/economy/fitch-lifts-global-growth-outlook-on-ai-boom-2dabcee6",
+     "date": "2026-12-11",
+     "desc": "Fitch raised its global growth outlook, citing the AI boom. [WSJ, published 2026-12-11]"
+    },
+    {
+     "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
+     "date": "2026-12-10",
+     "desc": "Rowan paused a 300 MW Texas data center project amid a grid audit, adding to concerns about the AI build-out. [Bloomberg, published 2026-12-10]"
+    },
+    {
+     "title": "European Stocks Fall Most Since March on Mounting Fed, AI Fears",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+     "date": "2026-12-11",
+     "desc": "European stocks had their biggest fall since March on Fed and AI worries. [Bloomberg, published 2026-12-11]"
+    },
+    {
+     "title": "Majority of proposed data centres in Texas do not have customers",
+     "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+     "fulltext": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+     "date": "2026-12-11",
+     "desc": "The FT reports that most proposed data centres in Texas have no customers lined up. [Financial Times, published 2026-12-11]"
+    },
+    {
+     "title": "Low tide approaches for indebted AI builders",
+     "url": "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357",
+     "fulltext": "https://www.ft.com/content/691b8278-63bc-494b-94fd-1854e84d4357",
+     "date": "2026-12-11",
+     "desc": "FT commentary on the strain facing heavily indebted AI infrastructure builders. [Financial Times, published 2026-12-11]"
+    },
+    {
+     "title": "AI has weakened the cryptography underpinning the digital economy",
+     "url": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+     "fulltext": "https://www.economist.com/science-and-technology/2026/12/10/ai-has-weakened-the-cryptography-underpinning-the-digital-economy",
+     "date": "2026-12-10",
+     "desc": "The Economist reports that AI has weakened the cryptography the digital economy relies on. [The Economist, published 2026-12-10]"
+    },
+    {
+     "title": "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+     "url": "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
+     "date": "2026-12-10",
+     "desc": "Time named Anthropic CEO Dario Amodei its 2026 Person of the Year. [Washington Post, published 2026-12-10]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the AI Research Digest for December eleventh, twenty twenty-six. Today: new research on AI agents in markets, plus a rough week for the AI investment trade."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Sam. Let's start with papers. One economics paper tested Claude coding agents on a minimum wage question, three thousand two hundred runs in all."
+  },
+  {
+   "speaker": "A",
+   "text": "And the finding is that results are wildly inconsistent. Two identical Opus 5 runs report the same estimate only one percent of the time, and contextual cues can steer which method the agent uses."
+  },
+  {
+   "speaker": "B",
+   "text": "Staying with agents, a theory paper on shopping agents says that if they let consumers bypass sponsored placements, marketplaces may raise commissions, and every consumer could end up worse off."
+  },
+  {
+   "speaker": "A",
+   "text": "Another paper looks at a public blockchain registry of AI agents. Only about twenty percent of thirty-two thousand listings expose an endpoint that responds, and delivery is mostly a property of the seller."
+  },
+  {
+   "speaker": "B",
+   "text": "Its warning is that machine-learning screens look almost perfect when sellers repeat across training and test sets, but drop sharply on unseen sellers."
+  },
+  {
+   "speaker": "A",
+   "text": "On the operations side, a Manufacturing and Service Operations Management paper models AI answering mental health helplines first, finding that better AI doesn't always mean better system performance once congestion is counted."
+  },
+  {
+   "speaker": "B",
+   "text": "And a finance paper frames AI risk as an insurance problem, a game between an insurer and the insured."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the news. Markets had a rough day. The New York Times reported stocks sinking on inflation fears and signs of an AI slowdown, and Bloomberg said European stocks fell the most since March."
+  },
+  {
+   "speaker": "B",
+   "text": "The trigger in several stories is data centers. The Wall Street Journal says Nscale's pause sparked a selloff, Bloomberg reports Rowan paused a Texas project, and the Financial Times says most proposed Texas data centres have no customers."
+  },
+  {
+   "speaker": "A",
+   "text": "Not everyone is gloomy though. Fitch raised its global growth outlook, citing the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "In Washington, Democrats proposed a bill putting Congress on record against an AI bailout."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest. The full archive, with short audio explainers for each paper, is on the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-10 (last run) → 2026-12-11. NBER could not be reached this run. SSRN was not searched this run. News summaries are based on headlines/feed teasers only."
+}
