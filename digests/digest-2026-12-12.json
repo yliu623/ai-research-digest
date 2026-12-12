@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-12",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+     "url": "https://arxiv.org/abs/2612.15847",
+     "fulltext": "https://arxiv.org/pdf/2612.15847",
+     "date": "2026-12-09",
+     "desc": "Solves the optimal growth model with present-biased (quasi-geometric) discounting using neural networks trained on the Euler-equation residual with a best-response gradient that holds the future self's behavior fixed. It recovers closed-form solutions where they exist, including in the great fish war game, while polynomial and spline approximations oscillate and degrade as they become more flexible. [arXiv econ.GN, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Alex here. Today, a paper on teaching neural networks to solve a notoriously stubborn economics problem: people who are present biased."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam here. Present bias means you plan to save tomorrow, but when tomorrow comes, you want to spend. Economists model that as a game between your successive selves, each choosing consumption while taking the future self's behavior as given."
+      },
+      {
+       "speaker": "A",
+       "text": "And the paper by Ebrahimi Kahou and Maliar says computing the equilibrium of that game, in an optimal growth model with quasi-geometric discounting, has resisted reliable solutions for about a quarter century."
+      },
+      {
+       "speaker": "B",
+       "text": "Why is it hard? The equilibrium condition, a generalized Euler equation, contains the future self's marginal propensity to invest. That term is a derivative of the policy itself, and it makes the problem a singular perturbation of the standard one."
+      },
+      {
+       "speaker": "A",
+       "text": "Earlier numerical methods got worse as they got more flexible. More grid points or more polynomial terms gave a worse answer, the opposite of what approximation theory promises."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors use two ingredients. First, they approximate the capital policy with a deep neural network and minimize the squared residuals of the Euler equation. Second, and this is the key idea, a best-response gradient."
+      },
+      {
+       "speaker": "A",
+       "text": "Right, the best-response gradient holds the future self's marginal propensity to invest fixed during each optimization step, just as the current self would, instead of differentiating through everything. The standard approach, which they call the full gradient, often fails silently to converge to the equilibrium."
+      },
+      {
+       "speaker": "B",
+       "text": "They report that the best-response version recovers the closed-form solution where one exists. They also show the same result in a second game, the great fish war of Levhari and Mirman, where the closed form is again recovered."
+      },
+      {
+       "speaker": "A",
+       "text": "Their second contribution concerns why neural networks. They swap in ordinary polynomials, Chebyshev polynomials and cubic splines, keeping the best-response gradient. All three struggle and get worse as they get more flexible, with the most flexible ones producing infeasible negative capital policies."
+      },
+      {
+       "speaker": "B",
+       "text": "The explanation is oscillation. Classical families wiggle, while neural networks have a spectral bias toward smooth functions, so their accuracy does not deteriorate as they grow."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveats: the evidence is from two benchmark games, not large empirical models, and the paper is a working paper."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: for games between your future selves, don't differentiate your future self, and let a neural network's built-in smoothness do the rest. Thanks for listening."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Machine-Checked Proof Companions for a Quant Library: What Derived Limits Disclose, and What They Cost",
+     "url": "https://arxiv.org/abs/2612.16166",
+     "fulltext": "https://arxiv.org/pdf/2612.16166",
+     "date": "2026-12-10",
+     "desc": "Reports nine QuantLib engine changes produced by AI coding agents, eight shipped with Lean machine-checked theorems stating the claimed limits or bounds. The proofs exposed hidden conventions and assumptions, and the maintainer kept 29 of 47 filed declarations; token costs ranged from 0.17M to 4.5M per item. [arXiv q-fin.CP, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. Today's paper is about quantitative finance software and AI coding agents. Quick note: this episode is based on the paper's abstract and a skim of its introduction."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam here. The setting is QuantLib, a widely used open-source library for pricing derivatives. When someone changes a pricing engine, how do you know the change delivers what it claims?"
+      },
+      {
+       "speaker": "A",
+       "text": "The author's answer is a proof companion: a machine-checked theorem in the Lean proof assistant, kept separate from the code, stating the value, limit or bound the change should meet."
+      },
+      {
+       "speaker": "B",
+       "text": "Nine items were run end to end against QuantLib, two defect fixes, six gap fills and one instrument extension, and eight shipped with a companion. The engines, proofs and tests were all produced by AI coding agents under the author's direction."
+      },
+      {
+       "speaker": "A",
+       "text": "Interestingly, in no case was the theorem written before the code, so the author calls it a companion, not a guide. Its main product is disclosure."
+      },
+      {
+       "speaker": "B",
+       "text": "One example: formalizing the zero-variance case of an Asian option approximation showed the exact substitution is a midpoint, while the fix merged upstream returns only the limit."
+      },
+      {
+       "speaker": "A",
+       "text": "Another: an American-exercise limit revealed that the engine silently depends on the smoothness of its own interpolated exercise boundary, something the C++ cannot check."
+      },
+      {
+       "speaker": "B",
+       "text": "The maintainer merged the first five companion pull requests but removed two modules and reworked others; of 47 declarations filed, 29 stand as filed."
+      },
+      {
+       "speaker": "A",
+       "text": "Costs are reported too: output tokens per item ranged from about 0.17 million to 4.5 million. And the paper cites a companion census finding that only 4.0 percent of historical defects need a nontrivial derivation, so this covers a narrow slice."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: AI agents can produce formal proofs alongside code, but they mostly expose hidden assumptions rather than catch everyday bugs. Thanks for listening."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "A Finite Time Analysis of Quantile Temporal Difference Algorithm for Distributional Reinforcement Learning",
+     "url": "https://pubsonline.informs.org/doi/10.1287/opre.2025.2572",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/opre.2025.2572",
+     "date": "2026-12-10",
+     "desc": "Gives finite-time error bounds for quantile temporal difference learning under both synchronous generative-model sampling and asynchronous single-trajectory sampling, treating it as a nonlinear stochastic approximation to a quantile Bellman equation. [Operations Research, published online 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. This episode is based on the abstract only. The paper is a finite-time analysis of quantile temporal difference learning, published in Operations Research."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam here. In reinforcement learning, standard methods estimate the average return of a policy. Distributional methods estimate the whole distribution, and quantile temporal difference learning, or QTD, tracks its quantiles."
+      },
+      {
+       "speaker": "A",
+       "text": "QTD is widely used in practice but lacked finite-time guarantees. The authors formulate it as a nonlinear stochastic approximation to a quantile Bellman equation."
+      },
+      {
+       "speaker": "B",
+       "text": "They cover two sampling regimes: synchronous sampling from a generative model, and asynchronous sampling along a single Markovian trajectory."
+      },
+      {
+       "speaker": "A",
+       "text": "Under an interior growth condition on the return distributions, the synchronous update is a strict descent direction for the worst-case error whenever that error exceeds an explicit threshold. For the single trajectory case they derive an expected drift bound under geometric mixing."
+      },
+      {
+       "speaker": "B",
+       "text": "They then bound the expected squared sup-norm error of the last iterate. Takeaway: this puts distributional reinforcement learning on firmer theoretical ground, relevant for risk-sensitive decisions. Thanks for listening."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+     "date": "2026-12-11",
+     "desc": "Citing the WSJ, Bloomberg reports OpenAI's business product ran 42% behind its internal fourth-quarter target as several large corporate customers cut spending on GPT-6.2 and earlier price cuts weighed on growth. The company launched GPT-6.3 Astra the same day, raising the stakes of new launches ahead of a reported IPO pitch. [Bloomberg, published 2026-12-11]"
+    },
+    {
+     "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+     "date": "2026-12-12",
+     "desc": "Nasdaq's annual reconstitution adds Anthropic under fast-entry rules, effective December 21, while CoreWeave is dropped. Other coverage cites a JPMorgan estimate of roughly $12.7 billion of passive buying. [Bloomberg, published 2026-12-12]"
+    },
+    {
+     "title": "Daily Use of AI For Work Is Limited, OECD Survey Finds",
+     "url": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
+     "fulltext": "https://www.wsj.com/economy/global/daily-use-of-ai-for-work-is-limited-oecd-survey-finds-49941e53",
+     "date": "2026-12-11",
+     "desc": "An OECD survey of about 71,000 people in 62 countries finds generative AI is used by 60-75% of adults in most OECD and G20 countries, but daily use for work is typically below 10% (about 6% on average). Even so, the OECD estimates it could lift annual productivity growth by up to 0.6 percentage points. [WSJ, published 2026-12-11]"
+    },
+    {
+     "title": "Nvidia's Bid to Allay Security Fears May Hit Its Customers",
+     "url": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+     "fulltext": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+     "date": "2026-12-11",
+     "desc": "Nvidia's plan to answer congressional security concerns would have it ship complete systems it keeps owning, require non-US neocloud customers to run chip-location software and disclose end users, and create a chief compliance officer role. The cost to cloud customers is unclear. [NYT, published 2026-12-11]"
+    },
+    {
+     "title": "Cyber security stocks soar as AI fears mount",
+     "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+     "fulltext": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+     "date": "2026-12-11",
+     "desc": "Cybersecurity shares have rallied sharply on fears about AI-enabled attacks and AI that could crack encryption, with CrowdStrike and Palo Alto each up roughly 14-15% in one session earlier this month; agencies stressed there is no immediate widespread threat. [Financial Times, published 2026-12-11]"
+    },
+    {
+     "title": "Huawei Says Ascend Shipments Topped 1 Million, Beat Expectations",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations",
+     "date": "2026-12-12",
+     "desc": "Huawei's Eric Xu said Ascend AI chip shipments passed one million units in 2026, ahead of expectations, and projected roughly tenfold growth in five years, naming supply rather than demand as the main constraint. [Bloomberg, published 2026-12-12]"
+    },
+    {
+     "title": "Here's One Place Where Data Centers Are Lowering Residents' Electric Bills",
+     "url": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754",
+     "fulltext": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754",
+     "date": "2026-12-11",
+     "desc": "In Indiana, a utility plan funds a three-year rate freeze and modest cuts, about $100 a year for the average household, with payments from data-center developers and load growth. [WSJ, published 2026-12-11]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, this is Alex, with the Daily AI Research Digest for December twelfth, 2026. Today there are three new papers and a heavy news day around AI money."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Let's start with the news. The Wall Street Journal reported, via Bloomberg, that OpenAI's business product ran forty-two percent behind its internal fourth quarter target, as big corporate customers cut spending on its latest model."
+  },
+  {
+   "speaker": "A",
+   "text": "The same day OpenAI launched a new model, GPT-6.3 Astra, so the pressure on launches is clear, especially with an IPO reportedly in the pitch."
+  },
+  {
+   "speaker": "B",
+   "text": "On the other side of the ledger, Anthropic is joining the Nasdaq 100 on December twenty-first, replacing CoreWeave. Another report cites JPMorgan estimating about twelve point seven billion dollars of index buying."
+  },
+  {
+   "speaker": "A",
+   "text": "A reality check on adoption: an OECD survey of about seventy-one thousand people in sixty-two countries finds most adults use generative AI, but daily use for work is typically below ten percent, around six percent on average. Still, the OECD says it could add up to point six percentage points to annual productivity growth."
+  },
+  {
+   "speaker": "B",
+   "text": "On chips, Huawei says it shipped over one million Ascend chips this year and expects tenfold growth in five years, with supply as the main limit. And Nvidia, under congressional pressure, plans to keep ownership of systems it ships and require some cloud customers to run chip-tracking software."
+  },
+  {
+   "speaker": "A",
+   "text": "There's also a fun energy story: in Indiana, data center payments are funding a rate freeze and about a hundred dollar annual cut for households. And cybersecurity stocks have surged on AI-related security fears."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the research. An arXiv economics paper uses neural networks to solve a long-stubborn model of present bias. The trick is a best-response gradient that holds the future self's behavior fixed, and it recovers known closed-form solutions where polynomials and splines oscillate."
+  },
+  {
+   "speaker": "A",
+   "text": "In quantitative finance, a paper reports AI coding agents making nine changes to the QuantLib pricing library, with machine-checked Lean proofs alongside. The proofs exposed hidden assumptions, though the maintainer kept only twenty-nine of forty-seven filed declarations."
+  },
+  {
+   "speaker": "B",
+   "text": "And in Operations Research, a finite-time analysis of quantile temporal difference learning, which gives theoretical guarantees for distributional reinforcement learning."
+  },
+  {
+   "speaker": "A",
+   "text": "Why it matters: money is flowing into AI faster than revenue and workplace use, and researchers are finding both new tools and new limits."
+  },
+  {
+   "speaker": "B",
+   "text": "That's all for today. Find the full list and the web archive in your email. Thanks for listening, I'm Alex."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Sam. See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-11 (last run) → 2026-12-12. NBER could not be reached this run (HTTP 504). SSRN was not searched this run. No forwarded newsletters were available. News summaries are based on headlines plus web search coverage."
+}
