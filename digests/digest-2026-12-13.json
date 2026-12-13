@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-13",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "AI Boom's Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+     "date": "2026-12-13",
+     "desc": "Bloomberg describes a leveraged fund betting on a South Korean AI-linked trade as one of the clearest examples of this year's AI boom and bust, ending in a crash and a reckoning for investors. [Bloomberg, published 2026-12-13]"
+    },
+    {
+     "title": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+     "date": "2026-12-13",
+     "desc": "Bloomberg reports that despite market selloffs, scandals and voter backlash over data centers, Trump's faith in AI has not wavered, while China's leadership is increasingly attentive to the risk of an AI bust. [Bloomberg, published 2026-12-13]"
+    },
+    {
+     "title": "AI boom drives record rise in computer prices",
+     "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+     "fulltext": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+     "date": "2026-12-13",
+     "desc": "The FT reports that computer prices are rising at more than twice the overall inflation rate in the US, Eurozone, Canada and the UK, driven by the AI boom. [Financial Times, published 2026-12-13]"
+    },
+    {
+     "title": "AI Fears Push Bitcoin's Rebels Into an Unlikely Alliance With Wall Street",
+     "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947",
+     "fulltext": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947",
+     "date": "2026-12-13",
+     "desc": "The WSJ reports that big fund managers are helping defend bitcoin against the threat posed by artificial intelligence, though the firms' priorities may differ from those of bitcoin's original advocates. [WSJ, published 2026-12-13]"
+    },
+    {
+     "title": "El Niño casts another cloud over south-east Asia's data centre boom",
+     "url": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf",
+     "fulltext": "https://www.ft.com/content/f2ef0436-22c0-46f3-91f0-27896bc340cf",
+     "date": "2026-12-13",
+     "desc": "The FT says higher temperatures, erratic rainfall and haze could affect the operation and construction of data centre projects in south-east Asia. [Financial Times, published 2026-12-13]"
+    },
+    {
+     "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+     "date": "2026-12-12",
+     "desc": "Bloomberg reports credit investors are growing more willing to buy or hold software company loans, recognizing that AI will benefit some borrowers even as distressed loans swing. [Bloomberg, published 2026-12-12]"
+    },
+    {
+     "title": "Why the AI Growth-Boom Scenario Is a Leap of Faith: New Economy",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-12/why-the-ai-growth-boom-scenario-is-a-leap-of-faith-new-economy",
+     "fulltext": "https://www.bloomberg.com/news/newsletters/2026-12-12/why-the-ai-growth-boom-scenario-is-a-leap-of-faith-new-economy",
+     "date": "2026-12-12",
+     "desc": "A Bloomberg newsletter argues that ending the weak productivity growth of recent decades requires new general-purpose technologies, and that an AI-driven growth boom is a leap of faith. [Bloomberg, published 2026-12-12]"
+    },
+    {
+     "title": "Nscale's Big AI Plans Start to Unravel After a Rough Week",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-12/nscale-s-big-ai-plans-start-to-unravel-after-a-rough-week",
+     "fulltext": "https://www.bloomberg.com/news/newsletters/2026-12-12/nscale-s-big-ai-plans-start-to-unravel-after-a-rough-week",
+     "date": "2026-12-12",
+     "desc": "Bloomberg reports the London-based AI cloud provider ditched an acquisition and stopped building a data center, having already delayed its IPO plans. [Bloomberg, published 2026-12-12]"
+    },
+    {
+     "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+     "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+     "fulltext": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
+     "date": "2026-12-12",
+     "desc": "The WSJ reports SoftBank sold the data-center startup SkyVault over a possible link to Alice Huang; Nvidia CEO Jensen Huang had talked up the firm to SoftBank's Masayoshi Son. [WSJ, published 2026-12-12]"
+    },
+    {
+     "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico's Opening",
+     "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+     "fulltext": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+     "date": "2026-12-12",
+     "desc": "The NYT reports new U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China, and Mexico hopes to gain from the shift. [NYT, published 2026-12-12]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Good morning, this is Alex with your Daily AI Research Digest for December thirteenth, twenty twenty-six. Today is a news-only edition, and the theme is the financial strain around the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Sam. No new papers qualified today, since a couple of our paper sources were unreachable or had nothing on topic, so we're focused on the stories."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with Bloomberg's piece on the AI trade's biggest leveraged fund bet. It was tied to a South Korean AI-linked trade, and Bloomberg says it ended in a crash and a reckoning."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a vivid example of how leverage amplifies both the boom and the bust. Bloomberg uses it to capture the year's whole arc."
+  },
+  {
+   "speaker": "A",
+   "text": "On the geopolitical side, Bloomberg reports that Donald Trump's faith in AI hasn't wavered despite selloffs, scandals and voter backlash over data centers, while China's leadership is increasingly attentive to the risk of an AI bust."
+  },
+  {
+   "speaker": "B",
+   "text": "So both governments are heavily exposed to the same bet, but with different levels of worry, at least according to that report."
+  },
+  {
+   "speaker": "A",
+   "text": "Here's a very tangible cost: the Financial Times says computer prices are rising at more than twice the overall inflation rate in the US, the Eurozone, Canada and the UK, and it ties that to the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the AI boom reaching ordinary consumers, not just investors."
+  },
+  {
+   "speaker": "A",
+   "text": "In credit markets, Bloomberg reports investors are more willing to buy or hold software company loans, recognizing that AI will help some borrowers, even with distressed loans swinging around."
+  },
+  {
+   "speaker": "B",
+   "text": "And a Bloomberg newsletter argues that fixing weak productivity growth needs new general-purpose technologies, and calls the AI growth-boom scenario a leap of faith."
+  },
+  {
+   "speaker": "A",
+   "text": "Infrastructure is wobbling too. Bloomberg says Nscale, a London-based AI cloud firm, ditched an acquisition and stopped building a data center after already delaying its IPO plans."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal reports SoftBank sold a data-center startup called SkyVault over a possible link to Alice Huang, after Nvidia's Jensen Huang had talked up the firm to SoftBank's Masayoshi Son."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also reports big fund managers are helping defend bitcoin against the threat from artificial intelligence, though their priorities may differ from bitcoin's early advocates."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Financial Times notes that El Niño, with higher temperatures, erratic rainfall and haze, could affect data centre construction and operations in south-east Asia."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, the New York Times says new U.S. chip restrictions and tariffs are squeezing Southeast Asia, and Mexico hopes to gain."
+  },
+  {
+   "speaker": "B",
+   "text": "The through line today is that the AI buildout is facing financial, physical and political limits."
+  },
+  {
+   "speaker": "A",
+   "text": "That's all for today. Find the full digest and archive on the web page linked in your email."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-12 (last run) → 2026-12-13. NBER could not be reached this run (HTTP 403); arXiv initially errored (503/429) and succeeded on retry. No in-window AI-focused papers from arXiv, INFORMS or SSRN qualified. No forwarded newsletters this run."
+}
