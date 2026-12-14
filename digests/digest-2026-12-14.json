@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-14",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+     "url": "https://arxiv.org/abs/2612.18072",
+     "fulltext": "https://arxiv.org/pdf/2612.18072",
+     "date": "2026-12-11",
+     "desc": "Fine-tunes a FinBERT model to score each FOMC-minutes sentence separately for growth, employment and inflation, trained on 10,500 labelled sentence rows (mostly LLM zero-shot labels). It reaches 0.879 accuracy and 0.798 macro F1 on a holdout, and its inflation index tracks the Cleveland Fed inflation-expectations measure more closely than three aggregate sentiment models. [arXiv econ.GN, submitted 2026-12-11]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today a paper on reading the Federal Reserve's minutes with a language model, and a subtle problem with how that's usually done."
+      },
+      {
+       "speaker": "B",
+       "text": "The setup is simple. Existing sentiment models give each sentence in FOMC minutes one label, positive, neutral or negative. But a sentence about strong hiring and rising prices is good news for growth and bad news for inflation."
+      },
+      {
+       "speaker": "A",
+       "text": "So the author, Wonseong Kim, argues the real problem isn't accuracy, it's that nobody says which policy goal the score refers to. And because Fed language about real activity dominates, a single score mostly ends up measuring growth."
+      },
+      {
+       "speaker": "B",
+       "text": "The fix is to make the model aspect-conditioned. A fine-tuned FinBERT takes an aspect name, growth, employment or inflation, plus the sentence, and returns the sentiment for that aspect only."
+      },
+      {
+       "speaker": "A",
+       "text": "The training set is 10,500 sentence rows, covering 9,581 unique sentences. Only 1,405 rows were labelled by humans; about 9,100 came from an open-weight language model labelling them zero-shot, and the paper discloses that openly."
+      },
+      {
+       "speaker": "B",
+       "text": "On a holdout where no sentence appears in both training and test, it reaches 0.879 accuracy and a macro F1 of 0.798 across the three aspects."
+      },
+      {
+       "speaker": "A",
+       "text": "The payoff is on 2025 and 2026 minutes. The scores separate optimism about real activity from concern about inflation, and the inflation index tracks the Cleveland Fed's inflation-expectations measure more closely than three widely used aggregate sentiment models."
+      },
+      {
+       "speaker": "B",
+       "text": "Caveat: this is based on the abstract, and most labels are machine-generated, so errors in those labels could carry through. The takeaway is that central-bank text measures should say which target they score. The model and data are released publicly."
+      }
+     ]
+    },
+    {
+     "title": "Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model",
+     "url": "https://arxiv.org/abs/2612.17512",
+     "fulltext": "https://arxiv.org/pdf/2612.17512",
+     "date": "2026-12-10",
+     "desc": "A conceptual article using Cursor's model built on Kimi as a case, it proposes 'capability locus' (whether a gain belongs to the firm, its AI supplier or both) and a test of whether the gain recurs on another base model. It argues that the more advantage the base model supplies, the sooner rivals can match a firm. [arXiv econ.GN, submitted 2026-12-10]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is about a question every AI investor eventually hits: when a company built on someone else's model is called disruptive, whose capability is that crediting? This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "The case is Cursor, the AI coding company. A user spotted that its Composer 2 model was built on Kimi's open model, and Kimi's makers confirmed it while crediting Cursor's extra training."
+      },
+      {
+       "speaker": "A",
+       "text": "The author, Kwan Soo Shin, says calling Cursor disruptive describes what it does to a market, but not who produces the gain. So the paper adds a new dimension to innovation typologies, called capability locus."
+      },
+      {
+       "speaker": "B",
+       "text": "That means asking whether the capability belongs to the firm, to its supplier, or to both. And a second test: does the gain recur if you swap in another base model?"
+      },
+      {
+       "speaker": "A",
+       "text": "The paper notes CNBC's Disruptor 50 gives one label to both Anthropic, which builds its own models, and Cursor, which rests on Kimi. It also finds that eleven of eighteen AI frameworks already separate own AI from supplied AI."
+      },
+      {
+       "speaker": "B",
+       "text": "There's a testable proposition too. If rivals can get the same base model on comparable terms faster than they can copy a firm's additions, then the more advantage the base supplies, the sooner rivals catch up."
+      },
+      {
+       "speaker": "A",
+       "text": "It's a conceptual article, so there's no new dataset. The takeaway: the decisive question for Cursor is whether its gain shows up again on another model."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Anthropic Shares Drop on IPO Lockup Expiry, New OpenAI Model",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
+     "date": "2026-12-14",
+     "desc": "Anthropic shares fell in overnight trading ahead of the expiry of post-IPO lockup restrictions that could bring fresh selling pressure, while OpenAI launched a new version of its most advanced model. [Bloomberg, published 2026-12-14]"
+    },
+    {
+     "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end",
+     "date": "2026-12-14",
+     "desc": "Banks that underwrote Anthropic's record IPO are issuing bullish reports as their research quiet period ends, citing the company's market dominance and growth prospects. [Bloomberg, published 2026-12-14]"
+    },
+    {
+     "title": "Wall Street Eyes OpenAI IPO After US Listings Hit $258 Billion Record",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record",
+     "date": "2026-12-14",
+     "desc": "Annual US IPO volume has hit a record $258 billion after a trio of big debuts, and Wall Street is hoping an OpenAI listing will extend the streak. [Bloomberg, published 2026-12-14]"
+    },
+    {
+     "title": "Chip-backed AI debt deals surpass $200bn",
+     "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7",
+     "fulltext": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7",
+     "date": "2026-12-14",
+     "desc": "The FT reports that borrowing secured against AI chips has passed $200bn and is expected to outpace data-centre debt as an asset class, though lenders could be exposed to the risk of chip depreciation. [Financial Times, published 2026-12-14]"
+    },
+    {
+     "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+     "url": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919",
+     "fulltext": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919",
+     "date": "2026-12-14",
+     "desc": "Collapsing share prices and credit-market warning signs are putting SoftBank's AI-heavy investment strategy under pressure, according to the FT. [Financial Times, published 2026-12-14]"
+    },
+    {
+     "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+     "url": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1",
+     "fulltext": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1",
+     "date": "2026-12-14",
+     "desc": "Big Wall Street lenders are forecasting double-digit US equity gains in 2027, betting that the recent technology sell-off driven by AI worries has run its course. [Financial Times, published 2026-12-14]"
+    },
+    {
+     "title": "Key Nvidia China partner cuts financing for chip purchases",
+     "url": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
+     "fulltext": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0",
+     "date": "2026-12-14",
+     "desc": "Server supplier H3C has halved the credit guarantee it provides for subsidiaries' orders of Nvidia chips as companies prepare for tighter US export controls. [Financial Times, published 2026-12-14]"
+    },
+    {
+     "title": "Treasury Bond Market's Revived Connection With Stocks Puts AI in Focus",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+     "date": "2026-12-13",
+     "desc": "Bloomberg says the outlook for US Treasuries is increasingly tied to investor jitters over whether the AI investment boom is sustainable. [Bloomberg, published 2026-12-13]"
+    },
+    {
+     "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-13/global-trade-chases-ai-demand-with-suez-transits-nearing-normal",
+     "date": "2026-12-13",
+     "desc": "Global merchandise trade is ending 2026 at record levels, driven by AI-related demand and straining freight networks that normally slow over the holidays. [Bloomberg, published 2026-12-13]"
+    },
+    {
+     "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+     "date": "2026-12-13",
+     "desc": "The largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as its strategy holds up amid broader market turmoil triggered by anxiety over AI investments. [Bloomberg, published 2026-12-13]"
+    },
+    {
+     "title": "Companies Got Workers to Use AI. Now They're Wondering Where the Return Is.",
+     "url": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+     "fulltext": "https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb",
+     "date": "2026-12-14",
+     "desc": "The WSJ reports that employees in many industries have folded AI into their workflows, but their bosses are still searching for the payoff. [WSJ, published 2026-12-14]"
+    },
+    {
+     "title": "The Workers Teaching AI How to Run a Factory",
+     "url": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46",
+     "fulltext": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46",
+     "date": "2026-12-14",
+     "desc": "New tools are capturing employee knowledge to help AI systems run factory operations, creating efficiencies that were unthinkable a decade ago, per the WSJ. [WSJ, published 2026-12-14]"
+    },
+    {
+     "title": "Scammers Use A.I. to Turn Holiday Shopping Into Big Paydays",
+     "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+     "fulltext": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html",
+     "date": "2026-12-13",
+     "desc": "Criminals are using AI tools to supercharge holiday-shopping fraud; Visa blocked 15 percent more fraud attempts on Black Friday. [NYT, published 2026-12-13]"
+    },
+    {
+     "title": "Senators will call on Lutnick to launch Nvidia chip export crackdown",
+     "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+     "date": "2026-12-14",
+     "desc": "Senators will press Commerce Secretary Howard Lutnick to crack down on Nvidia chip exports ahead of a Senate hearing this week on AI chip export controls. [Washington Post, published 2026-12-14]"
+    },
+    {
+     "title": "America's newest elites promised to give away billions. Who deserves it most?",
+     "url": "https://www.washingtonpost.com/technology/2026/12/14/americas-newest-elites-promised-give-away-billions-who-deserves-it-most/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/14/americas-newest-elites-promised-give-away-billions-who-deserves-it-most/",
+     "date": "2026-12-14",
+     "desc": "People who became wealthy in the AI boom are debating which causes to back as they prepare to release a flood of philanthropy. [Washington Post, published 2026-12-14]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, this is Alex with the Daily AI Research Digest for December fourteenth, twenty twenty-six. Today's theme: the money behind AI, from IPOs to chip-backed debt, plus two new papers."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Let's start with finance. Bloomberg reports Anthropic's shares fell in overnight trading ahead of the expiry of its post-IPO lockup, which could unleash fresh selling."
+  },
+  {
+   "speaker": "A",
+   "text": "At the same time, banks that underwrote Anthropic's record IPO are issuing a wave of buy ratings now that their research quiet period has ended, citing its market dominance and growth prospects."
+  },
+  {
+   "speaker": "B",
+   "text": "That fits a bigger story. Bloomberg says US IPO volume has hit a record two hundred fifty-eight billion dollars this year, and Wall Street is now eyeing an OpenAI listing to keep that streak going."
+  },
+  {
+   "speaker": "A",
+   "text": "The financing side is just as striking. The Financial Times reports that borrowing secured against AI chips has passed two hundred billion dollars, and is expected to outpace data-centre debt."
+  },
+  {
+   "speaker": "B",
+   "text": "The risk it flags is depreciation. If the chips lose value faster than expected, lenders could be exposed."
+  },
+  {
+   "speaker": "A",
+   "text": "And there are signs of strain. The FT says SoftBank's AI-heavy strategy is under threat, with collapsing share prices and warning signs in credit markets."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg also notes the Treasury market's outlook is becoming entwined with worries over whether the AI investment boom is sustainable. Still, the FT says big Wall Street banks forecast double-digit US stock gains in twenty twenty-seven, betting the tech sell-off has run its course."
+  },
+  {
+   "speaker": "A",
+   "text": "On the real economy, the Wall Street Journal reports that companies got employees to use AI, but managers are still searching for the payoff."
+  },
+  {
+   "speaker": "B",
+   "text": "Another Journal piece describes workers teaching AI how to run a factory, capturing employee knowledge to create efficiencies that were unthinkable a decade ago."
+  },
+  {
+   "speaker": "A",
+   "text": "Trade tells a more upbeat story. Bloomberg says global merchandise trade is ending the year at record levels, driven by AI demand and straining freight networks."
+  },
+  {
+   "speaker": "B",
+   "text": "On chips and policy, senators are set to press Commerce Secretary Howard Lutnick to crack down on Nvidia chip exports ahead of a Senate hearing, and the FT says a key Nvidia partner in China, H3C, has halved credit guarantees for chip orders as tighter US controls loom."
+  },
+  {
+   "speaker": "A",
+   "text": "Now two papers. First, a new arXiv paper fine-tunes FinBERT to score Federal Reserve minutes separately for growth, employment and inflation."
+  },
+  {
+   "speaker": "B",
+   "text": "It reaches about eighty-eight percent accuracy, and its inflation index tracks the Cleveland Fed's inflation-expectations measure more closely than three aggregate sentiment models. Most training labels came from a language model, which the author discloses."
+  },
+  {
+   "speaker": "A",
+   "text": "The second paper is conceptual. Using Cursor's model built on Kimi, it asks whose capability the word disruptive credits, and proposes testing whether a firm's gain recurs on a different base model."
+  },
+  {
+   "speaker": "B",
+   "text": "One more consumer angle from the New York Times: scammers are using AI to supercharge holiday shopping fraud, and Visa blocked fifteen percent more fraud attempts on Black Friday."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest for today. Full summaries and links are in the email and the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-13 (last run) → 2026-12-14. NBER could not be reached this run (HTTP 403). SSRN searches returned no papers with a verified in-window posting date. No forwarded newsletters this run."
+}
