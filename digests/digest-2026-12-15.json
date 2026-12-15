@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-15",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Revealed Preferences of Language-Model Bidders",
+     "url": "https://arxiv.org/abs/2612.20659",
+     "fulltext": "https://arxiv.org/pdf/2612.20659",
+     "date": "2026-12-13",
+     "desc": "Shows that a language model's auction bids can't separate spite, regard for the seller and a misread payment rule, and tests two OpenAI models: restating the same payoffs flips nano's ranking of two bids in 432 of 512 prompt pairs versus 8 for mini. [arXiv econ.GN, submitted 2026-12-13]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today's paper asks a neat question: when a language model places a bid in an auction, what is it actually trying to do?"
+      },
+      {
+       "speaker": "B",
+       "text": "And why should we care? Because researchers now use these models as experimental subjects, and companies are building agents that buy and bargain for people."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. The authors, Hao Ma and Konstantinos Zachariadis, use a second-price auction against one rival. In theory you should bid your value. But a model's bids reflect two things at once: its objective, and how it reads the problem."
+      },
+      {
+       "speaker": "B",
+       "text": "So if it bids oddly, you can't tell whether it is spiteful, cares about the seller, or just misunderstood the payment rule."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly. They prove that those three explanations can produce identical bid probabilities. They call that the Groves confound. Spite, regard for the seller, and a misread payment rule are observationally the same."
+      },
+      {
+       "speaker": "B",
+       "text": "Then they test it on OpenAI's small models, gpt-5.4-nano and gpt-5.4-mini. The test is simple: restate the same economics differently. An eleven pound value becomes nine pounds plus two pounds."
+      },
+      {
+       "speaker": "A",
+       "text": "And the bids shift. Mean log-odds of bidding fourteen against six move in opposite directions across the two statements. With a two pound winning bonus, nano's ranking of two bids reverses in 432 of 512 prompt pairs. Mini's reverses in only 8."
+      },
+      {
+       "speaker": "B",
+       "text": "So the smaller model is much more sensitive to wording. The authors also say they cannot tell whether nano weighs the rival or a bystander more."
+      },
+      {
+       "speaker": "A",
+       "text": "The caveats are real: these are exploratory experiments on two models, with no payments or feedback to the models."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: before you infer what a model wants from its choices, check whether those choices survive a restatement of the same problem."
+      }
+     ]
+    },
+    {
+     "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+     "url": "https://arxiv.org/abs/2612.19432",
+     "fulltext": "https://arxiv.org/pdf/2612.19432",
+     "date": "2026-12-11",
+     "desc": "Uses LLM text embeddings of eligibility requirements from 4,718 Estonian tenders to predict single bidding before award; embeddings raise ROC-AUC by up to 0.25 within sectors. [arXiv cs.AI, submitted 2026-12-11]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today: can language models help spot corruption in public procurement before a contract is even awarded?"
+      },
+      {
+       "speaker": "B",
+       "text": "Why it matters: public procurement is around sixteen percent of EU GDP, and more than forty percent of tenders got only a single bid in 2021. Single bidding is a common red flag."
+      },
+      {
+       "speaker": "A",
+       "text": "The usual approach detects it after the fact. This team, from Utrecht, Lugano and Vienna, asks whether the tender's eligibility requirements already carry a signal."
+      },
+      {
+       "speaker": "B",
+       "text": "They use 4,718 Estonian open procedures, encode the requirement text with the Qwen3 embedding model, and compare structured data, text only and combined features across five classifiers."
+      },
+      {
+       "speaker": "A",
+       "text": "Crucially, they train on earlier years and test on later ones, 2020 to 2022, like a real scoring tool."
+      },
+      {
+       "speaker": "B",
+       "text": "Results?"
+      },
+      {
+       "speaker": "A",
+       "text": "Text embeddings raise ROC-AUC by up to 0.25 when comparing tenders within the same sector, where structured metadata alone can't discriminate. On average the models are 2.6 times better than random at flagging tenders that end with a single bid."
+      },
+      {
+       "speaker": "B",
+       "text": "And a zero-shot language model with no task-specific training does much worse."
+      },
+      {
+       "speaker": "A",
+       "text": "Right, so the signal is subtle and emerges only from learning from historical outcomes. The authors suggest using it to prioritise human audits, not to accuse anyone."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: the text of a tender is an early warning system."
+      }
+     ]
+    },
+    {
+     "title": "Robust Advice from Artificial Intelligence",
+     "url": "https://arxiv.org/abs/2612.19770",
+     "fulltext": "https://arxiv.org/pdf/2612.19770",
+     "date": "2026-12-12",
+     "desc": "Models AI as a black box with a minimum performance guarantee and characterizes when privately informed experts ignore, combine with, or delegate to it; equally skilled experts can get different guaranteed gains. [arXiv econ.TH, submitted 2026-12-12]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This episode is based on the abstract only. The paper is called Robust Advice from Artificial Intelligence."
+      },
+      {
+       "speaker": "B",
+       "text": "The setup: experts with private information get advice from an AI. The AI is modelled as a black box with only a certified minimum performance guarantee."
+      },
+      {
+       "speaker": "A",
+       "text": "Experts maximise their worst-case expected payoff, using their own signals and the AI's recommendation."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors characterise when an expert ignores the AI, combines its advice with their own signal, or simply delegates to it."
+      },
+      {
+       "speaker": "A",
+       "text": "Which depends on how reliable the guarantee is relative to what the expert knows."
+      },
+      {
+       "speaker": "B",
+       "text": "A striking result: two equally skilled experts can get different guaranteed gains from the same AI. So knowing how good the human is alone and how good the AI is alone need not predict how good they are together."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper is theory, so no data here, and conclusions depend on the worst-case modelling choice."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: the value of AI depends on the match between the tool and the person using it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+     "url": "https://arxiv.org/abs/2612.21344",
+     "fulltext": "https://arxiv.org/pdf/2612.21344",
+     "date": "2026-12-14",
+     "desc": "Finds that surface forecasters degrade 6.0 to 7.9 times on earnings days across 1,395 transitions and proposes Event-LoRA, a small adapter that beats an event-linear benchmark by 22%. [arXiv cs.AI, submitted 2026-12-14]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is about option prices around earnings announcements, and why forecasting models stumble there."
+      },
+      {
+       "speaker": "B",
+       "text": "Set the scene. The implied volatility surface is how volatility varies across strikes and maturities. On ordinary days it barely changes from day to day, so forecasting is easy."
+      },
+      {
+       "speaker": "A",
+       "text": "But earnings arrive on a schedule and cause a discontinuous shift, the so-called volatility crush. The team at LG AI Research measured this on 1,395 earnings transitions across 63 companies."
+      },
+      {
+       "speaker": "B",
+       "text": "And the numbers?"
+      },
+      {
+       "speaker": "A",
+       "text": "Models that are strong on ordinary days get worse by six to seven point nine times on earnings days compared with matched non-event days. The model with the lowest ordinary-day error is the worst hit."
+      },
+      {
+       "speaker": "B",
+       "text": "Their fix is Event-LoRA: a small rank-eight adapter on a Transformer pretrained on pre-2022 market transitions, then frozen."
+      },
+      {
+       "speaker": "A",
+       "text": "It comes in twenty-two percent under a linear regression fit on past earnings events, and holds in every held-out year. It beats the strongest deep comparator by seven percent, and that margin grows to thirty-seven percent when event labels are cut tenfold."
+      },
+      {
+       "speaker": "B",
+       "text": "And the adapter matches full fine-tuning with forty-two times fewer trainable weights."
+      },
+      {
+       "speaker": "A",
+       "text": "They also judge forecasts against actual bid and ask quotes. Repricing about 155,000 held-out contracts, no model places more prices inside the spread, and in a controlled counterfactual it lowers a policy's break-even hit rate by 0.42 percentage points."
+      },
+      {
+       "speaker": "B",
+       "text": "Caveats: it's 63 names and a counterfactual with fills at the quoted spread, not live trading."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: scheduled events are a distribution shift you can see coming, and transfer learning with a tiny adapter handles them well."
+      }
+     ]
+    },
+    {
+     "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+     "url": "https://arxiv.org/abs/2612.19711",
+     "fulltext": "https://arxiv.org/pdf/2612.19711",
+     "date": "2026-12-12",
+     "desc": "Introduces PAR-FM, a generative limit-order-book simulator that adapts to unseen market-order sizes in ABIDES with a normalized error of 0.4788 and no drift in no-action dynamics. [arXiv q-fin, submitted 2026-12-12]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This episode is based on the abstract only. The paper is about simulating limit order books with generative models."
+      },
+      {
+       "speaker": "B",
+       "text": "A simulator is calibrated on how the market behaves when your agent does nothing. But a trading agent or researcher may then want to test new order sizes the simulator never saw."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors introduce Passive-Action Residual Flow Matching, or PAR-FM. It generates a no-action trajectory, plus an action-dependent deviation from the same market history and initial noise."
+      },
+      {
+       "speaker": "B",
+       "text": "The passive generator stays fixed, and only the response model gets updated."
+      },
+      {
+       "speaker": "A",
+       "text": "They test in the ABIDES simulator on four unseen market-order sizes. With 128 adaptation contexts, updating only the adapter gives a normalised new-action mean absolute error of 0.4788 and zero no-action drift."
+      },
+      {
+       "speaker": "B",
+       "text": "The caveat is that this is evaluated against a simulator, not real markets."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does that matter? Simulators like this are used to test trading strategies and market impact before anything touches real money, so a simulator that quietly changes its baseline when you add a new action would contaminate every comparison."
+      },
+      {
+       "speaker": "B",
+       "text": "The design keeps a clean separation: the passive generator is calibrated once, and the action response is a small piece that can be updated cheaply with limited data."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: you can teach a market simulator new actions without disturbing its baseline behaviour."
+      }
+     ]
+    },
+    {
+     "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+     "url": "https://arxiv.org/abs/2612.19340",
+     "fulltext": "https://arxiv.org/pdf/2612.19340",
+     "date": "2026-12-11",
+     "desc": "Places reasoning LLMs as the insider in a Kyle market: they predict their own orders won't move prices and often over-trade, but one sentence on how the market maker reads orders restores near-equilibrium behavior. [arXiv econ.GN, submitted 2026-12-11]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today: what happens when you put a reasoning language model in the shoes of an insider trader?"
+      },
+      {
+       "speaker": "B",
+       "text": "The paper is by Victoria Ruojie Li, and it uses the classic Kyle model, where an informed trader's profit depends on how much its own orders move the price."
+      },
+      {
+       "speaker": "A",
+       "text": "And the price moves because the market maker reads order flow as a signal. So the insider has to reason about how someone else will read its trades."
+      },
+      {
+       "speaker": "B",
+       "text": "The author separates three steps: recognising that the market maker infers from orders, computing the price impact, and choosing the best order given that impact."
+      },
+      {
+       "speaker": "A",
+       "text": "The finding is that the models fail at the first step only. Given the impact coefficients, the model solves the problem exactly. Given the market maker's belief in numbers, it computes the right impact and best-responds."
+      },
+      {
+       "speaker": "B",
+       "text": "But told only that a Bayesian market maker prices order flow, it predicts that its own order will not move the price at all. Then a fifth to a third of its orders exceed five times its information advantage, often a round number like a million shares."
+      },
+      {
+       "speaker": "A",
+       "text": "What fixes it?"
+      },
+      {
+       "speaker": "B",
+       "text": "One sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders. Just saying that the pricing rule is fixed does nothing."
+      },
+      {
+       "speaker": "A",
+       "text": "The experiments use gpt-oss twenty b, and in the biggest studies also qwen3 thirty b and gemma3 twenty-seven b, across seven studies, five pre-registered."
+      },
+      {
+       "speaker": "B",
+       "text": "The theory part says a trader who expects no inference over-trades without bound, and can lose money despite perfect information."
+      },
+      {
+       "speaker": "A",
+       "text": "So the lesson for AI trading agents is that the missing piece isn't math, it's modelling the counterparty's reading of your actions."
+      }
+     ]
+    },
+    {
+     "title": "HardMonotonicRiskNet: A Cross-Horizon Monotonically Constrained Expert System for Credit Risk Assessment",
+     "url": "https://arxiv.org/abs/2612.19173",
+     "fulltext": "https://arxiv.org/pdf/2612.19173",
+     "date": "2026-12-09",
+     "desc": "Proposes a neural credit-risk model that guarantees cumulative default probabilities never fall with the horizon, a constraint that independent boosted trees and unconstrained multi-task networks often violate. [arXiv q-fin, submitted 2026-12-09]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This episode is based on the abstract only. The paper is HardMonotonicRiskNet, a model for credit risk."
+      },
+      {
+       "speaker": "B",
+       "text": "The problem: when you predict default over several horizons, the probability of default over five years must never be lower than over one year. Many models violate this."
+      },
+      {
+       "speaker": "A",
+       "text": "Gradient-boosted trees fitted independently, and unconstrained multi-task neural networks, frequently break that logic."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors propose a neural expert system that builds the monotonic constraint in by design, while learning horizon-specific signals, separating short-term triggers from persistent credit deterioration."
+      },
+      {
+       "speaker": "A",
+       "text": "The abstract describes the architecture, but the headline results aren't something I'll quote here."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does this matter in practice? A lender who sees a three-year default risk lower than the one-year risk for the same borrower has an output nobody can sensibly use, and it undermines trust in the model."
+      },
+      {
+       "speaker": "A",
+       "text": "The architecture is described as a mixture of experts for high-dimensional tabular inputs, with the monotonic structure hard-wired rather than encouraged by a penalty."
+      },
+      {
+       "speaker": "B",
+       "text": "The limit of an abstract-only look is that we can't judge the accuracy gains, so check the paper for the benchmarks."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: for credit models, logical consistency across horizons can be guaranteed by design, not hoped for."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Can Banning AI-Generated Content Save User-Generated Q&A Platforms?",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05263",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05263",
+     "date": "2026-12-14",
+     "desc": "Builds a framework in which generative AI both aids in-platform content production and pulls users toward off-platform AI services, to assess what an AI-content ban does to Q&A platforms. [Management Science, published online 2026-12-14]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This episode is based on the abstract only. The paper is in Management Science: can banning AI-generated content save user-generated Q&A platforms?"
+      },
+      {
+       "speaker": "B",
+       "text": "Many Q&A communities restricted AI-generated content after ChatGPT arrived. The authors ask what that does to the whole ecosystem."
+      },
+      {
+       "speaker": "A",
+       "text": "They propose two channels. Internally, generative AI helps users produce and democratises content within the platform. Externally, users substitute toward off-platform AI services."
+      },
+      {
+       "speaker": "B",
+       "text": "Both channels switch on when generative AI is introduced."
+      },
+      {
+       "speaker": "A",
+       "text": "So a ban shuts the internal help but may not stop users leaving for outside tools."
+      },
+      {
+       "speaker": "B",
+       "text": "The abstract frames it as a conceptual framework, and I won't quote findings beyond that."
+      },
+      {
+       "speaker": "A",
+       "text": "Think of it as a platform choosing between two risks: letting AI-generated answers flood in, or pushing users toward outside AI tools that bypass the community entirely."
+      },
+      {
+       "speaker": "B",
+       "text": "The paper is published in Management Science, so it is a peer-reviewed treatment of a question many platform operators are facing right now."
+      },
+      {
+       "speaker": "A",
+       "text": "One more caveat from the abstract: it says the effects depend on how these two channels interact, so there is no one-size-fits-all answer."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: banning AI content isn't automatically a rescue, because the damage can come from users substituting away, not just from content quality."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Oracle Sits on an AI Knife-Edge",
+     "url": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+     "fulltext": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc",
+     "date": "2026-12-15",
+     "desc": "Argues the stretch before Oracle starts earning cash from its AI-computing business looks more uncertain than it did a few months ago. [WSJ, published 2026-12-15]"
+    },
+    {
+     "title": "Is Oracle betting the house on OpenAI?",
+     "url": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+     "fulltext": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+     "date": "2026-12-15",
+     "desc": "Looks at investor worries over Larry Ellison's expensive push into cloud computing. [The Economist, published 2026-12-15]"
+    },
+    {
+     "title": "Nvidia gives Amazon 'buy now, pay later' deal on chips",
+     "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+     "fulltext": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+     "date": "2026-12-15",
+     "desc": "Reports that Nvidia is giving Amazon extended payment terms on AI chips (Bloomberg, citing the FT, says up to a year) and that Meta also got generous terms as Nvidia tries to keep its biggest customers happy. [Financial Times, published 2026-12-15]"
+    },
+    {
+     "title": "Risky Loans to Software Companies Are Getting Battered",
+     "url": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0",
+     "fulltext": "https://www.wsj.com/finance/investing/risky-loans-to-software-companies-are-getting-battered-7298fdf0",
+     "date": "2026-12-15",
+     "desc": "Says write-downs on IT company debt have hit a six-year high as AI tools proliferate. [WSJ, published 2026-12-15]"
+    },
+    {
+     "title": "OpenAI Taps Chinese Ad Firms to Boost Revenue Ahead of IPO",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+     "date": "2026-12-15",
+     "desc": "Reports OpenAI has begun working with Chinese advertising firms to lift revenue ahead of a closely watched stock market debut next year. [Bloomberg, published 2026-12-15]"
+    },
+    {
+     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+     "fulltext": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+     "date": "2026-12-14",
+     "desc": "Notes that private start-ups, including trillion-dollar companies like OpenAI, have become a major investment arena that only wealthy investors can access. [NYT, published 2026-12-14]"
+    },
+    {
+     "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+     "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+     "fulltext": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+     "date": "2026-12-14",
+     "desc": "Says young AI infrastructure 'neocloud' companies look increasingly at risk as concerns grow over their financing. [NYT, published 2026-12-14]"
+    },
+    {
+     "title": "AI Boom Turns the US Currency Into 'Technodollar' With New Risks",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+     "date": "2026-12-14",
+     "desc": "Argues that Asia's AI riches are creating a modern equivalent of the petrodollar, with potential risks for the US currency. [Bloomberg, published 2026-12-14]"
+    },
+    {
+     "title": "Wall Street banks bullish on Anthropic as quiet period ends",
+     "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491",
+     "fulltext": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491",
+     "date": "2026-12-14",
+     "desc": "Reports that 46 of 50 lenders and research groups opened coverage of Anthropic with 'buy' ratings as the quiet period ended. [Financial Times, published 2026-12-14]"
+    },
+    {
+     "title": "FirstFT: Borrowing against AI chips tops $200bn",
+     "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e",
+     "fulltext": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e",
+     "date": "2026-12-14",
+     "desc": "The headline item of the FT's morning newsletter is that borrowing against AI chips has topped $200bn; the teaser gives no further detail. [Financial Times, published 2026-12-14]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, I'm Alex, and this is your AI research digest for December fifteenth, twenty twenty-six. Today: language models as traders and bidders, and a nervous market around AI infrastructure financing."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Sam. Let's start with the research. A new paper puts reasoning language models in the role of an insider trader in the classic Kyle model."
+  },
+  {
+   "speaker": "A",
+   "text": "The finding is that the models skip a step. Told only that a Bayesian market maker prices order flow, they predict their own orders won't move the price, and then place oversized orders. One sentence explaining how the market maker reads orders fixes most of it."
+  },
+  {
+   "speaker": "B",
+   "text": "A related paper studies language models as auction bidders. Researchers found that the bids can't tell you whether the model is spiteful, cares about the seller, or misread the payment rule, and that restating the same payoffs can flip the model's ranking of bids."
+  },
+  {
+   "speaker": "A",
+   "text": "So the lesson is to be careful inferring what an AI agent wants from what it does."
+  },
+  {
+   "speaker": "B",
+   "text": "On the finance side, a team at LG AI Research looked at option prices around earnings. Models that do well on ordinary days get six to eight times worse on earnings days. A small adapter called Event-LoRA beats a regression benchmark by twenty-two percent."
+  },
+  {
+   "speaker": "A",
+   "text": "And a paper from Utrecht and partners uses language model embeddings of tender requirements from about forty-seven hundred Estonian procurements to flag likely single-bid, possibly corrupt tenders before they are awarded."
+  },
+  {
+   "speaker": "B",
+   "text": "There's also a theory paper on AI advice. Equally skilled experts can gain differently from the same AI, so human skill and AI skill separately don't predict their combined performance."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to the news. The Wall Street Journal says Oracle sits on an AI knife-edge, with more uncertainty about when its AI computing business will generate cash. The Economist asks whether Oracle is betting the house on OpenAI."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times reports Nvidia is offering Amazon buy-now-pay-later terms on chips, and that Meta also got generous terms. Another FT item says borrowing against AI chips has topped two hundred billion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "The New York Times says young AI infrastructure companies called neoclouds look increasingly at risk as financing worries grow. And the Journal reports write-downs on software company loans have hit a six-year high as AI tools spread."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, forty-six of fifty banks and research groups started Anthropic coverage with buy ratings, according to the FT, and Bloomberg says OpenAI is tapping Chinese ad firms to boost revenue ahead of its IPO."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest for today. The full archive is on the web page linked in your email. See you tomorrow."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening."
+  }
+ ],
+ "footnote": "Window: 2026-12-14 (last run) → 2026-12-15. NBER could not be reached this run (HTTP 403). SSRN searches returned no postings with a verifiable in-window date, so none are included. No forwarded newsletters this window. News summaries are based on feed teasers only."
+}
