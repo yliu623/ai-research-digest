@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-16",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach",
+     "url": "https://pubsonline.informs.org/doi/10.1287/opre.2023.0341",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/opre.2023.0341",
+     "date": "2026-12-16",
+     "desc": "Applies a machine learning approach to computing optimal control policies for multiclass fluid queueing networks, a core model for scheduling in service and production systems. Based on the abstract-level listing only. [Operations Research, published online 2026-12-16]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Good morning. Today's paper is from Operations Research, published online on December sixteenth, and it's called Optimal Control of Multiclass Fluid Queueing Networks: A Machine Learning Approach. Quick note: we're working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Okay, so what's a multiclass fluid queueing network? Picture a factory or a call center where different types of jobs flow through several stations, and you have to decide which job type each station serves at any moment."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. In the fluid version, you treat the jobs as a continuous flow rather than counting individual customers. That makes the math cleaner, and it's a standard way to study scheduling in manufacturing, healthcare and service operations."
+      },
+      {
+       "speaker": "B",
+       "text": "And the hard part is that finding the best control policy for these networks is a difficult optimization problem, especially as the number of stations and job classes grows."
+      },
+      {
+       "speaker": "A",
+       "text": "That's where machine learning comes in. The authors propose using a machine learning approach to compute optimal control for these networks, rather than solving them with traditional exact methods."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does that matter for operations people? If learned policies can handle larger networks, managers could get good scheduling rules for complex systems where classical analysis breaks down."
+      },
+      {
+       "speaker": "A",
+       "text": "Since we only have the abstract, we can't give you the specific numbers or benchmarks, so check the paper for how well it performs and under which conditions."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: machine learning is moving into core queueing theory, offering a new route to controlling complex flow networks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+     "date": "2026-12-16",
+     "desc": "Bloomberg reports that global equities are close to erasing their 2026 gains as the AI-driven rally unwinds. [Bloomberg, published 2026-12-16]"
+    },
+    {
+     "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+     "date": "2026-12-16",
+     "desc": "AI-linked stocks rebounded, with Anthropic leading on buzz about a new model and easing fears over chip demand, according to Bloomberg. [Bloomberg, published 2026-12-16]"
+    },
+    {
+     "title": "AI Shopping Threatens Retail Loyalty as Customers Hunt Deals",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-16/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals",
+     "date": "2026-12-16",
+     "desc": "Bloomberg looks at how AI shopping tools could erode retailer loyalty as consumers use them to hunt for deals. [Bloomberg, published 2026-12-16]"
+    },
+    {
+     "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+     "fulltext": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
+     "date": "2026-12-16",
+     "desc": "The Financial Times reports Oracle will refund $13.3bn to customers after the US tightened AI chip export rules. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "Asia’s capex supercycle lives on",
+     "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84",
+     "fulltext": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84",
+     "date": "2026-12-16",
+     "desc": "An FT piece argues Asia's capital-spending supercycle, tied to the AI buildout, continues despite market jitters. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
+     "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+     "fulltext": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+     "date": "2026-12-16",
+     "desc": "The WSJ argues AI's main labor-market effect is a quiet freeze on hiring rather than mass layoffs. [WSJ, published 2026-12-16]"
+    },
+    {
+     "title": "Japan Export Growth Slows But Rises for 15th Straight Month on AI Boost",
+     "url": "https://www.wsj.com/economy/global/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22",
+     "fulltext": "https://www.wsj.com/economy/global/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22",
+     "date": "2026-12-16",
+     "desc": "Japan's exports rose for a 15th straight month, helped by AI-related demand, though growth slowed, per the WSJ. [WSJ, published 2026-12-16]"
+    },
+    {
+     "title": "AWS, STMicroelectronics Expand Multibillion-Dollar Supply Deal for AI Data Centers",
+     "url": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd",
+     "fulltext": "https://www.wsj.com/tech/aws-stmicroelectronics-expand-multibillion-dollar-supply-deal-for-ai-data-centers-737879fd",
+     "date": "2026-12-16",
+     "desc": "Amazon Web Services and STMicroelectronics are expanding a multibillion-dollar supply agreement for AI data centers, the WSJ reports. [WSJ, published 2026-12-16]"
+    },
+    {
+     "title": "The AI Spending Spree Is Biting Back",
+     "url": "https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd",
+     "fulltext": "https://www.wsj.com/tech/ai/the-ai-spending-spree-is-biting-back-2198dbbd",
+     "date": "2026-12-15",
+     "desc": "The WSJ examines how heavy AI spending is starting to weigh on companies and investors. [WSJ, published 2026-12-15]"
+    },
+    {
+     "title": "Williams Signals More Rate Increases as AI Becomes a ‘Persistent’ Inflation Driver",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/williams-signals-more-rate-increases-as-ai-becomes-a-persistent-inflation-driver-MObas4hVHclLTmV1iJE9",
+     "fulltext": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/williams-signals-more-rate-increases-as-ai-becomes-a-persistent-inflation-driver-MObas4hVHclLTmV1iJE9",
+     "date": "2026-12-15",
+     "desc": "Per the WSJ's market coverage, Williams signaled more rate increases and described AI as a persistent driver of inflation. [WSJ, published 2026-12-15]"
+    },
+    {
+     "title": "Exclusive Analysis: Insurers Slowed Private Credit Investments, Bought AI Debt in 2026",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/exclusive-analysis-insurers-slowed-private-credit-investments-bought-ai-debt-in-2026-wpbiNFN1fxs3NkXgKmkV",
+     "fulltext": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/exclusive-analysis-insurers-slowed-private-credit-investments-bought-ai-debt-in-2026-wpbiNFN1fxs3NkXgKmkV",
+     "date": "2026-12-15",
+     "desc": "A WSJ analysis finds insurers slowed private-credit investing in 2026 and bought AI-related debt instead. [WSJ, published 2026-12-15]"
+    },
+    {
+     "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
+     "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+     "fulltext": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+     "date": "2026-12-15",
+     "desc": "NYT DealBook asks whether Oracle's positive news can support the AI stock rally. [NYT, published 2026-12-15]"
+    },
+    {
+     "title": "The U.S. Has the Chips but China Controls the Robots",
+     "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+     "fulltext": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+     "date": "2026-12-15",
+     "desc": "The NYT looks at the US-China trade contest, with the US ahead in chips and China dominant in robots. [NYT, published 2026-12-15]"
+    },
+    {
+     "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+     "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+     "fulltext": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+     "date": "2026-12-15",
+     "desc": "South Korea plans to offer free access to an AI service to everyone as it tries to keep pace in the AI race, per the NYT. [NYT, published 2026-12-15]"
+    },
+    {
+     "title": "Bankers Who Rode Data Center Boom Brace for Deal Slowdown",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
+     "date": "2026-12-15",
+     "desc": "Bloomberg reports that bankers who profited from Asia's data-center boom are bracing for a sharp slowdown in deals. [Bloomberg, published 2026-12-15]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, and welcome to the AI Research Digest briefing for December sixteenth. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today's research well is thin, since a couple of our paper sources were unreachable, but the news is busy, and it's mostly about markets wobbling on AI."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start there. Bloomberg reports global stocks are close to losing all their 2026 gains as the AI trade unravels."
+  },
+  {
+   "speaker": "B",
+   "text": "That's striking, because AI enthusiasm has carried much of this year's rally. Still, Bloomberg also says AI stocks rebounded, led by Anthropic on buzz about a new model and easing worries about chip demand."
+  },
+  {
+   "speaker": "A",
+   "text": "So a very choppy picture. The Wall Street Journal adds a related angle: it says the AI spending spree is starting to bite back on companies and investors."
+  },
+  {
+   "speaker": "B",
+   "text": "And its market coverage says a Fed official named Williams signaled more rate increases, calling AI a persistent driver of inflation. That connects the technology directly to monetary policy."
+  },
+  {
+   "speaker": "A",
+   "text": "On the financing side, a Journal analysis found insurers slowed private credit investing in 2026 and bought AI debt instead."
+  },
+  {
+   "speaker": "B",
+   "text": "Which shows how deeply AI buildout is reaching into the financial system. Bloomberg adds that bankers who rode Asia's data-center boom are bracing for a sharp slowdown in deals."
+  },
+  {
+   "speaker": "A",
+   "text": "Though the Financial Times argues Asia's capex supercycle lives on. So there's real disagreement about how long the spending lasts."
+  },
+  {
+   "speaker": "B",
+   "text": "Supply chains matter here too. The Financial Times reports Oracle will refund thirteen point three billion dollars to customers after the US tightened AI chip export rules."
+  },
+  {
+   "speaker": "A",
+   "text": "And Amazon Web Services and STMicroelectronics expanded a multibillion-dollar supply deal for AI data centers, per the Journal. Japan's exports rose for a fifteenth straight month, helped by AI demand."
+  },
+  {
+   "speaker": "B",
+   "text": "On jobs, the Journal argues the real effect isn't mass layoffs but a silent hiring freeze, which is harder to see in the data."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg also looks at AI shopping tools, which could weaken retailer loyalty as shoppers hunt for deals."
+  },
+  {
+   "speaker": "B",
+   "text": "And from the New York Times, the US has the chips but China controls the robots, while South Korea plans free AI access for everyone to keep up."
+  },
+  {
+   "speaker": "A",
+   "text": "On the research side, one new Operations Research paper uses a machine learning approach to optimal control of multiclass fluid queueing networks, a core scheduling problem."
+  },
+  {
+   "speaker": "B",
+   "text": "That's all for today. Full summaries and audio are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and we'll be back tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-15 (last run) → 2026-12-16. Sources not reached this run: arXiv (econ and q-fin, HTTP 429/503 rate limiting) and NBER (HTTP 403) could not be reached this run. SSRN searches found no papers with a verified in-window posting date. No newsletters were forwarded. News summaries are based on feed teasers."
+}
