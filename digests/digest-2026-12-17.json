@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-17",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+     "url": "https://arxiv.org/abs/2612.24667",
+     "fulltext": "https://arxiv.org/pdf/2612.24667",
+     "date": "2026-12-15",
+     "desc": "Analyzes 60 million de-identified Gemini interactions across 151 countries and finds AI use broad but shallow: 250 of 2,083 work activities account for 73% of work-related use, yet cover half or more of a job's activities in only 11% of jobs. Cross-country gaps are mostly about reach (weekly users), not depth. [arXiv econ.GN, submitted 2026-12-15]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper comes from Google's AI and Economy program. It's called Useful, Ubiquitous, Uneven, and it asks a simple question: how are people actually using AI, at work and at home, across the world?"
+      },
+      {
+       "speaker": "B",
+       "text": "What makes it interesting is the data. The authors analyze sixty million de-identified interactions from the Gemini app, Google AI Mode and the Gemini API, across one hundred fifty-one countries, using privacy-preserving methods. That's four times the scale of their first study."
+      },
+      {
+       "speaker": "A",
+       "text": "The headline is that diffusion is broad but shallow. At work, AI touches most jobs, but rarely most of a job. Just two hundred fifty of the two thousand eighty-three detailed work activities in the government's occupational database generate seventy-three percent of work-related usage. Those activities show up in seventy-eight percent of occupations, but cover at least half of a job's activities in only eleven percent of jobs."
+      },
+      {
+       "speaker": "B",
+       "text": "And work isn't even where most usage happens. Nine in ten consumer conversations take place outside work, with a growing share of what they call productive household use."
+      },
+      {
+       "speaker": "A",
+       "text": "On geography, over ninety percent of cross-country differences in usage per capita come from how many people use AI each week, the reach, rather than how much each person uses it, the depth. Once you control for internet access, the reach gap between the top and bottom twenty percent of countries shrinks from twenty-six times to seven times. Young adults aged eighteen to thirty-four adopt at twice the rate of adults aged forty-five to sixty-four. Within the US and Europe, urban areas have roughly one point three to one point seven times as many weekly users per capita as rural ones."
+      },
+      {
+       "speaker": "B",
+       "text": "They also look at learning: over seventy percent of US adult learning and education queries involve self-directed learning."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat worth keeping in mind is that this is usage data from one company's products, and it measures activity, not productivity outcomes or wages."
+      },
+      {
+       "speaker": "B",
+       "text": "Right. The takeaway: AI use is widespread but concentrated in a narrow set of tasks, so the big economic effects will depend on how deeply it moves into whole jobs."
+      }
+     ]
+    },
+    {
+     "title": "AI Booms or AI Bubbles: Uncertainty about Who Gains from AI",
+     "url": "https://arxiv.org/abs/2612.24388",
+     "fulltext": "https://arxiv.org/pdf/2612.24388",
+     "date": "2026-12-15",
+     "desc": "A general-equilibrium model of innovation shows that when it is uncertain whether workers or capital gain from AI, and whether AI substitutes for or complements labor, the stock price necessarily contains a bubble as long as innovation continues. [arXiv econ.TH, submitted 2026-12-15]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper asks a question everyone in markets is asking: are rising AI stock prices a boom or a bubble? It's by Tomohiro Hirano and Keiichi Kishi, and it's a theory paper."
+      },
+      {
+       "speaker": "B",
+       "text": "They build a dynamic general-equilibrium model of innovation. The key feature is uncertainty about who gains from AI: workers, or capital, especially the entrepreneurs who create the technology. And it's also uncertain whether AI replaces labor or complements it."
+      },
+      {
+       "speaker": "A",
+       "text": "The central result is striking. Under that uncertainty, the stock price necessarily contains a bubble, as long as innovation continues. Under certain conditions, the equilibrium is globally unique."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors connect this to Alan Greenspan's old remark that you can't tell for sure whether there's a bubble until it bursts. In their model, as long as nobody can tell whether AI will bring a boom or a bubble, the price already contains a bubble."
+      },
+      {
+       "speaker": "A",
+       "text": "There's also a result about where the bubble can live. It can't move entirely to other assets, because if it did, innovation and growth would stop, and that would make bubbles impossible in the first place."
+      },
+      {
+       "speaker": "B",
+       "text": "And even a genuine AI boom doesn't guarantee a bubble-free economy. If AI replaces labor while capital keeps gaining, land necessarily carries a bubble."
+      },
+      {
+       "speaker": "A",
+       "text": "So this isn't a forecast that prices will crash. It says that a bubble component is a logical consequence of the uncertainty itself."
+      },
+      {
+       "speaker": "B",
+       "text": "Right, and it's a stylized model, so it isn't calibrated to actual valuations. The takeaway: uncertainty about who wins from AI can by itself build a bubble into prices."
+      }
+     ]
+    },
+    {
+     "title": "FormalEcon: A Multi-Agent System for Formal Verification and Problem Solving in Economic Theory",
+     "url": "https://arxiv.org/abs/2612.23709",
+     "fulltext": "https://arxiv.org/pdf/2612.23709",
+     "date": "2026-12-15",
+     "desc": "A Lean-based multi-agent LLM system that formalizes and checks economic theory proved 86 of 110 stated results as printed, produced counterexamples for 22, and answered all 213 formalizable parts of 98 doctoral problems. [arXiv cs.AI, submitted 2026-12-15]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is FormalEcon, a system for checking economic theory with AI. The authors are from Duke, MIT, Harvard and Yale, including Dirk Bergemann."
+      },
+      {
+       "speaker": "B",
+       "text": "The problem: economic theory papers are written in prose. Definitions shift between papers, and many questions are open-ended with no answer key. That makes it hard to use proof assistants like Lean the way mathematicians do."
+      },
+      {
+       "speaker": "A",
+       "text": "Their solution is a multi-agent system built on Lean with a strict separation of roles. Different language model agents write the formal statements, prove them, and independently audit the results. The system records how each formal assumption relates to the source text and checks that definitions are compatible before reusing them."
+      },
+      {
+       "speaker": "B",
+       "text": "They tested it on a graduate microeconomics textbook and four research papers, a hundred ten stated results in total. It proved eighty-six of them as printed. For twenty-two, it produced counterexamples under the recorded interpretation, paired with proved companion statements. Two were left unproved."
+      },
+      {
+       "speaker": "A",
+       "text": "Without answer keys, it also answered all two hundred thirteen formalizable parts of ninety-eight doctoral problems, with fourteen parts that call only for discussion."
+      },
+      {
+       "speaker": "B",
+       "text": "They've open-sourced the resulting Lean library: three thousand eight hundred eighty-three theorems, one thousand two hundred ninety-six definitions, and over five thousand assumption records."
+      },
+      {
+       "speaker": "A",
+       "text": "A counterexample here means a result fails under the formalization the system chose, which depends on its reading of the prose, so interpretation matters."
+      },
+      {
+       "speaker": "B",
+       "text": "Exactly. The takeaway is that AI agents can make published economic theory machine-checkable, and show how conclusions change when assumptions change."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Sequential Admission and Predictive Participation of Symbolic Rules in Self-Evolving Agents under Delayed Feedback",
+     "url": "https://arxiv.org/abs/2612.26143",
+     "fulltext": "https://arxiv.org/pdf/2612.26143",
+     "date": "2026-12-16",
+     "desc": "Proposes Martingale-CEGAR, a way for self-evolving (symbolic or LLM) stock-forecasting agents to give new rules provisional weight while bounding online false discovery rates; tested on CSI 300/500 replays, with Sharpe differences between proposers statistically indistinguishable from zero. [arXiv stat.AP, submitted 2026-12-16]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper looks at a technical problem in AI-driven stock forecasting. Imagine a self-evolving forecasting agent, either a symbolic search or a language model, that keeps proposing new trading rules."
+      },
+      {
+       "speaker": "B",
+       "text": "The dilemma is delayed feedback. To validate a new rule you need holding-period returns, and those haven't happened yet. Admit the rule too early and you amplify false discoveries. Wait for certainty and you may miss the window when the rule matters."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors propose a method called Martingale-CEGAR. It separates a reversible probationary weight, how much the rule may influence forecasts for now, from formal structural commitment, when it's permanently admitted."
+      },
+      {
+       "speaker": "B",
+       "text": "Evidence accumulates across interleaved substreams, and decisions are made at five-day boundaries. Under explicit assumptions, they bound the online false discovery rate and the expected weight on true-null rules."
+      },
+      {
+       "speaker": "A",
+       "text": "They test it in historical replays on CSI 300 and CSI 500 stocks. On CSI 500, the tree-search and language-model proposers promote eighteen and twenty nodes, and the rules participate in forecasts in roughly eighty-five percent of evaluation periods."
+      },
+      {
+       "speaker": "B",
+       "text": "On performance, the language-model proposer has a slightly higher five-day rank information coefficient, by about nine ten-thousandths, but a slightly lower net Sharpe ratio. All six paired confidence intervals for the Sharpe differences span zero."
+      },
+      {
+       "speaker": "A",
+       "text": "So the evidence is mostly about controlling false discoveries, not about proving superior trading returns, and results are historical replays."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: you can let new AI-proposed rules contribute provisionally while still keeping false discoveries statistically bounded."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Managerial Blame and Defensive Adherence: How Organizations Create Artificial Intelligence Overreliance",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.07861",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.07861",
+     "date": "2026-12-16",
+     "desc": "Develops and empirically tests a model in which auditable algorithmic recommendations let managers blame decision makers for overrides, pushing them toward defensive adherence and AI overreliance. [Management Science, published online 2026-12-16]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper, from Management Science, asks why organizations end up over-relying on AI recommendations. The summary here is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors build a theory in which algorithms give case-specific, auditable reference points. That lets managers blame decision makers when they override the algorithm, so decision makers override defensively, or follow the AI even when they shouldn't."
+      },
+      {
+       "speaker": "A",
+       "text": "They develop a model of these dynamics and test its mechanisms and predictions empirically in a delegated, AI-assisted decision environment."
+      },
+      {
+       "speaker": "B",
+       "text": "The point is that overreliance isn't only about people trusting machines. It's also shaped by institutional incentives and fear of blame."
+      },
+      {
+       "speaker": "A",
+       "text": "According to the abstract, the model captures how reference points from the algorithm shape managerial judgments of both decisions and outcomes, and that in turn shapes how much discretion decision makers dare to exercise."
+      },
+      {
+       "speaker": "B",
+       "text": "The abstract also says decision makers are able to reap some benefits of the AI, though I can't give you the numbers since we're only working from the abstract here, and the full paper would be the place to look for effect sizes and the experimental design."
+      },
+      {
+       "speaker": "A",
+       "text": "The takeaway: fixing AI overreliance may require changing how managers judge overrides, not just improving the AI."
+      }
+     ]
+    },
+    {
+     "title": "Autonomy Levels of AI in Business Operations",
+     "url": "https://arxiv.org/abs/2612.25861",
+     "fulltext": "https://arxiv.org/pdf/2612.25861",
+     "date": "2026-12-11",
+     "desc": "Models how a firm splits delegated versus human-approved decisions across two linked tasks when verification capacity is scarce; shows better AI in one task can call for less autonomy in another and proposes six operations autonomy levels. [arXiv cs.AI, submitted 2026-12-11]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper, by Tinglong Dai and Jayashankar Swaminathan, is about a question every firm adopting AI faces: which decisions do you let the AI execute on its own, and which need human approval?"
+      },
+      {
+       "speaker": "B",
+       "text": "Their framing is that AI forces clarity in decision rights. A retained decision is executed only after human approval. A delegated decision is executed first and checked later by human verifiers. As you delegate more, verification becomes the scarce resource."
+      },
+      {
+       "speaker": "A",
+       "text": "They model a firm with two linked tasks. Task one proposes actions, such as plans or diagnoses. Task two commits resources, such as orders or treatments. The firm chooses what share of each to delegate."
+      },
+      {
+       "speaker": "B",
+       "text": "When the same verifiers handle both tasks, more valuable proposals lead the firm to delegate more of task one. But checking those delegated decisions raises the verification load, so the firm requires approval for more commitments in task two."
+      },
+      {
+       "speaker": "A",
+       "text": "There's also a learning effect: if the firm learns by delegating task one, it delegates even more of it, and ends up requiring approval for more commitments."
+      },
+      {
+       "speaker": "B",
+       "text": "And they find a verification rebound: making proposals easier to verify can actually increase the firm's verification load."
+      },
+      {
+       "speaker": "A",
+       "text": "The managerial message is that better AI in one task can call for less autonomy in a linked task. Siloed managers can grant more autonomy than the firm would want, so set autonomy for the whole workflow or charge managers for verifier capacity at its marginal cost."
+      },
+      {
+       "speaker": "B",
+       "text": "They also propose six operations autonomy levels, from level zero, where AI only reports, to level five, where it controls a whole domain. The takeaway: weigh how verifiable AI output is, not just how valuable."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Lutnick faces grueling Senate interrogation over AI chips",
+     "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/",
+     "date": "2026-12-17",
+     "desc": "Commerce Secretary Howard Lutnick faces Senate questioning over his role in the Nvidia export-control controversy and AI chip policy. [Washington Post, published 2026-12-17]"
+    },
+    {
+     "title": "Nvidia stock halves from October's record high",
+     "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867",
+     "fulltext": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867",
+     "date": "2026-12-16",
+     "desc": "The Financial Times reports Nvidia's shares have fallen by half from their October record, amid the scandal and scrutiny around the chipmaker. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "Top Fed official warns of threat to financial stability from AI boom",
+     "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e",
+     "fulltext": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e",
+     "date": "2026-12-16",
+     "desc": "A senior Federal Reserve official warns that the AI boom poses a threat to financial stability. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "AI build-out 'more than twice as expensive as the telecoms bubble'",
+     "url": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+     "fulltext": "https://www.ft.com/content/006386b2-a53a-4d03-9504-eed5fc8b60a7",
+     "date": "2026-12-16",
+     "desc": "The FT reports an analysis finding the AI infrastructure build-out costs more than twice as much as the telecoms bubble did. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e",
+     "fulltext": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e",
+     "date": "2026-12-16",
+     "desc": "Nvidia is nearing a roughly $17bn chip sale to Anthropic, structured through a Wall Street financing arrangement. [Financial Times, published 2026-12-16]"
+    },
+    {
+     "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+     "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02",
+     "fulltext": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02",
+     "date": "2026-12-17",
+     "desc": "A data-centre partner of Anthropic faced a steep borrowing cost on a $5bn debt sale. [Financial Times, published 2026-12-17]"
+    },
+    {
+     "title": "AI Boom Economy Finally Prompts Rate Hike in Taiwan Amid Selloff",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/taiwan-delivers-first-rate-hike-since-2024-despite-stock-selloff",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-17/taiwan-delivers-first-rate-hike-since-2024-despite-stock-selloff",
+     "date": "2026-12-17",
+     "desc": "Taiwan's central bank delivered its first rate hike since 2024 as the AI-driven boom lifts the economy, despite a stock selloff. [Bloomberg, published 2026-12-17]"
+    },
+    {
+     "title": "Hyundai Motor's AI Project Secures $1.3 Billion Loan for Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/hyundai-motor-s-ai-project-secures-1-3-billion-loan-for-chips",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-17/hyundai-motor-s-ai-project-secures-1-3-billion-loan-for-chips",
+     "date": "2026-12-17",
+     "desc": "Hyundai Motor's AI project secured a $1.3 billion loan to fund chip purchases. [Bloomberg, published 2026-12-17]"
+    },
+    {
+     "title": "Texas Data Centers Offer Lifeline to US Shale Gas",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/texas-data-centers-offer-lifeline-to-us-shale-gas",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-17/texas-data-centers-offer-lifeline-to-us-shale-gas",
+     "date": "2026-12-17",
+     "desc": "Rising data-center power demand in Texas is giving US shale gas producers a new source of demand. [Bloomberg, published 2026-12-17]"
+    },
+    {
+     "title": "The Dollar Is On an AI-Fueled Bull Run",
+     "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b",
+     "fulltext": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b",
+     "date": "2026-12-16",
+     "desc": "The Wall Street Journal says the dollar's rally is being driven by the AI boom. [WSJ, published 2026-12-16]"
+    },
+    {
+     "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+     "url": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
+     "fulltext": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce",
+     "date": "2026-12-17",
+     "desc": "Global M&A value has reached $5.6 trillion in 2026, driven by AI megadeals, according to the WSJ. [WSJ, published 2026-12-17]"
+    },
+    {
+     "title": "Workers with Bodycams Are Training AI to Do Their Jobs",
+     "url": "https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782",
+     "fulltext": "https://www.wsj.com/tech/ai/workers-with-bodycams-are-training-ai-to-do-their-jobs-9fc65782",
+     "date": "2026-12-16",
+     "desc": "Workers wearing body cameras are generating footage used to train AI systems to perform their jobs. [WSJ, published 2026-12-16]"
+    },
+    {
+     "title": "Cut Off From Nvidia, China's A.I. Companies Fear Becoming 'Cannon Fodder'",
+     "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+     "fulltext": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+     "date": "2026-12-16",
+     "desc": "Chinese AI companies cut off from Nvidia chips worry about falling behind in the AI race. [NYT, published 2026-12-16]"
+    },
+    {
+     "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
+     "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+     "fulltext": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+     "date": "2026-12-16",
+     "desc": "Authorities recovered stolen Nvidia chips worth $200 million in Southern California. [NYT, published 2026-12-16]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the Daily AI Research Digest for December seventeenth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: new research on how people really use AI, a theory of AI bubbles, and a busy news day around chips and financing."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with Google's AI and Economy ATLAS two point oh. It analyzes sixty million Gemini interactions across a hundred fifty-one countries."
+  },
+  {
+   "speaker": "B",
+   "text": "The finding is that AI use is broad but shallow. Just two hundred fifty work activities generate seventy-three percent of work-related use, and only eleven percent of jobs have half their activities touched."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a theory paper asking whether AI stock prices are a boom or a bubble. The authors show that if nobody knows who gains from AI, workers or capital, the price necessarily contains a bubble while innovation continues."
+  },
+  {
+   "speaker": "B",
+   "text": "Then FormalEcon, a system using language models and the Lean proof assistant to check economic theory. It proved eighty-six of a hundred ten stated results as printed and gave counterexamples for twenty-two."
+  },
+  {
+   "speaker": "A",
+   "text": "On operations, a new paper on autonomy levels of AI says that when human verification is scarce, better AI in one task can mean less autonomy in a linked one. And a Management Science study explains how fear of blame creates AI overreliance."
+  },
+  {
+   "speaker": "B",
+   "text": "In finance, a paper on self-evolving forecasting agents shows how to let new rules contribute provisionally while bounding false discoveries."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the news. The Financial Times reports a top Fed official warning that the AI boom threatens financial stability, and that Nvidia's stock has halved from its October record."
+  },
+  {
+   "speaker": "B",
+   "text": "The FT also reports Nvidia nearing a seventeen billion dollar chip sale to Anthropic through a Wall Street financing deal, and a steep borrowing cost for an Anthropic data centre partner on a five billion dollar debt sale."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg says Taiwan delivered its first rate hike since twenty twenty-four, citing the AI-driven boom, and the Wall Street Journal says global M and A has hit five point six trillion dollars, driven by AI megadeals."
+  },
+  {
+   "speaker": "B",
+   "text": "And Commerce Secretary Howard Lutnick faces Senate questioning over AI chips, per the Washington Post."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest. Full summaries and audio explainers are on the web archive. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-16 (last run) → 2026-12-17. NBER could not be reached this run (HTTP 403). No SSRN papers with a verified in-window posting date were found. News summaries are based on headlines and feed teasers."
+}
