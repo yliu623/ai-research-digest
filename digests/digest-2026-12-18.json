@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-18",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+     "url": "https://arxiv.org/abs/2612.28958",
+     "fulltext": "https://arxiv.org/pdf/2612.28958",
+     "date": "2026-12-17",
+     "desc": "A model of the LLM market where developers pick model size and training data under compute limits, then compete on API prices; calibrated on 244 API products, it finds a 50% compute subsidy lifts Chinese developers' spending share from 19.8% to 41.6% only if they already buy compute at the margin. [arXiv econ.GN, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today: a model of the large language model market, and what happens when governments cap or subsidize computing power. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Developers choose model size and training data under compute limits, then compete on API prices, while independent hosts serve open-weight models at cost."
+      },
+      {
+       "speaker": "A",
+       "text": "A key result is that a subsidy leaves a constrained developer's models unchanged until it covers the gap between the price of extra compute and what that compute is worth to the developer."
+      },
+      {
+       "speaker": "B",
+       "text": "And the tricky part is that market data can't reveal that gap, because developers differing only in it pick the same models and prices."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors calibrate the model on data for two hundred forty-four API products."
+      },
+      {
+       "speaker": "B",
+       "text": "Removing the sparse architectures Chinese developers have documented would cut their spending share from 19.8 percent to 13.2 percent, roughly as much as halving their compute."
+      },
+      {
+       "speaker": "A",
+       "text": "A fifty percent subsidy lifts that share to 41.6 percent if developers already buy compute at the margin, but does nothing if extra compute costs twice its value to them. Doubling training efficiency raises it to at least 27.8 percent either way."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: whether a compute subsidy can offset an export-style restriction depends on a gap we can't directly observe, while efficiency gains help regardless."
+      }
+     ]
+    },
+    {
+     "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+     "url": "https://arxiv.org/abs/2612.29231",
+     "fulltext": "https://arxiv.org/pdf/2612.29231",
+     "date": "2026-12-17",
+     "desc": "Using PISA surveys from 50+ countries and application data from 20, shows teenagers' career expectations have moved away from AI-exposed jobs since 2022 (down 6–9% per standard deviation of exposure), with computer science applications down about a fifth by 2026. [arXiv econ.GN, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today's paper asks how teenagers are reacting to the rise of AI when they think about their careers. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors combine PISA surveys from more than fifty countries, which record the job fifteen-year-olds expect to hold at thirty, with university application data from twenty countries."
+      },
+      {
+       "speaker": "A",
+       "text": "And the headline is that since 2022, expectations have shifted away from AI-exposed occupations, falling six to nine percent per standard deviation of exposure."
+      },
+      {
+       "speaker": "B",
+       "text": "Computer science and IT take the biggest hit, while engineering, law, healthcare and skilled trades gain. The drop in computer science expectations is led by richer students and boys."
+      },
+      {
+       "speaker": "A",
+       "text": "Do actual applications follow? Only partly. Application shares track AI exposure less strongly than expectations do, but in 2026 computer science applications were around a fifth lower than in 2022, with engineering demand rising."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors flag a distributional worry: if better-off students adjust first, and those shifts match future labor demand, uneven adaptation could widen inequality."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat is that these are expectations and aggregate application shares, not realized careers, so the link to outcomes is still open."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: young people are already reorienting away from AI-exposed fields, and who adjusts fastest may matter for inequality."
+      }
+     ]
+    },
+    {
+     "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+     "url": "https://arxiv.org/abs/2612.29377",
+     "fulltext": "https://arxiv.org/pdf/2612.29377",
+     "date": "2026-12-17",
+     "desc": "Adds a neural network to the baseline utility of the MDCEV Kuhn-Tucker demand model; on misspecified synthetic data it recovers 77–91% of the lost log-likelihood and fits UK time-use and Chilean food data better. [arXiv econ.EM, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is about demand modeling with a neural network twist. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Kuhn-Tucker demand models like the MDCEV need the analyst to fix baseline utility in advance, and a wrong choice carries into predicted demand, elasticities and welfare."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper adds a neural network, shared across goods, to the baseline utility while keeping the model's likelihood and budget constraint, so the original model is nested inside."
+      },
+      {
+       "speaker": "B",
+       "text": "On synthetic data where only baseline utility is misspecified, the new model recovers 77 to 91 percent of the log-likelihood the old model loses."
+      },
+      {
+       "speaker": "A",
+       "text": "When the old model is correctly specified, no network is selected, so it doesn't overfit by default."
+      },
+      {
+       "speaker": "B",
+       "text": "On real data, it fits better for UK time use and Chilean food spending, by about 0.036 and 0.051 per observation, shows no difference for Canadian recreation, and gives nearly the same welfare and elasticities where prices vary."
+      },
+      {
+       "speaker": "A",
+       "text": "Limits: it assumes additive separability and independent Gumbel errors."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: a neural network can complement classic demand models when you're unsure about the utility form."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+     "url": "https://arxiv.org/abs/2612.28838",
+     "fulltext": "https://arxiv.org/pdf/2612.28838",
+     "date": "2026-12-17",
+     "desc": "Even with dates masked, Claude Opus 5.5 predicts 20-day Japanese bond-yield direction at 77.2% balanced accuracy, but that falls to 50.4% when it misdates the article's year, so LLM backtests should report accuracy by dating success. [arXiv q-fin.CP, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A caution for anyone backtesting language models on financial news. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "A common fix for look-ahead bias is to strip dates from articles. But even masked, Claude Opus 5.5 predicts the 20-day direction of the ten-year Japanese government bond yield with 77.2 percent balanced accuracy on 300 commentaries."
+      },
+      {
+       "speaker": "A",
+       "text": "So the authors asked the same model to guess when each masked article was published."
+      },
+      {
+       "speaker": "B",
+       "text": "Where it placed the article in the correct year, balanced accuracy was 81.2 percent. Where it got the year wrong, accuracy was 50.4 percent, basically a coin flip."
+      },
+      {
+       "speaker": "A",
+       "text": "GPT-5.5 shows the same pattern, and both models repeat it on 221 held-out U.S. Treasury commentaries under a stronger mask."
+      },
+      {
+       "speaker": "B",
+       "text": "That suggests much of the apparent skill comes from the model recognizing the period, not from forecasting."
+      },
+      {
+       "speaker": "A",
+       "text": "Their recommendation: report accuracy split by whether the model identifies the publication year correctly, alongside the overall score."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: masking dates isn't enough to make an LLM backtest trustworthy."
+      }
+     ]
+    },
+    {
+     "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+     "url": "https://arxiv.org/abs/2612.27852",
+     "fulltext": "https://arxiv.org/pdf/2612.27852",
+     "date": "2026-12-17",
+     "desc": "Introduces a test of how finely LLMs recall daily government bond yields beyond weekly interpolation; across eight models and four countries, recall is strongest for U.S. yields and absent for Japan despite equal median error. [arXiv cs.CL, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Another look at look-ahead bias, this time in what language models remember. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Recall probes ask a model for past values and score the error, but for slow-moving series like bond yields, small errors can come from simple interpolation."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors propose the Resolution-Calibrated Recall Test, which strips out what annual, monthly or weekly reconstructions explain, then regresses the leftover answers on the leftover reference series."
+      },
+      {
+       "speaker": "B",
+       "text": "They apply it to ten-year yields in four countries across eight models."
+      },
+      {
+       "speaker": "A",
+       "text": "Claude Opus 4.5 has the same median error, one basis point, on U.S. and Japanese yields. But its residual slope is 0.65 for the U.S. and roughly zero, negative 0.03, for Japan."
+      },
+      {
+       "speaker": "B",
+       "text": "For each closed model the slope is largest for U.S. yields, while the five open-weight models only reach coarser tiers or show no detection."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: numerical accuracy can hide how finely a model tracks a series, so test recall at daily scale per series and per model."
+      }
+     ]
+    },
+    {
+     "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+     "url": "https://arxiv.org/abs/2612.29093",
+     "fulltext": "https://arxiv.org/pdf/2612.29093",
+     "date": "2026-12-17",
+     "desc": "Proposes alternating training of a physics-informed network and a deep FBSDE solver to price carbon allowances in structural emissions-trading models, cutting benchmark error by up to five times. [arXiv q-fin.CP, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A deep learning paper on pricing carbon allowances. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "In structural models of emissions trading, the allowance price solves a fully coupled forward-backward stochastic differential equation, or equivalently a hard nonlinear PDE in several variables."
+      },
+      {
+       "speaker": "A",
+       "text": "Grid solvers hit the curse of dimensionality, and standard physics-informed neural networks overshoot and undershoot near the terminal discontinuity."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors propose an algorithm that alternately trains a physics-informed network and a deep FBSDE solver, coupling them through consistency terms."
+      },
+      {
+       "speaker": "A",
+       "text": "They show Monte Carlo noise in those estimates doesn't bias the minimizer of the regularization term."
+      },
+      {
+       "speaker": "B",
+       "text": "On benchmark problems with known solutions, the Monte Carlo supervision cuts the physics-informed network's error by up to a factor of five."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter? Carbon allowance prices feed into electricity markets and investment decisions, so accurate solvers help analysts test how caps, fuel prices and demand interact."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors also use collocation points concentrated near the discontinuity and an exact boundary condition at the emission cap, which help the network behave where the problem is hardest."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat is that the experiments are on benchmark problems with known solutions, not on real market data."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: pairing two neural representations of the same pricing problem makes carbon price solving more accurate."
+      }
+     ]
+    },
+    {
+     "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
+     "url": "https://arxiv.org/abs/2612.20338",
+     "fulltext": "https://arxiv.org/pdf/2612.20338",
+     "date": "2026-12-13",
+     "desc": "Audits CatBoost and logistic regression on 10,301 auto-insurance records: near-identical AUCs (0.812 vs 0.810) but very different age-based equalized-odds gaps (0.43 vs 0.13), framed by five ethical standards. [arXiv cs.CY, submitted 2026-12-13]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper audits machine learning models in automobile insurance from an ethical angle. This summary is based on the paper's abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "It develops five ethical standards drawing on Kantian, utilitarian and Rawlsian thinking, and links them to empirical evidence."
+      },
+      {
+       "speaker": "A",
+       "text": "The audit uses 10,301 deduplicated records, with 3,091 held out and 800 positive claims."
+      },
+      {
+       "speaker": "B",
+       "text": "CatBoost and logistic regression get nearly identical AUCs, 0.8116 and 0.8104, with a difference whose interval includes zero."
+      },
+      {
+       "speaker": "A",
+       "text": "But their equalized-odds gaps by known age differ a lot at a 0.5 threshold, 0.43 versus 0.13."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors are careful: they don't claim causal discrimination or proven governance effectiveness, and data reuse permissions are unverified."
+      },
+      {
+       "speaker": "A",
+       "text": "Why it matters: insurers use predictive models to decide who gets offers and prices, and consent, discrimination and explainability are live questions in that setting."
+      },
+      {
+       "speaker": "B",
+       "text": "The paper also checks a Gamma model for claim amounts, where the improvement over a simple mean baseline is uncertain, and works through a hypothetical service policy with a break-even error-cost ratio of forty-eight to nineteen."
+      },
+      {
+       "speaker": "A",
+       "text": "Importantly, the allocation and fairness formulas are proposed extensions rather than tested results."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: a fancier model may add little accuracy while changing fairness, so audits should report both."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "The Year That AI Tanked the Corporate Bond Market",
+     "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491",
+     "fulltext": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491",
+     "date": "2026-12-18",
+     "desc": "WSJ reports that AI-related debt issuance has weighed on the corporate bond market this year, with analysts expecting the flow to intensify to over $400 billion next year. [WSJ, published 2026-12-18]"
+    },
+    {
+     "title": "US retail investors’ exposure to AI stocks grows to more than a third",
+     "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+     "fulltext": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+     "date": "2026-12-18",
+     "desc": "The FT reports that US retail investors' exposure to AI stocks has grown to more than a third of holdings, raising fears that a sector slowdown could hit American consumers. [Financial Times, published 2026-12-18]"
+    },
+    {
+     "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+     "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+     "fulltext": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+     "date": "2026-12-18",
+     "desc": "The FT reports US cyber insurance claims hit a record after a surge in AI-powered attacks, leaving insurers struggling with a deluge of claims. [Financial Times, published 2026-12-18]"
+    },
+    {
+     "title": "Singapore Banks Suffer $44 Billion Rout on AI Lending Fears",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+     "date": "2026-12-18",
+     "desc": "Bloomberg reports Singapore's biggest banks have lost $44 billion in market value since the US tightened chip rules, on fears over AI-related lending. [Bloomberg, published 2026-12-18]"
+    },
+    {
+     "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+     "date": "2026-12-18",
+     "desc": "Bloomberg reports the Dutch central bank raised its 2026 growth forecast as a global AI chip investment boom lifts the economy. [Bloomberg, published 2026-12-18]"
+    },
+    {
+     "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+     "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+     "fulltext": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+     "date": "2026-12-17",
+     "desc": "WSJ reports the Nasdaq jumped 4.1% as investors rushed back into AI stocks, capping its best two-day stretch of the year. [WSJ, published 2026-12-17]"
+    },
+    {
+     "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
+     "url": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
+     "fulltext": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
+     "date": "2026-12-17",
+     "desc": "The NYT reports developers are using new AI tools to predict factors such as demographic change when hunting for new factory sites. [NYT, published 2026-12-17]"
+    },
+    {
+     "title": "AI’s next frontier is the factory floor",
+     "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba",
+     "fulltext": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba",
+     "date": "2026-12-17",
+     "desc": "The FT argues intelligent robots could be AI's next frontier on the factory floor, boosting manufacturing and easing labour shortages. [Financial Times, published 2026-12-17]"
+    },
+    {
+     "title": "Can Nvidia remain the central bank of AI?",
+     "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+     "fulltext": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+     "date": "2026-12-17",
+     "desc": "The FT asks whether Nvidia can remain the central bank of AI as the capital-intensive neoclouds it fostered hit setbacks. [Financial Times, published 2026-12-17]"
+    },
+    {
+     "title": "AI will redraw the boundaries of companies",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+     "fulltext": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+     "date": "2026-12-17",
+     "desc": "The Economist asks how AI will redraw the boundaries of companies. [The Economist, published 2026-12-17]"
+    },
+    {
+     "title": "Are we ready for a world without work?",
+     "url": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+     "fulltext": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+     "date": "2026-12-17",
+     "desc": "The Economist considers whether societies are ready for a world without work if AI optimists are right. [The Economist, published 2026-12-17]"
+    },
+    {
+     "title": "Accenture Revenue Rises on Continued AI, Cybersecurity Demand",
+     "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b",
+     "fulltext": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b",
+     "date": "2026-12-17",
+     "desc": "WSJ reports Accenture posted higher revenue and profit, boosted by continued demand for AI and cybersecurity services. [WSJ, published 2026-12-17]"
+    }
+   ]
+  }
+ ],
+ "footnote": "Window: 2026-12-17 (last run) → 2026-12-18. NBER could not be reached this run (HTTP 403). No newsletters were in the inbox; SSRN web search and Washington Post backfill were not run this time; no INFORMS items qualified; paper podcasts are based on abstracts only. News summaries are based on feed teasers.",
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the Daily AI Research Digest for December eighteenth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today's mix covers AI and the economy, how language models behave in finance, and a busy day in markets."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a new arXiv paper on the market for large language models. It models how compute restrictions and subsidies shape what developers build and charge."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, using data on two hundred forty-four API products, it finds a fifty percent subsidy could lift Chinese developers' spending share from about twenty to over forty percent, but only if they already buy compute at the margin."
+  },
+  {
+   "speaker": "A",
+   "text": "Another arXiv paper looks at teenagers. Survey data from over fifty countries show career expectations drifting away from AI-exposed jobs since twenty twenty-two, especially computer science."
+  },
+  {
+   "speaker": "B",
+   "text": "And applications are following: computer science applications in twenty twenty-six were about a fifth lower than in twenty twenty-two."
+  },
+  {
+   "speaker": "A",
+   "text": "On the finance side, two papers warn about using language models in backtests. One shows that even with dates masked, a model predicted Japanese bond yield direction with seventy-seven percent balanced accuracy."
+  },
+  {
+   "speaker": "B",
+   "text": "But accuracy fell to about fifty percent when the model misjudged the article's year, suggesting it was recognizing the period rather than forecasting."
+  },
+  {
+   "speaker": "A",
+   "text": "The second paper proposes a test of how finely models recall daily bond yields, and finds strong recall for U.S. yields but none for Japan."
+  },
+  {
+   "speaker": "B",
+   "text": "Turning to news, the Wall Street Journal reports that AI-related bond issuance weighed on the corporate bond market this year, with analysts expecting over four hundred billion dollars next year."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times says US retail investors now hold more than a third of their exposure in AI stocks, which raises the stakes of any slowdown."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg reports Singapore's big banks lost forty-four billion dollars in market value on AI lending fears, while the Dutch central bank raised its growth forecast thanks to the AI chip boom."
+  },
+  {
+   "speaker": "A",
+   "text": "And the FT reports record US cyber insurance claims after a surge in AI-powered attacks."
+  },
+  {
+   "speaker": "B",
+   "text": "That's all for today. Find the full list and the archive on the web. Thanks for listening."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow."
+  }
+ ]
+}

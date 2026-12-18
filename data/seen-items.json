@@ -10088,5 +10088,100 @@
   "url": "https://www.nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
   "title": "Stolen Nvidia Chips Worth $200 Million Are Recovered in Southern California",
   "date_sent": "2026-12-17"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.28958",
+  "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29231",
+  "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29377",
+  "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.28838",
+  "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.27852",
+  "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.29093",
+  "title": "AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://arxiv.org/abs/2612.20338",
+  "title": "From Predictive Evidence to Ethical Judgment: A Retrospective Audit of Automobile Insurance Models",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491",
+  "title": "The Year That AI Tanked the Corporate Bond Market",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+  "title": "US retail investors’ exposure to AI stocks grows to more than a third",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+  "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+  "title": "Singapore Banks Suffer $44 Billion Rout on AI Lending Fears",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/dutch-economy-growing-faster-on-ai-chip-boom-central-bank-says",
+  "title": "Dutch Economy Growing Faster on AI Chip Boom, Central Bank Says",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9",
+  "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.nytimes.com/2026/12/17/business/ai-factory-warehouse-sites.html",
+  "title": "How A.I. Is Speeding Up the Hunt for New Factory Sites",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba",
+  "title": "AI’s next frontier is the factory floor",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+  "title": "Can Nvidia remain the central bank of AI?",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+  "title": "AI will redraw the boundaries of companies",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+  "title": "Are we ready for a world without work?",
+  "date_sent": "2026-12-18"
+ },
+ {
+  "url": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b",
+  "title": "Accenture Revenue Rises on Continued AI, Cybersecurity Demand",
+  "date_sent": "2026-12-18"
  }
 ]
