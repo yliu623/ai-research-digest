@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-19",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+     "url": "https://www.nber.org/papers/w36146",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36146/w36146.pdf",
+     "date": "2026-12-14",
+     "desc": "Using procurement records linked to school achievement and a staggered difference-in-differences design, finds that district adoption of teacher-facing generative AI platforms raises math and English scores, reaching 0.066 standard deviations after two years (0.136 in middle schools), at license costs of only a few dollars per student. [NBER w36146, issued 2026-12-14]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today we're looking at a new NBER paper on whether generative AI tools for teachers actually help students learn. This one is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Right, and it's timely, because schools are debating AI heavily. The authors collected procurement records on school districts adopting teacher-facing AI platforms and linked them to school-level test scores across the country."
+      },
+      {
+       "speaker": "A",
+       "text": "Then they compare districts that adopted at different times, a staggered difference-in-differences design."
+      },
+      {
+       "speaker": "B",
+       "text": "The headline: adoption raises achievement in both math and English. Two years out, gains reach about 0.066 standard deviations, and in middle schools about 0.136."
+      },
+      {
+       "speaker": "A",
+       "text": "What's driving it? A principal survey and platform records show more teacher AI use, more differentiated or small-group instruction, and more AI training in adopting districts. Schools with more of those tend to gain more."
+      },
+      {
+       "speaker": "B",
+       "text": "And the cost angle: licenses run only a few dollars per student, so the gains are large relative to cost."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveat: this is observational adoption timing, and it's about teacher-facing tools, not student-facing chatbots."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: AI that supports teachers may be a cheap way to lift learning."
+      }
+     ]
+    },
+    {
+     "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+     "url": "https://www.nber.org/papers/w36136",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36136/w36136.pdf",
+     "date": "2026-12-14",
+     "desc": "Develops a theory in which AI automating core job components compresses wages (commoditization) while automating peripheral components disperses them (winner-take-all), and uses LLM-based measures of O*NET task coreness and exposure to find support for 1980–2020 and forecast AI's effects. [NBER w36136, issued 2026-12-14]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Next, an NBER paper called A Theory of Partial Automation. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The question: when AI automates some parts of a job but not others, who wins and who loses?"
+      },
+      {
+       "speaker": "A",
+       "text": "The authors say it depends not on how much is automated, but on which components. Automate the core components, where job-specific skill pays most, and you get commoditization: wages compress and top incumbents lose."
+      },
+      {
+       "speaker": "B",
+       "text": "Automate peripheral components instead and you get winner-takes-all: wages spread out and top incumbents gain."
+      },
+      {
+       "speaker": "A",
+       "text": "To test it, they use large language models to score how central and how automation-exposed each O-NET task is, and find support in data from 1980 to 2020."
+      },
+      {
+       "speaker": "B",
+       "text": "They also use it to forecast AI's effects on jobs."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does it matter? Many forecasts ask how many jobs AI will automate. This framing says two jobs with the same share automated can have opposite wage effects, depending on whether the automated parts are the ones where experienced workers earn their premium."
+      },
+      {
+       "speaker": "B",
+       "text": "Since this is based on the abstract only, we can't say how large the estimated effects are, so treat the forecasts as the authors' claims until you read the full paper."
+      },
+      {
+       "speaker": "A",
+       "text": "For workers, that suggests asking which parts of your job are core skill and which are routine support, because AI's effect on pay depends on that difference."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: look at which tasks get automated, not just how many."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+     "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+     "fulltext": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+     "date": "2026-12-18",
+     "desc": "Wall Street bulls are counting on AI to lift stocks in 2027, but rising interest rates and investor worries about AI could derail the rally. [NYT, published 2026-12-18]"
+    },
+    {
+     "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+     "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+     "fulltext": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+     "date": "2026-12-18",
+     "desc": "Profiles CoreWeave, the data-center company serving Microsoft, OpenAI and Nvidia, which is now described as teetering atop a mountain of debt. [NYT, published 2026-12-18]"
+    },
+    {
+     "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+     "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+     "fulltext": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+     "date": "2026-12-18",
+     "desc": "Banks are facing cyberattacks that use AI and are suspected to come from China and other state actors; people familiar say the attackers largely appeared to seek intelligence on the U.S. financial system. [WSJ, published 2026-12-18]"
+    },
+    {
+     "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+     "date": "2026-12-19",
+     "desc": "After record fundraising this year, Taiwanese companies face a tougher outlook as concerns grow about the AI buildout and markets retreat. [Bloomberg, published 2026-12-19]"
+    },
+    {
+     "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+     "date": "2026-12-19",
+     "desc": "Amazon plans to invest in a project to build a dozen small next-generation reactors at Vistra's Pennsylvania nuclear plant, to help power its AI buildout and other operations. [Bloomberg, published 2026-12-19]"
+    },
+    {
+     "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+     "date": "2026-12-18",
+     "desc": "The natural gas pipeline needed to power Oracle's massive New Mexico data center for OpenAI has slipped another three months. [Bloomberg, published 2026-12-18]"
+    },
+    {
+     "title": "Stellantis to Raise US Prices With AI Driving Chip Costs Higher",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/stellantis-to-raise-us-prices-with-ai-driving-chip-costs-higher",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-18/stellantis-to-raise-us-prices-with-ai-driving-chip-costs-higher",
+     "date": "2026-12-18",
+     "desc": "Stellantis plans to raise prices across its US lineup next year because demand for memory chips from AI and vehicles has raised its costs. [Bloomberg, published 2026-12-18]"
+    },
+    {
+     "title": "How AI is warping the job market for software developers",
+     "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+     "fulltext": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+     "date": "2026-12-19",
+     "desc": "Recruitment data indicate that coders able to use AI agents command much higher salaries. [Financial Times, published 2026-12-19]"
+    },
+    {
+     "title": "Robinhood users trading with Grok AI can opt out of human controls",
+     "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+     "fulltext": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+     "date": "2026-12-18",
+     "desc": "Retail-focused brokerages are competing to make AI available to traders, with Robinhood users able to trade with Grok AI. [Financial Times, published 2026-12-18]"
+    },
+    {
+     "title": "Axa chief says using Chinese AI is ‘unavoidable’",
+     "url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
+     "fulltext": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e",
+     "date": "2026-12-18",
+     "desc": "Axa's Thomas Buberl signals openness to Chinese AI models and argues the technology could increase rather than reduce demand for workers. [Financial Times, published 2026-12-18]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the AI Research Digest for December 19, 2026. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: two new NBER papers on AI and work and schools, plus news on the money behind the AI buildout."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex, start with schools."
+  },
+  {
+   "speaker": "B",
+   "text": "A new NBER paper finds that school districts adopting teacher-facing generative AI saw math and English scores rise, about 0.066 standard deviations after two years, and 0.136 in middle schools. Licenses cost only a few dollars per student."
+  },
+  {
+   "speaker": "A",
+   "text": "That's a big return. The second paper is a theory of partial automation."
+  },
+  {
+   "speaker": "B",
+   "text": "It says what matters is which job components get automated. Automate core skills and wages compress. Automate peripheral tasks and top workers pull ahead. The authors use language models to score tasks and find support from 1980 to 2020."
+  },
+  {
+   "speaker": "A",
+   "text": "On the news side, the New York Times looks at CoreWeave, the data-center company serving Microsoft, OpenAI and Nvidia, and its mountain of debt."
+  },
+  {
+   "speaker": "B",
+   "text": "The Times also reports that rising interest rates and AI worries could derail the stock rally Wall Street expects in 2027."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg says Taiwan's record fundraising year faces a tougher outlook as AI doubts spread, and Oracle's gas pipeline for an OpenAI data center slipped another three months."
+  },
+  {
+   "speaker": "B",
+   "text": "Power is a bottleneck: Amazon plans to back a dozen small reactors at Vistra's Pennsylvania plant to feed its AI buildout."
+  },
+  {
+   "speaker": "A",
+   "text": "Stellantis plans to raise US prices next year because AI-driven demand for memory chips is lifting its costs."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times reports coders who can use AI agents command much higher salaries, and Axa's chief says using Chinese AI is unavoidable while arguing AI may raise demand for workers."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal also reports AI-fueled cyberattacks on banks, suspected to come from state actors."
+  },
+  {
+   "speaker": "B",
+   "text": "And Robinhood users can now trade with Grok AI, as brokerages race to offer AI to retail traders."
+  },
+  {
+   "speaker": "A",
+   "text": "That's all for today. Find the full list and audio in the web archive."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening, see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-18 (last run) → 2026-12-19. All sources reachable this run. SSRN searches and Washington Post backfill were not run this time; news summaries are based on feed teasers."
+}
