@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-20",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "The trillion-dollar gamble on America's economic future is looking more uncertain",
+     "url": "https://www.washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst/",
+     "date": "2026-12-20",
+     "desc": "Washington Post reports that delayed data centers, rising debt and disappointing sales are raising doubts about the AI buildout, with economists and Fed officials worried that trouble in tech could spread to the wider economy. [Washington Post, published 2026-12-20]"
+    },
+    {
+     "title": "I Let AI Agents Manage My Portfolio. Here's How They Did.",
+     "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
+     "fulltext": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd",
+     "date": "2026-12-20",
+     "desc": "A WSJ columnist handed their portfolio to a team of AI agents for several weeks and found that many of the trades were busts. [WSJ, published 2026-12-20]"
+    },
+    {
+     "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+     "date": "2026-12-19",
+     "desc": "Bloomberg says hedge funds are playing a bigger role buying high-grade corporate bonds as Wall Street relies on fast-money buyers to absorb an unprecedented wave of AI-related debt issuance. [Bloomberg, published 2026-12-19]"
+    },
+    {
+     "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+     "date": "2026-12-19",
+     "desc": "Bloomberg frames 2026 as the year the AI trade cracked, at least temporarily, and previews a multi-trillion-dollar debate over whether the pullback is a pause or the start of a bust. [Bloomberg, published 2026-12-19]"
+    },
+    {
+     "title": "Europe warned of threat to tax revenues from AI revolution",
+     "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8",
+     "fulltext": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8",
+     "date": "2026-12-20",
+     "desc": "Experts warn that European governments must urgently plan how to replace labour-based income if more jobs are automated by AI. [Financial Times, published 2026-12-20]"
+    },
+    {
+     "title": "India's data centre backlash",
+     "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+     "fulltext": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+     "date": "2026-12-20",
+     "desc": "Water shortages are fuelling anxiety in India about the build-out of AI data-centre infrastructure. [Financial Times, published 2026-12-20]"
+    },
+    {
+     "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+     "date": "2026-12-19",
+     "desc": "Taiwan's economy ministry will investigate whether local firms added to a US trade blacklist over AI chip smuggling also broke domestic rules. [Bloomberg, published 2026-12-19]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the Daily AI Research Digest for December twentieth, twenty twenty-six. Today is all news, with the AI boom's finances front and center."
+  },
+  {
+   "speaker": "B",
+   "text": "No new papers cleared our filters, so we lean on the press. The Washington Post reports that delayed data centers, rising debt and disappointing sales are making people nervous about the trillion-dollar AI bet."
+  },
+  {
+   "speaker": "A",
+   "text": "And it says economists and Fed officials worry trouble in tech could spread to the wider economy."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg adds that hedge funds are gaining sway in the high-grade bond market as Wall Street leans on fast-money buyers to absorb an unprecedented wave of AI debt."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg also describes 2026 as the year the AI trade cracked, at least temporarily, and previews a multi-trillion-dollar debate about what comes next."
+  },
+  {
+   "speaker": "B",
+   "text": "On the practical side, the Wall Street Journal had a columnist let a team of AI agents manage a portfolio for several weeks. Many of the trades were busts."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times reports experts warning Europe to plan urgently for replacing income from labour if more jobs are automated."
+  },
+  {
+   "speaker": "B",
+   "text": "It also covers anxiety in India over water shortages tied to the AI data centre build-out."
+  },
+  {
+   "speaker": "A",
+   "text": "And Bloomberg says Taiwan will investigate local firms blacklisted by the US over AI chip smuggling."
+  },
+  {
+   "speaker": "B",
+   "text": "That is the digest. Full details are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-19 (last run) → 2026-12-20. No qualifying papers this run; no SSRN candidate had a verified in-window posting date. News summaries are based on feed teasers (articles are paywalled)."
+}
