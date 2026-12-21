@@ -1,0 +1,498 @@
+{
+ "date": "2026-12-21",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+     "url": "https://arxiv.org/abs/2612.31168",
+     "fulltext": "https://arxiv.org/pdf/2612.31168",
+     "date": "2026-12-18",
+     "desc": "Fine-tunes a language model on about a million eBay Best Offer negotiations to build a simulated market, then tests frontier LLMs and a small reinforcement-learning negotiator against it. Frontier LLMs out-negotiate human traders, but a four-billion-parameter model trained on the platform's data does better still as a seller. [arXiv econ.GN, submitted 2026-12-18]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today's question: if AI agents haggle for us, what makes one good at it, raw general intelligence or knowing the market?"
+      },
+      {
+       "speaker": "B",
+       "text": "A new paper from researchers at Berkeley, Yale and eBay tackles exactly that, using eBay's Best Offer platform, where a buyer makes an offer and the seller can accept, decline or counter, for up to five offers per side."
+      },
+      {
+       "speaker": "A",
+       "text": "They had data on about six million negotiations. Fewer than half end in a deal, forty-two percent, and deals close on average twenty-one percent below the list price."
+      },
+      {
+       "speaker": "B",
+       "text": "Their method has three steps. First, fine-tune a language model on about a million negotiations so it behaves like the real buyers and sellers. They call it a clone of the market."
+      },
+      {
+       "speaker": "A",
+       "text": "And the clone is convincing. Simulated negotiations in held-out data reproduce the deal rate, forty-one point seven percent against forty-two point one, and the correlation between a buyer's opening offer and the final price is point eight four in both."
+      },
+      {
+       "speaker": "B",
+       "text": "Second, they use that clone as a laboratory. They bound each trader's hidden reservation price, then drop in frontier language models in place of the humans, plus a small four-billion-parameter model that they train with reinforcement learning against the clone."
+      },
+      {
+       "speaker": "A",
+       "text": "The headline result: frontier models already out-negotiate the human traders they face. But the small model trained on eBay's data beats both the frontier models and the human sellers when playing the seller."
+      },
+      {
+       "speaker": "B",
+       "text": "Why? It isn't closing more deals, it's earning better prices. It opens firm and concedes later, a strategy human sellers don't follow, and the real negotiations show that approach pays."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveats: the data cover just ten days in March 2026, the analysis is set in the United States, and the test happens against a simulated clone rather than live traders."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: good AI negotiation is likely to be cheap and widespread, but a market's private data may keep earning rents that general intelligence doesn't compete away."
+      }
+     ]
+    },
+    {
+     "title": "A scalable architecture for learning economic world models",
+     "url": "https://arxiv.org/abs/2612.31123",
+     "fulltext": "https://arxiv.org/pdf/2612.31123",
+     "date": "2026-12-18",
+     "desc": "Proposes a five-part architecture for building machine-learning-driven economic world models, combining an ontology, a perception layer, a mechanism library, simulators and inference engines trained on simulations. The authors describe early progress applying it to electricity markets. [arXiv cs.AI, submitted 2026-12-18]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Here's a big-picture one. Can modern machine learning finally improve how we forecast the economy?"
+      },
+      {
+       "speaker": "B",
+       "text": "The authors, from Macrocosm, Oxford, the Santa Fe Institute and elsewhere, start with a sobering fact: accuracy of macroeconomic forecasts has hardly improved in fifty years, and the best theory-based methods can't beat simple linear time series models."
+      },
+      {
+       "speaker": "A",
+       "text": "Meanwhile the cost of computation has dropped by a factor of roughly ten million. So AI breakthroughs elsewhere haven't yet reached economics."
+      },
+      {
+       "speaker": "B",
+       "text": "Their answer is an architecture for what they call economic world models. It has five elements. First, an ontology, a shared language for economic entities and their interactions."
+      },
+      {
+       "speaker": "A",
+       "text": "Second, a perception layer that connects that ontology to real-world measurements. Third, a mechanism library, with building blocks like market clearing algorithms and behavioral models."
+      },
+      {
+       "speaker": "B",
+       "text": "Fourth, simulators built by composing those building blocks. And fifth, inference engines that are trained on the simulations to infer hidden states and predict outcomes under alternative decisions."
+      },
+      {
+       "speaker": "A",
+       "text": "On top of that sit three feedback loops: a control loop, a learning loop to improve models within a family, and a meta-learning loop that guides the search for better model structures."
+      },
+      {
+       "speaker": "B",
+       "text": "Why simulate? The economy is non-stationary and history is shaped by past policy decisions and one-off shocks like the pandemic, which makes learning from raw data alone hard."
+      },
+      {
+       "speaker": "A",
+       "text": "This is mostly a methodology and vision paper. The authors report progress applying it to electricity markets and sketch how it might scale toward a comprehensive model of the global economy, but they don't present a finished system."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: the pitch is to learn from simulated economies tied to evidence, so that improvements in forecasting and policy testing can scale with computing power."
+      }
+     ]
+    },
+    {
+     "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+     "url": "https://arxiv.org/abs/2612.29680",
+     "fulltext": "https://arxiv.org/pdf/2612.29680",
+     "date": "2026-12-17",
+     "desc": "A development-theory paper arguing that generative AI commodifies knowledge creation, leaving developing countries dependent on a few firms in two centers. It lays out four national choices, rent, hold, bargain or make, and finds most cases on record still just import AI as a service. [arXiv econ.GN, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Let's talk about who captures the value of AI, at the level of countries."
+      },
+      {
+       "speaker": "B",
+       "text": "Martin Hilbert of UC Davis argues that generative AI turns data into knowledge at the press of a button, and a few firms in two centers sell it by the token. So what can developing countries in the periphery do?"
+      },
+      {
+       "speaker": "A",
+       "text": "He says the question shifts from the terms of trade to the terms of use: who may learn from the use, who may withdraw the service, and who gets paid."
+      },
+      {
+       "speaker": "B",
+       "text": "The default is to simply import the service as offered, which he calls rent. That leaves all three terms with the AI center, and most users pay in data and attention rather than money, which he calls AI colonialism without force."
+      },
+      {
+       "speaker": "A",
+       "text": "He opens with an example: Uber. Of every ten dollars a rider pays, the driver can keep as little as five, and up to half goes abroad in markets where it dominates, with the pricing and dispatch intelligence computed mainly in the United States."
+      },
+      {
+       "speaker": "B",
+       "text": "He then lays out three routes away from dependence, each with a precedent in development policy. Hold means importing the product itself and managing the dependence."
+      },
+      {
+       "speaker": "A",
+       "text": "Bargain means negotiating the terms of use, using market size or joint action to make the dependence mutual. And make means import substitution and export, bringing a country into the AI center in at least one layer."
+      },
+      {
+       "speaker": "B",
+       "text": "On the evidence, he finds that as practiced, most cases on record still return to importing intelligence as a digital service."
+      },
+      {
+       "speaker": "A",
+       "text": "He sees the routes as complements, in a mix that starts with moves every country can make alone and early. This is a conceptual argument rather than a statistical test."
+      },
+      {
+       "speaker": "B",
+       "text": "His one-line takeaway: sovereignty over an intelligent machine is the capacity to choose the terms of its use."
+      }
+     ]
+    },
+    {
+     "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+     "url": "https://arxiv.org/abs/2612.29597",
+     "fulltext": "https://arxiv.org/pdf/2612.29597",
+     "date": "2026-12-17",
+     "desc": "Lichtinger, Hosseini, Imas and Moll build a framework tracing how AI affects personal income distribution through production effects, the division of gains among suppliers, firms, workers and consumers, and economy-wide demand effects, and propose indicators to watch. [arXiv econ.GN, submitted 2026-12-17]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Will AI's gains be broadly shared or captured by a few? A new framework paper takes that on."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors are Guy Lichtinger, Seyed Hosseini, Alex Imas and Benjamin Moll, and they say the dividing line between AI utopia and dystopia is distribution."
+      },
+      {
+       "speaker": "A",
+       "text": "They start by decomposing income inequality into three components: how concentrated labor income is, how concentrated capital income is, and the split between capital and labor."
+      },
+      {
+       "speaker": "B",
+       "text": "Then they trace how AI could move each component in three steps. Step one is direct effects on production: automation, augmentation, new task creation, changes in entry barriers, and capital deepening."
+      },
+      {
+       "speaker": "A",
+       "text": "Step two is the division of productivity gains between AI suppliers, adopting firms, workers and consumers, and also within each of those groups."
+      },
+      {
+       "speaker": "B",
+       "text": "Step three is economy-wide demand effects, driven by the spending and saving of whoever benefits."
+      },
+      {
+       "speaker": "A",
+       "text": "For each mechanism, they identify the key factors determining its direction and magnitude and synthesize the evidence to date. They also discuss how mechanisms combine into concentrated gains or shared prosperity."
+      },
+      {
+       "speaker": "B",
+       "text": "They end by proposing empirical indicators that could signal which direction the economy is heading, and they provide an interactive companion tool for exploring scenarios."
+      },
+      {
+       "speaker": "A",
+       "text": "Worth noting, this is a synthesis and framework, not a new estimate of AI's effect on inequality."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: the answer depends on specific, measurable factors, which gives economists and policymakers things to track."
+      }
+     ]
+    },
+    {
+     "title": "Where the Young Learn: AI and the Pipeline of Experts",
+     "url": "https://www.nber.org/papers/w36166",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36166/w36166.pdf",
+     "date": "2026-12-21",
+     "desc": "Develops a vintage human-capital model in which AI changes where young workers learn rather than how much. Cheaper AI keeps older technologies in use longer, steepens careers and raises lifetime earnings, unless experience is as substitutable for junior work as AI is. [NBER w36166, issued 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This is based on the abstract only of a new NBER paper, number thirty-six one sixty-six."
+      },
+      {
+       "speaker": "B",
+       "text": "A common worry is that AI displaces junior work, which is how young workers become experts. This paper builds a model to test that worry."
+      },
+      {
+       "speaker": "A",
+       "text": "In the model, experience is specific to a technology and is acquired only by doing junior work, and AI changes where the young learn rather than how much."
+      },
+      {
+       "speaker": "B",
+       "text": "The surprising result is that cheaper AI doesn't erode the value of experience, it raises it."
+      },
+      {
+       "speaker": "A",
+       "text": "The logic is that AI is a technology of mature vintages. Old technologies pay the highest junior wages because skills acquired in them are worth less, so they use AI most intensively."
+      },
+      {
+       "speaker": "B",
+       "text": "So cheaper AI keeps old technologies in use longer, steepens careers, and raises lifetime earnings for every worker. This holds as long as experience isn't too substitutable for junior work, and fails if it is as substitutable as AI."
+      },
+      {
+       "speaker": "A",
+       "text": "A single statistic, AI spending relative to labor income by technology, governs these effects. It's a theory paper, so it shows what could happen under its assumptions, not what has happened."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+     "url": "https://arxiv.org/abs/2612.30728",
+     "fulltext": "https://arxiv.org/pdf/2612.30728",
+     "date": "2026-12-18",
+     "desc": "Argues that reinforcement-learning agents in changing environments should adapt quickly only when the change alters which action is best, not merely how good each action is. A proposed matrix-factorization method gained about 22% on S&P 500 fund data with the smallest drawdown, though buy-and-hold earned more. [arXiv econ.EM, submitted 2026-12-18]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today: how should a learning agent behave when the world keeps changing, like financial markets?"
+      },
+      {
+       "speaker": "B",
+       "text": "The usual view says update your beliefs as fast as possible. This paper by Irene Aldridge says that's incomplete. What matters is whether the change alters which decision is best, or only how good each decision is."
+      },
+      {
+       "speaker": "A",
+       "text": "She uses an analogy. If traffic gets heavier on every road, all trips take longer but the fastest route stays the same. If a bridge closes, the best route itself changes."
+      },
+      {
+       "speaker": "B",
+       "text": "She calls the first policy-invariant drift and the second policy-inverting drift."
+      },
+      {
+       "speaker": "A",
+       "text": "Test one is a small simulated two-by-two maze where randomness drifts but the best route never changes. There, cautious learners that average over long histories make the fewest costly mistakes, and fast-adapting learners make the most."
+      },
+      {
+       "speaker": "B",
+       "text": "Test two uses about eight and a half years of daily prices of a fund tracking five hundred large American companies, where the best decision does seem to change over time. Here the cautious learners lose money, and only the learners that keep adapting earn a positive return."
+      },
+      {
+       "speaker": "A",
+       "text": "One of those adaptive learners is new. It summarizes recent market behavior with a compact matrix factorization, keeps that summary consistent day to day, and adds a measure of how far recent behavior departs from the summary."
+      },
+      {
+       "speaker": "B",
+       "text": "In the fund application it gained about twenty-two percent and had the smallest peak-to-trough loss of all strategies tested."
+      },
+      {
+       "speaker": "A",
+       "text": "But an important caveat: simply buying and holding the fund earned more. So this isn't a market-beating trading recipe."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway is a practical question before choosing a learning method: does the change in my data reverse which action is best?"
+      }
+     ]
+    },
+    {
+     "title": "Artificial Intelligence and the Brave New World in Finance",
+     "url": "https://www.nber.org/papers/w36164",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36164/w36164.pdf",
+     "date": "2026-12-21",
+     "desc": "Argues that agentic AI disrupts the trust arrangements underlying shared societal understanding, creating asymmetric understanding in which AI agents can model humans but not vice versa. This could make prices less informative and disadvantage central banks. [NBER w36164, issued 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A quick one based only on the abstract of a new NBER working paper, number thirty-six one sixty-four."
+      },
+      {
+       "speaker": "B",
+       "text": "Economics normally assumes people can describe the world to each other in a shared language, and that trust in experts and institutions gives society more understanding than any one member has."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper argues agentic AI is qualitatively different. It disrupts that trust arrangement and creates asymmetric understanding."
+      },
+      {
+       "speaker": "B",
+       "text": "AI agents can learn how humans think and respond, but humans may be unable to understand or reliably anticipate how those agents will act."
+      },
+      {
+       "speaker": "A",
+       "text": "Two consequences are highlighted. Prices could become harder to read, meaning less informationally efficient, and central banks could be at a strategic disadvantage when communicating with market participants."
+      },
+      {
+       "speaker": "B",
+       "text": "The suggested preparation: segmented markets that preserve a human fallback, simpler and more robust central bank rules, and less strategic ambiguity."
+      },
+      {
+       "speaker": "A",
+       "text": "Since we only have the abstract here, we can't speak to the evidence behind these claims. The takeaway is a warning that finance may need guardrails for a world of machine counterparties."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Americans voted to stop data centers. See what's happening instead.",
+     "url": "https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/",
+     "fulltext": "https://www.washingtonpost.com/technology/interactive/2026/12/21/record-breaking-surge-data-centers-will-power-up-next-year/",
+     "date": "2026-12-21",
+     "desc": "The Washington Post reports that heavy recent spending on data-center projects will come to fruition next year, with a record crop of energy-hungry facilities scheduled to start operating despite public opposition. [Washington Post, published 2026-12-21]"
+    },
+    {
+     "title": "Top Democrats warn Nvidia's $13 billion deal could cement its AI dominance",
+     "url": "https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/",
+     "date": "2026-12-21",
+     "desc": "Sens. Chuck Schumer and Elizabeth Warren asked the Justice Department to consider blocking a major $13 billion chipmaker acquisition by Nvidia, warning it could entrench the company's AI dominance. [Washington Post, published 2026-12-21]"
+    },
+    {
+     "title": "Hate buying a car? Maybe AI can do it for you.",
+     "url": "https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/21/hate-buying-car-maybe-ai-can-do-it-you/",
+     "date": "2026-12-21",
+     "desc": "An emerging class of AI bots can locate vehicles, haggle over prices and take the emotion out of big purchases such as cars, according to the Washington Post. [Washington Post, published 2026-12-21]"
+    },
+    {
+     "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+     "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
+     "fulltext": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020",
+     "date": "2026-12-21",
+     "desc": "The WSJ reports that bankers expect the ChatGPT maker to go public in the second quarter of 2027, though some investors have other thoughts. [WSJ, published 2026-12-21]"
+    },
+    {
+     "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+     "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
+     "fulltext": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
+     "date": "2026-12-21",
+     "desc": "Elevated yield premiums on AI-related bonds are reflecting the risk that an investment boom is turning into a bust, making stock investors nervous, the WSJ reports. [WSJ, published 2026-12-21]"
+    },
+    {
+     "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+     "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
+     "fulltext": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5",
+     "date": "2026-12-21",
+     "desc": "The WSJ says Nvidia's Southeast Asia business was only so-so until it supercharged sales to customers with barely concealed ties to China. [WSJ, published 2026-12-21]"
+    },
+    {
+     "title": "China Warns of 'Silicon Curtain' as US Moves on Export Controls",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+     "date": "2026-12-21",
+     "desc": "China warned the US against raising a 'silicon curtain' as Washington moves toward some of its toughest-ever semiconductor curbs, a step that threatens a fragile trade truce and risks retaliation. [Bloomberg, published 2026-12-21]"
+    },
+    {
+     "title": "Nscale Facility in West Virginia Damaged Days Before Construction Halt",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-21/nscale-s-data-center-for-anthropic-damaged-before-pause-ft-says",
+     "date": "2026-12-21",
+     "desc": "Bloomberg, citing the FT, reports that parts of a data center Nscale was building in the US collapsed days before the Nvidia-backed AI infrastructure company paused the project over financing problems. [Bloomberg, published 2026-12-21]"
+    },
+    {
+     "title": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
+     "date": "2026-12-21",
+     "desc": "Since hyperscalers arrived with $25 billion mega-deals, money managers have grown used to discounts on new corporate bonds, but Bloomberg notes those bargains come at a cost as sweeteners spread beyond AI issuers. [Bloomberg, published 2026-12-21]"
+    },
+    {
+     "title": "South Korea's Early Exports Stay Resilient on AI-led Chip Demand",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand",
+     "date": "2026-12-21",
+     "desc": "South Korea's exports kept growing at a robust pace in early December as global AI demand fueled semiconductor shipments, suggesting the trade boom shows little sign of slowing into year-end. [Bloomberg, published 2026-12-21]"
+    },
+    {
+     "title": "Act now to avoid an AI sudden stop to the economy",
+     "url": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9",
+     "fulltext": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9",
+     "date": "2026-12-21",
+     "desc": "An FT piece argues there are as yet no credible circuit breakers ready to deploy if an AI-related crisis requires management, and urges action now. [Financial Times, published 2026-12-21]"
+    },
+    {
+     "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+     "fulltext": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+     "date": "2026-12-20",
+     "desc": "The FT reports the ChatGPT maker is being offered stricter lending terms because of ballooning losses and spending. [Financial Times, published 2026-12-20]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome. It's December twenty-first, twenty twenty-six, and this is your AI research digest covering AI in economics, finance and operations. Today we have a handful of new papers and a lot of news about AI financing."
+  },
+  {
+   "speaker": "B",
+   "text": "I'm Alex."
+  },
+  {
+   "speaker": "A",
+   "text": "And I'm Sam. Let's start with a paper from Berkeley, Yale and eBay. The researchers fine-tuned a language model on about a million eBay Best Offer negotiations to build a simulated market."
+  },
+  {
+   "speaker": "B",
+   "text": "Then they tested negotiators in it. Frontier language models out-negotiate human traders, but a small four-billion-parameter model trained on eBay's own data beats both the frontier models and human sellers."
+  },
+  {
+   "speaker": "A",
+   "text": "Its edge comes from better prices, not more deals. It opens firm and concedes later. The lesson is that private market data can matter more than model size."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a new NBER paper argues that agentic AI creates asymmetric understanding, where AI agents can model humans but humans can't anticipate the agents. That could make prices less informative and put central banks at a disadvantage."
+  },
+  {
+   "speaker": "A",
+   "text": "Another NBER paper offers a more optimistic view for young workers. In its model, cheaper AI keeps older technologies in use longer and raises lifetime earnings, unless experience is as substitutable for junior work as AI is."
+  },
+  {
+   "speaker": "B",
+   "text": "On distribution, Lichtinger, Hosseini, Imas and Moll published a framework for how AI affects the whole income distribution, and suggest indicators to watch."
+  },
+  {
+   "speaker": "A",
+   "text": "In finance, an arXiv paper on reinforcement learning argues that agents should adapt quickly only when change alters which action is best. A proposed method gained about twenty-two percent on S&P 500 fund data, though buy-and-hold earned more."
+  },
+  {
+   "speaker": "B",
+   "text": "Now to the news. The Wall Street Journal says bankers expect an OpenAI IPO in the second quarter of next year, while the Financial Times reports lenders are demanding harsher terms from the company because of ballooning losses."
+  },
+  {
+   "speaker": "A",
+   "text": "The WSJ also says warning signs in AI debt are making stock investors nervous, and Bloomberg notes bond buyers fear a hangover as sweetened deals spread beyond AI."
+  },
+  {
+   "speaker": "B",
+   "text": "On infrastructure, Bloomberg, citing the FT, says parts of an Nscale data center in West Virginia collapsed days before the project was paused over financing trouble."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Washington Post reports a record crop of data centers will start operating next year despite public opposition."
+  },
+  {
+   "speaker": "B",
+   "text": "On policy, China warned of a silicon curtain as the US moves toward tougher chip export controls, and senators Schumer and Warren urged the Justice Department to consider blocking a thirteen billion dollar Nvidia acquisition."
+  },
+  {
+   "speaker": "A",
+   "text": "On the upside, Bloomberg says South Korea's early December exports stayed resilient on AI-driven chip demand."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest. Full details are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-20 (last run) → 2026-12-21. No SSRN candidate had a verified in-window posting date. News summaries are based on feed teasers (articles are paywalled). The two NBER podcasts are based on abstracts only."
+}
