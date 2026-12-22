@@ -1,0 +1,749 @@
+{
+ "date": "2026-12-22",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "AI-Generated Regressors in Two-Way Fixed Effects Panels: Validation-Based Estimation and Inference",
+     "url": "https://arxiv.org/abs/2612.33933",
+     "fulltext": "https://arxiv.org/pdf/2612.33933",
+     "desc": "Proposes a validation design for panel regressions that use generative-AI-built variables, correcting the measurement error such proxies carry; in a U.S. stock-return application the predictive power of AI-measured news sentiment disappears after validation, while the AI proxy cuts the coefficient's variance by 53% versus validation alone. [arXiv econ.EM, submitted 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today we start with an econometrics paper about a growing habit: using generative AI to build variables from text, like news sentiment, and then running regressions on them."
+      },
+      {
+       "speaker": "B",
+       "text": "The worry is that AI-made measures contain errors that are not random, which can bias results and break the usual confidence intervals."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors propose checking the AI measure against true values on a small random sample of individuals and dates, then using the AI proxy as a helper that reduces variance."
+      },
+      {
+       "speaker": "B",
+       "text": "What happens in the stock return example?"
+      },
+      {
+       "speaker": "A",
+       "text": "News sentiment scored by generative AI seems to predict next month's returns. After validation, that predictability disappears."
+      },
+      {
+       "speaker": "B",
+       "text": "And the AI proxy still helps: it lowers the variance of the sentiment estimate by 53 percent compared with using only the validated data. Note we are working from the abstract here. Takeaway: validate AI-built variables before trusting them."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter beyond one paper? Many researchers now ask a language model to score text, such as earnings calls or headlines, and treat the score as if it were measured without error."
+      },
+      {
+       "speaker": "B",
+       "text": "But the errors can be correlated with the thing being studied, so standard corrections do not apply. That is what the authors mean by nonclassical measurement error."
+      },
+      {
+       "speaker": "A",
+       "text": "Their design measures the true variable on random rectangles of two individuals and two dates, which lets them rebuild the quantities needed for valid inference even when only a tiny share of the data is validated."
+      },
+      {
+       "speaker": "B",
+       "text": "So the limits are worth noting: the application is one specific stock return exercise, and we are only working from the abstract here. Still, the message is clear: an impressive AI-based signal may vanish once you check it against the truth."
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
+     "url": "https://arxiv.org/abs/2612.33717",
+     "fulltext": "https://arxiv.org/pdf/2612.33717",
+     "desc": "Builds a dataset of entry regulation for 53 professions across 48 jurisdictions (2,544 profession-country pairs) using AI agents that search the web in local languages; against a manually verified reference set the tool answered 90% of 300 evaluation questions correctly. [arXiv econ.GN, submitted 2026-12-20]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper asks whether AI agents can collect hard-to-get policy data. Here the topic is occupational licensing rules across countries."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does that matter?"
+      },
+      {
+       "speaker": "A",
+       "text": "Comparable data on who may practice a profession in each country barely exist, and collecting it by hand takes years."
+      },
+      {
+       "speaker": "B",
+       "text": "So what did they build?"
+      },
+      {
+       "speaker": "A",
+       "text": "A dataset covering 53 professions in 48 jurisdictions, 2,544 pairs, gathered by AI agents searching the web in each country's language, then converted to a common data model."
+      },
+      {
+       "speaker": "B",
+       "text": "How good is it?"
+      },
+      {
+       "speaker": "A",
+       "text": "Checked against a manually verified set of 18 pairs and 300 questions, it answered 90 percent correctly and captured all expected regulatory regimes. A caveat: the check measures whether key facts appear, not whether false extras were added. This summary is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "There is a bigger point here about research infrastructure. If agents can build comparable regulatory datasets in a fraction of the time, researchers can study how licensing rules affect wages, mobility and prices across many more countries."
+      },
+      {
+       "speaker": "A",
+       "text": "The dataset includes the regulatory regime, qualification tracks like education, experience and exams, and reserved activities, along with a report citing the relevant legislation."
+      },
+      {
+       "speaker": "B",
+       "text": "What should readers be careful about?"
+      },
+      {
+       "speaker": "A",
+       "text": "The validation used only eighteen pairs, and it checks that key facts are present, not that nothing false was added. So errors of commission remain an open question."
+      },
+      {
+       "speaker": "B",
+       "text": "The data is available for download from a public repository, together with an interactive browser. Takeaway: AI agents can plausibly speed up policy data collection, but validation is still essential."
+      }
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams",
+     "url": "https://arxiv.org/abs/2612.32963",
+     "fulltext": "https://arxiv.org/pdf/2612.32963",
+     "desc": "Using company records for 7,074 teams at a global tech firm (Jan 2024–May 2025), finds an AI coding assistant raises software releases by 7% and code submissions and review requests by 92%, with larger gains in teams spread across time zones. [arXiv cs.HC, submitted 2026-12-20]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Here is a field study of generative AI and teamwork across time zones."
+      },
+      {
+       "speaker": "B",
+       "text": "What's the idea?"
+      },
+      {
+       "speaker": "A",
+       "text": "Junior developers often wait for senior colleagues who are offline. An AI assistant can answer questions in the meantime."
+      },
+      {
+       "speaker": "B",
+       "text": "What data do they use?"
+      },
+      {
+       "speaker": "A",
+       "text": "Company records on 7,074 teams at a global technology firm, from January 2024 through May 2025."
+      },
+      {
+       "speaker": "B",
+       "text": "And the results?"
+      },
+      {
+       "speaker": "A",
+       "text": "Adoption raises software releases by 7 percent and code submissions and review requests by 92 percent, and the gains grow with the time-zone gap between junior and senior members."
+      },
+      {
+       "speaker": "B",
+       "text": "Any wider implication?"
+      },
+      {
+       "speaker": "A",
+       "text": "The authors suggest AI and distributed staffing may be complements, letting firms place junior talent more flexibly. This is based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Let's unpack the mechanism, because it is the interesting part."
+      },
+      {
+       "speaker": "A",
+       "text": "When a junior developer is stuck and their senior colleague is asleep, work stalls. An AI assistant that has access to documented expertise can fill that gap."
+      },
+      {
+       "speaker": "B",
+       "text": "The gains are unrelated to physical distance and unrelated to time gaps among juniors, so it really is about access to senior expertise."
+      },
+      {
+       "speaker": "A",
+       "text": "Do seniors benefit too?"
+      },
+      {
+       "speaker": "B",
+       "text": "Yes. Senior developers also make more submissions, even those who never use the assistant themselves, perhaps because they field fewer interruptions."
+      },
+      {
+       "speaker": "A",
+       "text": "The caveat is that this is observational company data from a single firm, and we are reading the abstract only. Takeaway: AI may let firms coordinate across wider time-zone gaps and locate junior talent more flexibly."
+      }
+     ],
+     "date": "2026-12-20"
+    },
+    {
+     "title": "Measuring Intelligence in Markets: The Human Baseline Paradox",
+     "url": "https://arxiv.org/abs/2612.32430",
+     "fulltext": "https://arxiv.org/pdf/2612.32430",
+     "desc": "Studies which observable indicators reveal whether an economy has reached minimal AGI, supercompetent, supercooperative or superintelligent AI regimes; the 'human baseline paradox' is that identification hinges on measuring human capabilities, and across 60,000+ simulated equilibria three benchmarks identify the regime at 2% measurement error. [arXiv econ.GN, submitted 2026-12-19]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "How would we know if artificial general intelligence has arrived? This paper says to look at firms, jobs and wages."
+      },
+      {
+       "speaker": "B",
+       "text": "Building on a model where humans and AI agents organize into firms, they define four regimes."
+      },
+      {
+       "speaker": "A",
+       "text": "What's the key result?"
+      },
+      {
+       "speaker": "B",
+       "text": "The human baseline paradox: market data can reveal what AI can do, but not how it compares with the average person, so different regimes can produce identical equilibria."
+      },
+      {
+       "speaker": "A",
+       "text": "Can that be fixed?"
+      },
+      {
+       "speaker": "B",
+       "text": "In more than 60,000 simulated equilibria, three benchmarks suffice at 2 percent measurement error: AI versus the best humans, AI versus average humans, and AI team coordination versus human teams. At 5 percent error two regimes can no longer be told apart. Based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "Let's make this concrete. The model has humans and replicable AI agents differing in task competence and in how well they coordinate, and they sort into firms."
+      },
+      {
+       "speaker": "B",
+       "text": "The four regimes are minimal AGI, supercompetent AI, supercooperative AI and artificial superintelligence, and moving between them can transform firms abruptly."
+      },
+      {
+       "speaker": "A",
+       "text": "Why is the human baseline so hard?"
+      },
+      {
+       "speaker": "B",
+       "text": "Existing benchmarks measure AI performance and official statistics track adoption, but neither tells you how deployed AI compares with the average person in a given country."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors apply the framework to United States markets and other settings to see what can be inferred about current regimes. The takeaway: to read the economy for signs of AGI, we first need to measure ourselves."
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "title": "AI Alignment: Incomplete Communication and Guardrail Design",
+     "url": "https://arxiv.org/abs/2612.31995",
+     "fulltext": "https://arxiv.org/pdf/2612.31995",
+     "desc": "Theory paper modelling AI as an agent a user can align on only a few dimensions via instructions and guardrails; shows that without guardrails instruction values are additive, and under distributional ambiguity a single linear guardrail or none is optimal and communicating where uncertainty is greatest never backfires. [arXiv econ.TH, submitted 2026-12-19]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This is an economic theory paper about aligning AI with a user's preferences."
+      },
+      {
+       "speaker": "B",
+       "text": "The setup?"
+      },
+      {
+       "speaker": "A",
+       "text": "A user delegates a high-dimensional decision to an AI whose default preferences differ from hers. She can instruct it on only a limited number of dimensions and can impose guardrails."
+      },
+      {
+       "speaker": "B",
+       "text": "Without guardrails?"
+      },
+      {
+       "speaker": "A",
+       "text": "No instruction hurts, and their values add up, so she should communicate the most misaligned dimensions."
+      },
+      {
+       "speaker": "B",
+       "text": "With uncertainty?"
+      },
+      {
+       "speaker": "A",
+       "text": "A single linear guardrail or none is optimal, and communicating where uncertainty is greatest never backfires, though communicating some dimensions can be worse than staying silent. Based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Think of a person using an AI system to manage a complicated decision, like a portfolio or a schedule, with many dimensions."
+      },
+      {
+       "speaker": "A",
+       "text": "She cannot spell out every preference, so she must choose which dimensions to communicate and whether to impose guardrails."
+      },
+      {
+       "speaker": "B",
+       "text": "The result that surprised me is that communicating can backfire."
+      },
+      {
+       "speaker": "A",
+       "text": "Right. Communicating on some dimensions can be worse than not communicating at all, because aligning a few dimensions can leave the AI free to exploit the others."
+      },
+      {
+       "speaker": "B",
+       "text": "But the authors show that communicating where uncertainty remains greatest never backfires, and that instructions worth giving are weak complements. This is theory, with no empirical data. Takeaway: prioritize instructions by uncertainty, not just by how misaligned the AI is."
+      }
+     ],
+     "date": "2026-12-19"
+    },
+    {
+     "title": "Mind the Understanding Gap: Use Theory when Asking Agentic LLMs to Extrapolate",
+     "url": "https://arxiv.org/abs/2612.31714",
+     "fulltext": "https://arxiv.org/pdf/2612.31714",
+     "desc": "Case study showing an agentic LLM errs when asked to extrapolate beyond its data without guidance but extrapolates remarkably well when given relevant theory; the authors are more optimistic than in earlier work on whether AI can outperform humans on missing-data problems. [arXiv econ.EM, submitted 2026-12-18]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Researchers increasingly ask language models to predict complex phenomena. This paper cautions about extrapolation."
+      },
+      {
+       "speaker": "B",
+       "text": "The core point?"
+      },
+      {
+       "speaker": "A",
+       "text": "Extrapolation is an identification problem, not a matter of statistical imprecision, so more data does not fix it."
+      },
+      {
+       "speaker": "B",
+       "text": "What did they find?"
+      },
+      {
+       "speaker": "A",
+       "text": "In a case study, an agentic LLM goes wrong when asked to extrapolate without theory, but does remarkably well once given relevant theory."
+      },
+      {
+       "speaker": "B",
+       "text": "How does this change the authors' view?"
+      },
+      {
+       "speaker": "A",
+       "text": "They are more optimistic than in earlier work, and conjecture agentic LLMs with theory and enough computing may outperform historical practice on missing-data problems. Based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "This paper is by economists who have been skeptical about whether machine learning will outperform human researchers, so the shift in tone is notable."
+      },
+      {
+       "speaker": "A",
+       "text": "The concern was that language models extrapolate poorly because the data alone cannot tell you what happens outside the observed range."
+      },
+      {
+       "speaker": "B",
+       "text": "What changes with theory?"
+      },
+      {
+       "speaker": "A",
+       "text": "When the agentic model is handed relevant economic theory, it extrapolates remarkably well in their case study."
+      },
+      {
+       "speaker": "B",
+       "text": "The conclusion is still conditional: they conjecture the models will outperform historical practice if they are trained to do so and have enough computing resources. It is one case study, and we are working from the abstract. Takeaway: if you ask an LLM to extrapolate, bring the theory with you."
+      }
+     ],
+     "date": "2026-12-18"
+    },
+    {
+     "title": "The Paradox of Cheap Compute: How AI and Human Effort Interact in Contests",
+     "url": "https://arxiv.org/abs/2612.31648",
+     "fulltext": "https://arxiv.org/pdf/2612.31648",
+     "desc": "Models contests where contestants buy AI drafts and add human input; when AI quality has a ceiling, cheaper compute raises total spending by increasing spending on human input and can lower welfare, while with a long-tailed quality distribution the effects reverse. [arXiv econ.TH, submitted 2026-12-18]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Does cheaper AI make contests for jobs, grants or contracts cheaper to fight? This theory paper says not necessarily."
+      },
+      {
+       "speaker": "B",
+       "text": "The setup?"
+      },
+      {
+       "speaker": "A",
+       "text": "Contestants buy AI drafts, keep the best, and add human input like expertise or proprietary data."
+      },
+      {
+       "speaker": "B",
+       "text": "Why a paradox?"
+      },
+      {
+       "speaker": "A",
+       "text": "A race in drafts is a lottery, so AI spending doesn't depend on price. But with a quality ceiling, more drafts make best drafts similar, so human input becomes decisive and total spending rises as compute gets cheaper."
+      },
+      {
+       "speaker": "B",
+       "text": "Any welfare angle?"
+      },
+      {
+       "speaker": "A",
+       "text": "It can lower welfare and reinforce initial disparities. With long-tailed quality, as in open-ended discovery, the effects reverse. Based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Picture a firm competing for a government contract. It can generate many AI drafts cheaply, then add its own expertise or proprietary data."
+      },
+      {
+       "speaker": "A",
+       "text": "If AI quality is capped, as when proposals are scored on fixed criteria, extra drafts make everyone's best draft similar, so the human part decides who wins."
+      },
+      {
+       "speaker": "B",
+       "text": "And then everyone spends more on human input."
+      },
+      {
+       "speaker": "A",
+       "text": "Exactly, so total spending rises when compute gets cheaper. It can also reinforce initial disparities between contestants."
+      },
+      {
+       "speaker": "B",
+       "text": "With a long tail of quality, as in open-ended discovery, the reversal happens: AI and human effort become substitutes instead of complements. This is a theoretical model, so the results depend on its assumptions. Takeaway: cheaper AI does not automatically mean cheaper competition."
+      }
+     ],
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+     "url": "https://arxiv.org/abs/2612.33978",
+     "fulltext": "https://arxiv.org/pdf/2612.33978",
+     "desc": "Evaluates hybrid retrieval on 2,150 questions from FinQA and TAT-QA and tests whether a small LLM (Qwen3.5-4B) can decide when to retrieve more evidence; the agent never requested more, while a missing-term check kept all 11 extra complete evidence sets and skipped 55 second pages. [arXiv cs.LG, submitted 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper looks at AI systems that answer questions about financial reports, and asks when they should retrieve more evidence."
+      },
+      {
+       "speaker": "B",
+       "text": "What did they test?"
+      },
+      {
+       "speaker": "A",
+       "text": "Hybrid retrieval on 2,150 table-only or prose-only questions from FinQA and TAT-QA, then fixed versus model-directed retrieval with a small frozen model."
+      },
+      {
+       "speaker": "B",
+       "text": "What happened?"
+      },
+      {
+       "speaker": "A",
+       "text": "On 32 FinQA questions, direct answers matched two references, tool-assisted answers matched 11, and adding a second page matched 13. The agent never asked for more evidence."
+      },
+      {
+       "speaker": "B",
+       "text": "Is there a cheaper fix?"
+      },
+      {
+       "speaker": "A",
+       "text": "Checking for missing terms kept all 11 extra evidence sets while skipping 55 second pages. A verification retry doubled token use without improving strict agreement. Based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "The practical question here is about enterprise systems that answer questions from financial reports, where numbers sit in tables and explanations sit in prose."
+      },
+      {
+       "speaker": "A",
+       "text": "The researchers use a frozen four-billion-parameter model, so these are small-model results."
+      },
+      {
+       "speaker": "B",
+       "text": "And the agent never asked for more evidence?"
+      },
+      {
+       "speaker": "A",
+       "text": "Correct, it matched eleven answers like direct tool use, and when the action labels were reversed, thirty of thirty-two decisions changed, which suggests the model was following the labels rather than reasoning about need."
+      },
+      {
+       "speaker": "B",
+       "text": "A simple coverage check was more efficient than letting the model decide. The caveat is that this concerns evidence coverage and small samples. Takeaway: do not assume agents know when they need more evidence."
+      }
+     ],
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+     "url": "https://arxiv.org/abs/2612.32551",
+     "fulltext": "https://arxiv.org/pdf/2612.32551",
+     "desc": "Proposes a deep-learning method for optimal control with latent factors, using a recurrent network to learn the filter and deep Picard iteration for the control; on multi-asset optimal execution and portfolio selection with up to 50 assets, learned policies show mean relative control errors below 2.5%. [arXiv q-fin.MF, submitted 2026-12-19]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A finance paper using deep learning to trade when some market drivers are hidden."
+      },
+      {
+       "speaker": "B",
+       "text": "The problem?"
+      },
+      {
+       "speaker": "A",
+       "text": "Optimal strategies with latent factors rarely have closed forms, and get harder in high dimensions."
+      },
+      {
+       "speaker": "B",
+       "text": "The method?"
+      },
+      {
+       "speaker": "A",
+       "text": "A recurrent neural network learns the filter from simulated paths, then a deep Picard iteration solves the equation characterizing the optimal control."
+      },
+      {
+       "speaker": "B",
+       "text": "Results?"
+      },
+      {
+       "speaker": "A",
+       "text": "On multi-asset optimal execution and portfolio selection with up to 50 assets, learned policies are close to optimal: mean relative control errors below 2.5 percent and value losses below 0.05 percent. Based on the abstract."
+      },
+      {
+       "speaker": "B",
+       "text": "Many trading problems involve factors you cannot observe directly, such as a hidden trend in prices, and the investor must infer them while acting."
+      },
+      {
+       "speaker": "A",
+       "text": "The classic solutions only work in special cases, so this paper proposes a general deep learning approach."
+      },
+      {
+       "speaker": "B",
+       "text": "Walk us through the two stages."
+      },
+      {
+       "speaker": "A",
+       "text": "First, a recurrent neural network learns the filter, meaning the best estimate of the hidden factor, from simulated data. Second, a deep Picard iteration solves the equation that characterizes the optimal control, using the learned filter."
+      },
+      {
+       "speaker": "B",
+       "text": "The tests cover optimal execution and portfolio selection with up to fifty assets, and the results are close to optimal. These are simulations, not real trading, and we are using the abstract only. Takeaway: deep learning can scale stochastic control to realistic dimensions."
+      }
+     ],
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+     "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+     "fulltext": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+     "date": "2026-12-22",
+     "desc": "Looks at Oracle's claim to be fully funded for its AI buildout and its dependence on OpenAI's own financing. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+     "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+     "fulltext": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+     "date": "2026-12-22",
+     "desc": "Reports that AI-generated answers are putting pressure on Google's search advertising business. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+     "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+     "fulltext": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+     "date": "2026-12-22",
+     "desc": "Venture firms are wagering that more startups, driven by the AI boom, will reach trillion-dollar valuations. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+     "url": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c",
+     "fulltext": "https://www.wsj.com/business/deals/germanys-sap-sets-sights-on-2-3-billion-ai-business-planning-startup-5f0e044c",
+     "date": "2026-12-22",
+     "desc": "SAP is pursuing a roughly $2.3 billion acquisition of an AI business-planning startup. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
+     "fulltext": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
+     "date": "2026-12-22",
+     "desc": "Bloomberg reports that AI-related borrowing is accelerating, with about $1 trillion more expected. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "UK Mulls How to Tax AI Before Profits Shift From Workers to Bots",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/uk-mulls-how-to-tax-ai-before-profits-shift-from-workers-to-bots",
+     "date": "2026-12-22",
+     "desc": "The UK is weighing how to tax AI ahead of a possible shift of profits from workers to machines. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "Soaring AI Costs Fuel a New Market for Stolen Computing Power",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/soaring-ai-costs-fuel-a-new-market-for-stolen-computing-power",
+     "date": "2026-12-22",
+     "desc": "Rising AI computing costs are fueling a market for stolen computing power. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "Nvidia Supplier Ibiden’s Capacity Is Almost Fully Booked to 2035",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+     "date": "2026-12-22",
+     "desc": "Nvidia supplier Ibiden says its capacity is almost fully booked through 2035 amid US chip demand. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "AI could blow £110bn hole in UK public finances, think-tank warns",
+     "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16",
+     "fulltext": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16",
+     "date": "2026-12-22",
+     "desc": "A think-tank warns AI could open a £110bn hole in UK public finances. [Financial Times, published 2026-12-22]"
+    },
+    {
+     "title": "Cyber attacks in UK finance hit record as AI fuels ‘relentless’ hacks",
+     "url": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769",
+     "fulltext": "https://www.ft.com/content/b4f0ece7-1fa9-44a6-8714-b6f81f147769",
+     "date": "2026-12-22",
+     "desc": "Cyber attacks on UK financial firms have reached a record, with AI fueling the hacking. [Financial Times, published 2026-12-22]"
+    },
+    {
+     "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+     "url": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602",
+     "fulltext": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602",
+     "date": "2026-12-22",
+     "desc": "Indian equities have erased the year's losses, helped by an 'anti-AI trade'. [Financial Times, published 2026-12-22]"
+    },
+    {
+     "title": "Anthropic expects self-improving AI to arrive by next summer",
+     "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+     "fulltext": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
+     "date": "2026-12-22",
+     "desc": "Anthropic expects self-improving AI by next summer, per the FT. [Financial Times, published 2026-12-22]"
+    },
+    {
+     "title": "A.I. Is Slowing the Hiring of Young Workers",
+     "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+     "fulltext": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+     "date": "2026-12-21",
+     "desc": "New York Times reporting on how artificial intelligence is slowing hiring of younger workers. [NYT, published 2026-12-21]"
+    },
+    {
+     "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+     "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+     "fulltext": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+     "date": "2026-12-21",
+     "desc": "DealBook piece on investors staying bullish on AI despite growing calls for guardrails. [NYT, published 2026-12-21]"
+    },
+    {
+     "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+     "fulltext": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+     "date": "2026-12-21",
+     "desc": "Examines how Nvidia's political troubles complicate its push around open-weight AI models, in a market with OpenAI and Anthropic. [NYT, published 2026-12-21]"
+    },
+    {
+     "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+     "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+     "fulltext": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+     "date": "2026-12-21",
+     "desc": "Covers data center developers' expectations about Texas politics and their buildout plans. [NYT, published 2026-12-21]"
+    },
+    {
+     "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
+     "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
+     "fulltext": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
+     "date": "2026-12-21",
+     "desc": "The House voted 331-0 to restrict AI chip exports, following a scandal involving Nvidia. [WSJ, published 2026-12-21]"
+    },
+    {
+     "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
+     "url": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230",
+     "fulltext": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230",
+     "date": "2026-12-21",
+     "desc": "Survey-based look at what more than 400 CEOs expect for AI, M&A and the economy in 2027. [WSJ, published 2026-12-21]"
+    },
+    {
+     "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+     "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+     "fulltext": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+     "date": "2026-12-21",
+     "desc": "Nscale's $45bn data centre project suffered a partial collapse days before work was halted. [Financial Times, published 2026-12-21]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the Daily AI Research Digest for December twenty-second, twenty twenty-six. Today: new papers on AI in economics and finance, plus a heavy news day on chips, AI debt and jobs."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start with research. A new arXiv paper studies how generative AI changes work across time zones, using records from seven thousand seventy-four teams at a global tech firm."
+  },
+  {
+   "speaker": "A",
+   "text": "The headline: an AI coding assistant raised software releases by seven percent and code submissions and review requests by ninety-two percent, with bigger gains where junior and senior developers are far apart in time."
+  },
+  {
+   "speaker": "B",
+   "text": "Another paper cautions researchers who build variables with generative AI. In a stock return example, the apparent predictive power of AI-scored news sentiment disappears once validated against true values."
+  },
+  {
+   "speaker": "A",
+   "text": "On theory, one paper calls it the paradox of cheap compute: in contests with a quality ceiling, cheaper AI can actually raise total spending, because human input becomes more decisive."
+  },
+  {
+   "speaker": "B",
+   "text": "And a fun one asks how we would know AGI has arrived. The authors say identification hinges on measuring human capabilities, not just AI performance."
+  },
+  {
+   "speaker": "A",
+   "text": "On finance, a paper uses deep learning to handle optimal trading with hidden factors, with portfolios of up to fifty assets and control errors below two and a half percent."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the news. The New York Times reports that AI is slowing the hiring of young workers."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal says the House voted three hundred thirty-one to zero to restrict AI chip exports after an Nvidia scandal, and Wall Street coverage links the move to a dip in tech stocks."
+  },
+  {
+   "speaker": "B",
+   "text": "On financing, Bloomberg reports that AI-related borrowing is accelerating, with about one trillion dollars more expected."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also looks at Oracle's funding and how much it depends on OpenAI, and says AI answers are squeezing Google's advertising business."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times reports a think-tank warning that AI could open a one hundred ten billion pound hole in UK public finances, and that cyber attacks on UK financial firms hit a record as AI fuels hacking."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg adds that the UK is weighing how to tax AI before profits shift from workers to machines."
+  },
+  {
+   "speaker": "B",
+   "text": "Before we close, a reminder on how to read these summaries."
+  },
+  {
+   "speaker": "A",
+   "text": "Paper scripts today are based on abstracts, and news items are summarized from headlines and feed teasers, so details may be thin."
+  },
+  {
+   "speaker": "B",
+   "text": "Several news items today share a theme: the money behind AI. Debt, venture valuations, supplier capacity booked out to twenty thirty-five, and data center projects all point to enormous capital commitments."
+  },
+  {
+   "speaker": "A",
+   "text": "And the policy side is moving too, with Congress tightening chip exports and the UK debating how to tax AI."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest for today."
+  },
+  {
+   "speaker": "A",
+   "text": "Full summaries and links are in the email and the web archive. Thanks for listening."
+  }
+ ],
+ "footnote": "Window: 2026-12-21 (last run) → 2026-12-22. All sources reachable this run. No forwarded newsletters were in the inbox. Podcast scripts for papers are based on abstracts. News summaries are based on headlines/feed teasers only, as article pages are paywalled."
+}
