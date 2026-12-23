@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-23",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
+     "url": "https://arxiv.org/abs/2612.37404",
+     "fulltext": "https://arxiv.org/pdf/2612.37404",
+     "date": "2026-12-21",
+     "desc": "Tests whether markets penalise AI models with uneven (jagged) capabilities, as an O-ring view of agentic work would imply. For models released through January 2026, the weakest capability component raises tool-use success in production but is associated with lower prices, because buyers route tasks to the best model for each job. [arXiv econ.GN, submitted 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper asks a neat question about AI models: do markets punish a model for having one really weak skill?"
+      },
+      {
+       "speaker": "B",
+       "text": "The intuition is the O-ring idea. If a job needs several skills together, the weakest link should drag everything down. Agentic work is often described that way, and yet the industry ranks models by average leaderboard scores. A heads-up: this summary is based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "So what do the authors do?"
+      },
+      {
+       "speaker": "B",
+       "text": "They build a simple model where buyers match demand to models task by task, through routing or specialised buyers. In that setting, market value does not have to inherit the complementarity of production. Buyers' routing and sellers' specialisation also reinforce each other."
+      },
+      {
+       "speaker": "A",
+       "text": "And the data?"
+      },
+      {
+       "speaker": "B",
+       "text": "Models released through January 2026, scored on four different scales. Holding the average fixed, a weaker weakest component actually helps tool-use success in production, but it lowers the price. So markets don't value capabilities as O-rings."
+      },
+      {
+       "speaker": "A",
+       "text": "Any caveat?"
+      },
+      {
+       "speaker": "B",
+       "text": "Yes. The negative premium for the weakest component shows up across model families, and it partly reflects how labs position and cost their product lines. It disappears within families. The results hold up to measurement error and selection on unobservables, according to the authors."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: in AI markets, specialisation and routing may matter more than a smooth, well-rounded profile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Neural De-Americanisation for Implied Volatility",
+     "url": "https://arxiv.org/abs/2612.37692",
+     "fulltext": "https://arxiv.org/pdf/2612.37692",
+     "date": "2026-12-22",
+     "desc": "Trains a transformer on a simulated prior of American option chains to remove the early-exercise premium and output pseudo-European implied volatilities and carry in a single forward pass, replacing a slow calibration loop; tested on out-of-sample 2025 chains for nineteen US equities. [arXiv q-fin.CP, submitted 2026-12-22]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper uses a transformer neural network to clean up American option prices. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "American options can be exercised early, so their prices include an early-exercise premium. To build an implied volatility surface you want to strip that out and get pseudo-European prices."
+      },
+      {
+       "speaker": "A",
+       "text": "And the classical way is slow?"
+      },
+      {
+       "speaker": "B",
+       "text": "Right. It fits a separate constant volatility to each contract and repeatedly runs numerical American pricing inside a carry estimation loop. Doing it properly with a shared local volatility function is a coupled, ill-conditioned inverse problem."
+      },
+      {
+       "speaker": "A",
+       "text": "So what's the neural approach?"
+      },
+      {
+       "speaker": "B",
+       "text": "The authors build a prior over American option chains, combining a generative volatility surface model learned from historical data with samplers for rates, carry, dividends and bid-ask quotes. A transformer trained on that prior estimates quantiles of implied volatility and carry."
+      },
+      {
+       "speaker": "A",
+       "text": "And at use time?"
+      },
+      {
+       "speaker": "B",
+       "text": "After training, a real chain is de-Americanised in one forward pass. They test on out-of-sample 2025 chains across nineteen US equities."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: amortising an expensive calibration into a trained network could make volatility surface construction much faster."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "S&P Lowers Nvidia’s Credit Rating",
+     "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
+     "fulltext": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
+     "date": "2026-12-22",
+     "desc": "S&P Global Ratings cut Nvidia’s credit rating by one notch to AA-, citing investigations into the chipmaker’s internal controls. The downgrade added to pressure on tech stocks already hit by new chip-export restrictions. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+     "date": "2026-12-22",
+     "desc": "Anthropic shares fell sharply for a second day, giving back the jump that preceded the company joining the Nasdaq 100 index on Monday, as the broader AI trade sold off. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+     "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+     "fulltext": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+     "date": "2026-12-22",
+     "desc": "Legislation awaiting President Trump’s signature would make it harder for other countries to buy advanced American AI technology, drawing objections from China, Europe and Japan. [NYT, published 2026-12-22]"
+    },
+    {
+     "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+     "date": "2026-12-23",
+     "desc": "Beijing is considering broad new rare-earth export curbs in response to the US legislation limiting Chinese access to advanced AI chips, Reuters reported, citing people familiar with the matter. [Bloomberg, published 2026-12-23]"
+    },
+    {
+     "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+     "date": "2026-12-22",
+     "desc": "The market watchdog for the largest US power grid called for a pause on new data-center connections, citing an increasingly precarious balance between electricity supply and demand. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target",
+     "date": "2026-12-22",
+     "desc": "PJM’s capacity auction secured less power than it sought, raising fresh doubts about the grid’s ability to meet rising demand from AI data centers. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "Data-Center Developers Scorned in the U.S. See a Welcome Mat in Canada",
+     "url": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3",
+     "fulltext": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3",
+     "date": "2026-12-22",
+     "desc": "Anthropic, Meta and Microsoft are opting for data centers in Canada, drawn by abundant land and power, though local opposition is rising. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+     "url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8",
+     "fulltext": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8",
+     "date": "2026-12-22",
+     "desc": "A spate of recent breaches has prompted warnings that the worst is yet to come, and the fear of AI-powered cyberattacks is weighing on stock prices. [WSJ, published 2026-12-22]"
+    },
+    {
+     "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
+     "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6",
+     "fulltext": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6",
+     "date": "2026-12-23",
+     "desc": "Banks are earning record fees and traders are signing office leases as investors seek a piece of the AI-fueled boom in Asian markets. [WSJ, published 2026-12-23]"
+    },
+    {
+     "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
+     "url": "https://www.washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold/",
+     "date": "2026-12-22",
+     "desc": "Fed officials project inflation easing to 2.4 percent in 2027, the same forecast they made for 2026 before the war with Iran and the AI boom pushed inflation closer to 3.7 percent. [Washington Post, published 2026-12-22]"
+    },
+    {
+     "title": "Mexico Aims to Keep Taiwan Servers From Inflating Its US Trade Surplus",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus",
+     "date": "2026-12-22",
+     "desc": "Mexico has proposed to Taiwanese officials and manufacturers changing how AI chip and server shipments are declared so their value no longer inflates Mexico’s trade surplus with the US. [Bloomberg, published 2026-12-22]"
+    },
+    {
+     "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+     "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+     "fulltext": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+     "date": "2026-12-23",
+     "desc": "McKinsey is reining in AI spending by its consultants as bills climb, highlighting the dilemma between encouraging staff to adopt the technology and controlling its cost. [Financial Times, published 2026-12-23]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Welcome to the Daily AI Research Digest for December twenty-third, twenty twenty-six. Today: chip export fights, strained power grids, and a wobbly AI trade."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start with markets. Bloomberg reports Anthropic shares had their worst two-day drop since the IPO, giving back the jump that came before joining the Nasdaq one hundred index."
+  },
+  {
+   "speaker": "A",
+   "text": "And the Wall Street Journal says S and P cut Nvidia's credit rating by one notch to double A minus, pointing to investigations into the company's internal controls."
+  },
+  {
+   "speaker": "B",
+   "text": "That landed as the New York Times reports legislation restricting advanced AI chip sales awaits the president's signature, drawing objections from China, Europe and Japan."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg adds that, citing Reuters, Beijing is weighing broad rare earth export curbs in response."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the physical side. The watchdog for the biggest US power grid called for a halt to new data center hookups, and a separate PJM auction fell short of its supply target."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal notes developers are looking north, with Anthropic, Meta and Microsoft choosing Canada for land and power, though local opposition is growing."
+  },
+  {
+   "speaker": "B",
+   "text": "On the cost side, the Financial Times says McKinsey is curbing what it calls mindless AI spending by consultants as bills climb."
+  },
+  {
+   "speaker": "A",
+   "text": "The Journal also reports Wall Street's biggest fear for twenty twenty-seven is AI-powered cyberattacks, even as banks earn record fees from the AI-fueled Asian stock boom."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Washington Post says Fed officials expect inflation of two point four percent in twenty twenty-seven, after the Iran war and the AI boom pushed it closer to three point seven percent this year."
+  },
+  {
+   "speaker": "A",
+   "text": "On the research side, a new arXiv paper finds markets don't treat uneven AI capabilities like a weakest-link problem: the weakest component lowers a model's price even while it raises tool-use success."
+  },
+  {
+   "speaker": "B",
+   "text": "And another arXiv paper trains a transformer to strip the early-exercise premium from American option prices in a single pass, tested on nineteen US equities."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest. Find the full archive on the web page linked in your email. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-22 (last run) → 2026-12-23. All sources reachable. No newsletters in the inbox. SSRN and Washington Post backfill searches were not run this window beyond RSS."
+}
