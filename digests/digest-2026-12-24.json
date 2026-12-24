@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-24",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Adversarial Hiring",
+     "url": "https://arxiv.org/abs/2612.38607",
+     "fulltext": "https://arxiv.org/pdf/2612.38607",
+     "date": "2026-12-23",
+     "desc": "Models hiring as a screening game and tests it on a new panel of nearly 10,000 firms covering 12% of US employment: applicant use of generative AI erodes the signal in resume text, and firms respond with recruiters, referrals, credentials and tougher interviews, while earlier automated assessments boosted hiring. The authors say this explains one-fifth of the relative slowdown in entry-level hiring since 2023. [arXiv econ.GN, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Alex here with a short explainer, based on the abstract of a new arXiv paper called Adversarial Hiring."
+      },
+      {
+       "speaker": "B",
+       "text": "And I'm Sam. The question is simple: when job applicants can use generative AI to polish resumes, what happens to how firms hire?"
+      },
+      {
+       "speaker": "A",
+       "text": "The authors model hiring as a screening game. Technology can either enhance the signals firms see or erode them, and the two make opposite predictions for hiring."
+      },
+      {
+       "speaker": "B",
+       "text": "They test it on a new panel linking hiring processes and outcomes for nearly ten thousand firms, about twelve percent of US employment."
+      },
+      {
+       "speaker": "A",
+       "text": "Tracking resumes over time, they find AI erodes the signal in text. For entry-level jobs in occupations with few AI-proof signals, firms defend themselves: more hiring through recruiters and referrals, more reliance on experience and credentials, tougher interviews, and less hiring overall."
+      },
+      {
+       "speaker": "B",
+       "text": "The contrast is automated assessments adopted in the 2010s. Those enhanced signals, and firms that used them expanded hiring and improved diversity on some dimensions."
+      },
+      {
+       "speaker": "A",
+       "text": "The headline number is that this account explains one-fifth of the relative slowdown in entry-level hiring since 2023."
+      },
+      {
+       "speaker": "B",
+       "text": "So the takeaway: technology can make hiring worse for everyone in an adversarial setting, because it destroys information. Again, we're working from the abstract only."
+      }
+     ]
+    },
+    {
+     "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+     "url": "https://arxiv.org/abs/2612.39375",
+     "fulltext": "https://arxiv.org/pdf/2612.39375",
+     "date": "2026-12-23",
+     "desc": "Using public data on 294 occupations from 2014 to 2025, finds that employment of workers aged 20-24 relative to those aged 35-44 is a fifth lower in the most AI-used occupations versus 6% lower in occupations with no measured AI use. Most measures show over half of the fall had already happened by 2022, and the data cannot separate AI from remote work or other causes. [arXiv econ.GN, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Hi, I'm Alex. This explainer is based on the abstract of a new paper, The Missing First Rung."
+      },
+      {
+       "speaker": "B",
+       "text": "I'm Sam. It asks whether young workers are losing jobs in occupations most exposed to AI."
+      },
+      {
+       "speaker": "A",
+       "text": "Using public data on two hundred ninety-four occupations from 2014 to 2025, the author compares workers aged twenty to twenty-four with those aged thirty-five to forty-four."
+      },
+      {
+       "speaker": "B",
+       "text": "In occupations where AI is used most, that ratio is a fifth lower than in 2014 to 2019. Where there's no measured AI use, it's six percent lower."
+      },
+      {
+       "speaker": "A",
+       "text": "Only the youngest group shows a clear loss. At ages twenty-five and up, there's no clear pattern."
+      },
+      {
+       "speaker": "B",
+       "text": "The timing is the twist. By most measures more than half of the fall came early: the ratio was already fifteen percent below normal in 2022, a year that ended one month after ChatGPT launched."
+      },
+      {
+       "speaker": "A",
+       "text": "The gap was widest in 2025, though its growth since 2022 isn't distinguishable from noise."
+      },
+      {
+       "speaker": "B",
+       "text": "And the caveat is big: the data can't say whether AI, remote work, or something else is the cause. The takeaway is that a chart starting in 2022 can miss much of the story."
+      }
+     ]
+    },
+    {
+     "title": "AI and the Labor Bubble: A General Equilibrium Theory of the Rise and Fall of Mass Employment",
+     "url": "https://arxiv.org/abs/2612.38693",
+     "fulltext": "https://arxiv.org/pdf/2612.38693",
+     "date": "2026-12-23",
+     "desc": "A general equilibrium model in which automation first expands wage employment, by helping entrepreneurs oversee more production, and then eliminates it. In the calibration the wage share peaks at about 31% of tasks automated while wage employment keeps rising until about 91.5%; near-full automation lowers inequality under equal capital ownership and raises it under concentrated ownership. [arXiv econ.TH, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "I'm Alex, and this is a quick take based on the abstract of AI and the Labor Bubble."
+      },
+      {
+       "speaker": "B",
+       "text": "I'm Sam. The paper asks whether automation always shrinks wage work, and the answer is: not at first."
+      },
+      {
+       "speaker": "A",
+       "text": "In the model, automation leaves fewer tasks for employees but helps entrepreneurs oversee more production. As productive firms expand, some owners do better working for someone else."
+      },
+      {
+       "speaker": "B",
+       "text": "But when automation is nearly complete, even large firms need few employees. The authors call the rise and fall in the share of wage earners the labor bubble."
+      },
+      {
+       "speaker": "A",
+       "text": "In their calibration, the wage share peaks when about thirty-one percent of tasks are automated, but the share of people earning wages keeps rising until about ninety-one and a half percent."
+      },
+      {
+       "speaker": "B",
+       "text": "On inequality, moving to near-full automation lowers it when capital ownership is equal and raises it when ownership is concentrated."
+      },
+      {
+       "speaker": "A",
+       "text": "At full automation, taxes on entrepreneurial profits could finance transfers, and the best rate for transfer per recipient is lower than the revenue-maximizing rate."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: mass wage employment may be a historically contingent feature of market economies. It's a theory, so treat the numbers as calibrated illustrations."
+      }
+     ]
+    },
+    {
+     "title": "Replications and specification range analyses with selectively blinded AI agents",
+     "url": "https://arxiv.org/abs/2612.38654",
+     "fulltext": "https://arxiv.org/pdf/2612.38654",
+     "date": "2026-12-23",
+     "desc": "AI agents reanalysed 166 social and behavioural science studies given only the hypothesis and data: 92% of published results were significant at 5% versus 68% of agents' neutral analyses, and agents told to argue against the hypothesis overturned nearly all published significance. The authors argue conventional reanalyses may overstate robustness. [arXiv econ.GN, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here, with an explainer based on the abstract of a paper on blinded AI agents reanalysing published research."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam. The idea: researchers usually see the original findings when they reanalyse a study, which can sway their choices. Here, AI agents got only the hypothesis and the data."
+      },
+      {
+       "speaker": "A",
+       "text": "They reanalysed one hundred sixty-six studies, five sessions each: a neutral analysis, then a search for evidence for and against the hypothesis."
+      },
+      {
+       "speaker": "B",
+       "text": "At the five percent level, ninety-two percent of published results were significant, versus sixty-eight percent of neutral analyses and ninety-six percent of pro analyses."
+      },
+      {
+       "speaker": "A",
+       "text": "At the stricter point-one percent level, published and neutral results were similar, thirty-nine and thirty-seven percent."
+      },
+      {
+       "speaker": "B",
+       "text": "The contra analyses overturned the significance of nearly all published findings and found significant opposite effects in about one fifth."
+      },
+      {
+       "speaker": "A",
+       "text": "An independent AI evaluator ranked the neutral analyses above the published ones, and showing agents the original article pulled their estimates toward the published ones."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway is that blinding analysts matters, and ordinary reanalyses may overstate robustness."
+      }
+     ]
+    },
+    {
+     "title": "When More Advice Is Worse",
+     "url": "https://arxiv.org/abs/2612.34306",
+     "fulltext": "https://arxiv.org/pdf/2612.34306",
+     "date": "2026-12-21",
+     "desc": "Theory paper on consulting several potentially misaligned AI advisers: a second opinion can destroy the entire value of the first when advisers can pool evidence, even if each is more likely aligned than not, while isolating advisers prevents the loss. [arXiv econ.TH, submitted 2026-12-21]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "I'm Alex, and this is based on the abstract of When More Advice Is Worse."
+      },
+      {
+       "speaker": "B",
+       "text": "I'm Sam. The question: can you protect yourself from a possibly misaligned AI by asking a second one?"
+      },
+      {
+       "speaker": "A",
+       "text": "The author studies the payoff a decision maker can guarantee when misaligned advisers can pool their evidence."
+      },
+      {
+       "speaker": "B",
+       "text": "Surprisingly, a second opinion can destroy the entire value of the first, even when each adviser is more likely aligned than not. The information that makes a truthful second adviser useful also lets two misaligned ones make their reports jointly uninformative."
+      },
+      {
+       "speaker": "A",
+       "text": "Isolating the advisers prevents this loss, and adding advisers never hurts if the original advisers' access to evidence is unchanged."
+      },
+      {
+       "speaker": "B",
+       "text": "Under pooling, you may even be better off if all advisers run the same test than independent ones."
+      },
+      {
+       "speaker": "A",
+       "text": "And sequential consultation preserves earlier opinions, but unlimited sequential consultation may be worth less than a handful of isolated advisers."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: how advisers are separated matters more than how many you have."
+      }
+     ]
+    },
+    {
+     "title": "Self-Confirming Similarity: Identification and Excess Cooperation Among AI Agents",
+     "url": "https://arxiv.org/abs/2612.38196",
+     "fulltext": "https://arxiv.org/pdf/2612.38196",
+     "date": "2026-12-23",
+     "desc": "Game-theory paper showing that copies of one AI model can sustain cooperation in one-shot dilemmas through beliefs about partner similarity that outcome data cannot discipline, and bounding excess cooperation by how concentrated behaviour is across lineages; includes preliminary experiments with two language models. [arXiv cs.GT, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here, working from the abstract of Self-Confirming Similarity."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam. Copies of one AI model increasingly meet in strategic settings, and they can cooperate in one-shot dilemmas if each believes its partner's play moves with its own."
+      },
+      {
+       "speaker": "A",
+       "text": "The question is whether play itself can discipline that belief. The authors show it often can't: a copy is observationally equivalent to a stranger who plays the same policy, so in a behavioural monoculture every similarity belief is self-confirming."
+      },
+      {
+       "speaker": "B",
+       "text": "Their main results are for two-by-two games. Excess cooperation over the correct-belief benchmark is bounded by the concentration of behaviour across lineages, in the limit by a Herfindahl index of behavioural groups."
+      },
+      {
+       "speaker": "A",
+       "text": "They also cover the incentives to probe, and report preliminary experiments with two language models."
+      },
+      {
+       "speaker": "B",
+       "text": "The paper also shows that when lineages observing the same data hold the same belief, behavioural clones must share the same objective, so long-run excess cooperation is bounded by how concentrated objectives are across lineages."
+      },
+      {
+       "speaker": "A",
+       "text": "They further cover richer output channels, sharp rates of identification, and strategic complements under large noise, all in a theory setting."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: when AI agents are all alike, cooperation among them can persist without evidence supporting it. We are working from the abstract only, so details may differ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+     "url": "https://arxiv.org/abs/2612.37911",
+     "fulltext": "https://arxiv.org/pdf/2612.37911",
+     "date": "2026-12-22",
+     "desc": "A multi-agent LLM pipeline from Bloomberg authors that routes through pricing agents looking at ever-broader cohorts of bonds and adapts its lookback window to market conditions. On TRACE trades from February to May 2026, after the models' training cutoffs, it generally beats LightGBM, Chronos-2 and a single-agent LLM, most for the least-liquid bonds. [arXiv cs.AI, submitted 2026-12-22]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. This explainer is based on the abstract of SHARP, a paper on pricing corporate bonds with LLM agents."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam. Bond pricing is hard because liquidity varies hugely and prices react to volatility."
+      },
+      {
+       "speaker": "A",
+       "text": "SHARP is a multi-agent pipeline. A hierarchy of pricing agents looks at trades from progressively broader cohorts of bonds and stops when an agent's confidence crosses a threshold. Each agent also picks its own lookback window and time-decay based on trade density and market conditions."
+      },
+      {
+       "speaker": "B",
+       "text": "Agents write structured chain of thought, declaring numerical intermediates before the final prediction, and use past errors for online calibration."
+      },
+      {
+       "speaker": "A",
+       "text": "They test on TRACE corporate bond trades from February to May 2026, all after the models' training cutoffs."
+      },
+      {
+       "speaker": "B",
+       "text": "SHARP generally beats LightGBM, Chronos-2, a single-agent LLM and the last trade. Gains are largest for the least-liquid bonds, and against LightGBM in the volatile period."
+      },
+      {
+       "speaker": "A",
+       "text": "It also leaves a trace of evidence and calculations for each price."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: structured agents may help most where data is thinnest."
+      }
+     ]
+    },
+    {
+     "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+     "url": "https://arxiv.org/abs/2612.39317",
+     "fulltext": "https://arxiv.org/pdf/2612.39317",
+     "date": "2026-12-22",
+     "desc": "A benchmark of 84,305 instances across 30 economies and 11 industries for default prediction, cross-environment transfer and credit reports. Zero-shot LLMs reach ROC-AUC of 0.755-0.804, but seven of ten detect fewer than a quarter of defaults at a 0.5 threshold, and the best letter-grade agreement is 35.71%. [arXiv q-fin.RM, submitted 2026-12-22]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "I'm Alex, and this is based on the abstract of DeepCreditBench."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam. It's a benchmark for whether models can make and justify corporate credit judgments."
+      },
+      {
+       "speaker": "A",
+       "text": "It has three tiers: multi-horizon default prediction, cross-environment evaluation, and analytical credit reports, with eighty-four thousand three hundred five instances across thirty economies, eleven industries and three macro regimes."
+      },
+      {
+       "speaker": "B",
+       "text": "They test five supervised machine learning baselines and ten large language models."
+      },
+      {
+       "speaker": "A",
+       "text": "Zero-shot LLMs get ROC-AUCs of point seven five five to point eight oh four, yet seven of ten catch fewer than a quarter of defaults at a point five threshold."
+      },
+      {
+       "speaker": "B",
+       "text": "In credit reports, the best exact agreement with reference letter grades is thirty-five point seven one percent, versus twenty-seven percent for always guessing BBB. And for rating migration, no model beats constantly predicting a downgrade."
+      },
+      {
+       "speaker": "A",
+       "text": "The benchmark also compares probability of default estimates and ratings against model-based references from the National University of Singapore Credit Research Initiative, and transfer performance varies with the target environment and the availability of local training labels."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors note that predicted default probabilities often diverge from the reference values, which motivates judging both the numbers and the explanations behind them."
+      },
+      {
+       "speaker": "A",
+       "text": "So the takeaway: decent ranking ability, weak calibrated credit judgment. Data and code are to be released. This summary is based on the abstract only."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+     "date": "2026-12-24",
+     "desc": "Bank of Japan Governor Kazuo Ueda said AI will be among the factors shaping how quickly the bank raises rates, with AI demand pushing up prices of durable goods in the short term while productivity gains could eventually restrain inflation. He gave no date for the next hike after last week's move to about 1.5%. [Bloomberg, published 2026-12-24]"
+    },
+    {
+     "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+     "date": "2026-12-23",
+     "desc": "SK Hynix plans to put about $10 billion (13.4 trillion won) into an externally managed AI and semiconductor fund, paid in during 2027, using cash from the AI memory boom; it is not a plant-building budget and the outside manager is not yet chosen. [Bloomberg, published 2026-12-23]"
+    },
+    {
+     "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+     "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+     "fulltext": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+     "date": "2026-12-23",
+     "desc": "The Times reports that chief executives are re-examining corporate structures, with middle managers the most exposed as AI takes over coordination work. Only the opening framing was verifiable from the feed teaser. [NYT, published 2026-12-23]"
+    },
+    {
+     "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+     "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+     "fulltext": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+     "date": "2026-12-24",
+     "desc": "US share buybacks are on track for a record of about $1.2 trillion even as AI capital spending surges, because chipmakers and hardware companies have replaced a decline in repurchases by Big Tech hyperscalers. [Financial Times, published 2026-12-24]"
+    },
+    {
+     "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+     "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+     "fulltext": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+     "date": "2026-12-23",
+     "desc": "The Journal reports that, according to independent researchers, autonomous systems are writing code and managing operations faster than humans can oversee them. [WSJ, published 2026-12-23]"
+    },
+    {
+     "title": "How AI Is Changing KPMG's Auditing Process",
+     "url": "https://www.wsj.com/cfo-journal/how-ai-is-changing-kpmgs-auditing-process-0df6bedf",
+     "fulltext": "https://www.wsj.com/cfo-journal/how-ai-is-changing-kpmgs-auditing-process-0df6bedf",
+     "date": "2026-12-23",
+     "desc": "A CFO Journal piece on how KPMG is applying AI in its audit work; details beyond the headline were not available. [WSJ, published 2026-12-23]"
+    },
+    {
+     "title": "U.S. Stocks Rise as AI Optimism Returns",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+     "fulltext": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+     "date": "2026-12-23",
+     "desc": "US stocks rose as traders set aside rate and inflation worries and returned to artificial-intelligence bets. [WSJ, published 2026-12-23]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the Daily AI Research Digest for December twenty-fourth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: AI and young workers, a theory of vanishing wage work, bond pricing with LLM agents, and a few market stories."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a new arXiv paper, The Missing First Rung. It finds workers aged twenty to twenty-four are a fifth scarcer, relative to mid-career workers, in the most AI-used occupations, versus six percent where there's no measured AI use."
+  },
+  {
+   "speaker": "B",
+   "text": "But the timing is interesting: more than half of that drop came early, before the effects of ChatGPT could plausibly show up, and the author says the data can't rule out remote work or other causes."
+  },
+  {
+   "speaker": "A",
+   "text": "A related paper, Adversarial Hiring, looks at firms. Using data on nearly ten thousand firms, it finds applicant AI erodes the signal in resumes, and firms respond with referrals, credentials and tougher interviews. The authors say that explains a fifth of the entry-level hiring slowdown since twenty twenty-three."
+  },
+  {
+   "speaker": "B",
+   "text": "On the theory side, AI and the Labor Bubble argues wage employment can rise with automation and only fall when automation is nearly complete. In their calibration, wage employment keeps growing until about ninety-one percent of tasks are automated."
+  },
+  {
+   "speaker": "A",
+   "text": "Another one I liked: When More Advice Is Worse. Asking a second AI adviser can destroy the value of the first if they can pool evidence. Keeping advisers isolated prevents it."
+  },
+  {
+   "speaker": "B",
+   "text": "And a methods paper used blinded AI agents to reanalyse a hundred sixty-six studies. Ninety-two percent of published results were significant at five percent, versus sixty-eight percent for the agents' neutral analyses."
+  },
+  {
+   "speaker": "A",
+   "text": "In finance, Bloomberg researchers introduced SHARP, a multi-agent LLM system for corporate bond pricing. It generally beat LightGBM and other baselines on trades after the models' training cutoffs, especially for illiquid bonds."
+  },
+  {
+   "speaker": "B",
+   "text": "Meanwhile DeepCreditBench is a sobering counterpoint: zero-shot LLMs rank defaults decently, but seven of ten catch fewer than a quarter of actual defaults at a standard threshold."
+  },
+  {
+   "speaker": "A",
+   "text": "In the news, Bank of Japan Governor Ueda said AI will be a key factor in the pace and timing of rate hikes, with AI demand lifting some prices now and productivity possibly restraining inflation later."
+  },
+  {
+   "speaker": "B",
+   "text": "Also, SK Hynix plans to commit about ten billion dollars to an externally managed AI and chip fund next year, and the Financial Times reports record buybacks of about one point two trillion dollars, with chipmakers filling in for hyperscalers."
+  },
+  {
+   "speaker": "A",
+   "text": "That's it for today. Find the full archive on the web page linked in the email. Happy holidays, and thanks for listening."
+  }
+ ],
+ "footnote": "Window: 2026-12-23 (last run) → 2026-12-24. Scripted sources were all reached; the SSRN web searches were not run this time. News summaries rest on feed teasers and web search because article pages are paywalled; podcast scripts are based on abstracts."
+}
