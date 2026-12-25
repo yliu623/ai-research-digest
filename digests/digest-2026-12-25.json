@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-25",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+     "url": "https://arxiv.org/abs/2612.40417",
+     "fulltext": "https://arxiv.org/pdf/2612.40417",
+     "date": "2026-12-24",
+     "desc": "Using a day-by-day archive of the Artificial Analysis Intelligence Index, the paper finds that models released after a benchmark enters the index score about 0.37 standard deviations higher on it than comparable models, an effect confined to reasoning models; whether the index causes the rise is not identified. [arXiv econ.GN, submitted 2026-12-24]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper asks whether AI developers train for the benchmarks that a popular leaderboard rewards. It's a Goodhart's law question applied to frontier AI models."
+      },
+      {
+       "speaker": "B",
+       "text": "This is a market where buyers can't easily judge a model themselves, so composite indices matter. The authors use the Artificial Analysis Intelligence Index, and note this summary is based on the abstract only."
+      },
+      {
+       "speaker": "A",
+       "text": "They recover the index composition day by day and study ten benchmarks that entered it in four revisions during 2025 and 2026."
+      },
+      {
+       "speaker": "B",
+       "text": "The headline: comparing models of the same general capability, models released after a benchmark enters the index score about 0.37 standard deviations higher on it, relative to benchmarks whose index status did not change. The interval runs from 0.28 to 0.47."
+      },
+      {
+       "speaker": "A",
+       "text": "And the rise is absent before inclusion, holds within models and model families, and is confined to reasoning models."
+      },
+      {
+       "speaker": "B",
+       "text": "So does the index cause it?"
+      },
+      {
+       "speaker": "A",
+       "text": "The authors say that is not identified. The alternative is that new benchmarks simply improve quickly anyway. Net of young benchmarks that no index rewards, the effect is small and insignificant. Net of benchmarks that no developer reports, it is about 0.4."
+      },
+      {
+       "speaker": "B",
+       "text": "So the evidence is suggestive, not conclusive, and part of it rests on two frontier math benchmarks near their floor."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: leaderboard design may steer what AI labs optimize, which matters for anyone reading benchmark scores as a measure of real capability."
+      }
+     ]
+    },
+    {
+     "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea",
+     "url": "https://arxiv.org/abs/2612.40114",
+     "fulltext": "https://arxiv.org/pdf/2612.40114",
+     "date": "2026-12-24",
+     "desc": "Using 20 waves of Korea's Local Area Labor Force Survey (2016–2026), the paper finds the youth employment share fell 1.08 percentage points more in occupations one standard deviation higher in AI exposure, with prime-age employment changes, not youth headcount, accounting for most of the decline. [arXiv econ.GN, submitted 2026-12-24]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "A common worry is that AI is squeezing young workers out of exposed jobs. This paper looks at Korea and warns that a falling youth share can be misleading. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Why misleading?"
+      },
+      {
+       "speaker": "A",
+       "text": "Because shares depend on both groups. In 2016 Korean wage earners aged 35 to 54 were less likely to hold a college degree than those 20 to 29, 52.5 percent versus 59.6. By 2026 that reversed, 71.0 versus 63.4."
+      },
+      {
+       "speaker": "B",
+       "text": "So prime-age workers have become better educated and may be competing more successfully in the same occupations."
+      },
+      {
+       "speaker": "A",
+       "text": "What do they find?"
+      },
+      {
+       "speaker": "B",
+       "text": "Comparing 2021 to 2022 with 2023 through early 2026, occupations one standard deviation higher on AI exposure saw a 1.08 percentage point larger decline in the youth share."
+      },
+      {
+       "speaker": "A",
+       "text": "But a decomposition shows prime-age employment contributed minus 1.19 points of that, while youth employment contributed plus 0.11. The estimate of the youth headcount effect itself is very imprecise."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: a falling youth share in AI-exposed jobs doesn't by itself show AI is displacing young workers. Changes in prime-age employment may be doing most of the work."
+      }
+     ]
+    },
+    {
+     "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models",
+     "url": "https://arxiv.org/abs/2612.39990",
+     "fulltext": "https://arxiv.org/pdf/2612.39990",
+     "date": "2026-12-23",
+     "desc": "The paper shows that simulation-based deep learning solvers for dynamic economic models can reach small Euler errors yet converge to suboptimal allocations or biased structural estimates, and proposes built-in constraints, nonlinear least squares training and a Newton-step correction. [arXiv econ.GN, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Economists increasingly solve complex dynamic models with neural networks. This paper asks how much you can trust those solutions. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "What's the core concern?"
+      },
+      {
+       "speaker": "A",
+       "text": "These solvers train on a model's first-order conditions, and small errors in those conditions are the main evidence of accuracy. The authors ask how small they must be for economic conclusions to be reliable."
+      },
+      {
+       "speaker": "B",
+       "text": "Their answer is that standard training can give small Euler errors while still converging to suboptimal allocations, missing occasionally binding constraints, and misplacing long-run levels."
+      },
+      {
+       "speaker": "A",
+       "text": "There's a second problem when one network solves a model across many parameter values."
+      },
+      {
+       "speaker": "B",
+       "text": "Right, it can understate how outcomes respond to parameters. Structural estimates are then biased, and in a robustness analysis the least accurate estimate can look the most robust."
+      },
+      {
+       "speaker": "A",
+       "text": "The fix?"
+      },
+      {
+       "speaker": "B",
+       "text": "Build constraints directly into the network, train by nonlinear least squares, and apply one Newton step to the policy, which also estimates the error it removes."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: deep learning can solve models beyond conventional methods, but you need checks and repairs before trusting the economics."
+      }
+     ]
+    },
+    {
+     "title": "Generative AI in diplomacy: Evidence from the United Nations",
+     "url": "https://arxiv.org/abs/2612.38665",
+     "fulltext": "https://arxiv.org/pdf/2612.38665",
+     "date": "2026-12-23",
+     "desc": "Scoring over 11,000 UN national statements (2022–2026) with two AI detectors, the paper finds 43–53 percent were flagged as containing some AI-generated text in 2026, with prevalence highest among countries with fewer diplomats and lower per-capita income. [arXiv econ.GN, submitted 2026-12-23]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "How much of what diplomats say at the United Nations is now written with generative AI? This paper tries to measure it. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "How?"
+      },
+      {
+       "speaker": "A",
+       "text": "They score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero."
+      },
+      {
+       "speaker": "B",
+       "text": "And the result?"
+      },
+      {
+       "speaker": "A",
+       "text": "Before ChatGPT's release the detectors flag none. In 2026 they flag between 43 and 53 percent of statements as containing at least some AI-generated text."
+      },
+      {
+       "speaker": "B",
+       "text": "Who uses it most?"
+      },
+      {
+       "speaker": "A",
+       "text": "Countries with fewer diplomats and low per-capita income. It's lowest among major powers and in jointly negotiated resolutions."
+      },
+      {
+       "speaker": "B",
+       "text": "Does it make everyone sound the same?"
+      },
+      {
+       "speaker": "A",
+       "text": "Flagged statements use longer words, more nominalizations and shorter sentences than other statements by the same country, but the authors don't find strong evidence that content is homogenized."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: AI-assisted drafting may help resource-poor delegations compensate for limited staff, with implications for participation and signaling in multilateral diplomacy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "The Aggregated Equity Risk Premium",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.01613",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.01613",
+     "date": "2026-12-24",
+     "desc": "A bottom-up deep-learning combination forecast averages stock-level return predictions from neural networks of varying complexity and achieves a 2.74% out-of-sample R-squared for the equity risk premium over 2000–2021, with a market-timing strategy more than doubling buy-and-hold net cumulative return. [Management Science, published online 2026-12-24]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This Management Science paper predicts the overall stock market premium by starting from individual stocks. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Why bottom-up?"
+      },
+      {
+       "speaker": "A",
+       "text": "Traditional approaches aggregate firm-level predictors first and then forecast, which throws away the conditional variation that makes firm-level prediction powerful."
+      },
+      {
+       "speaker": "B",
+       "text": "So what do they build?"
+      },
+      {
+       "speaker": "A",
+       "text": "A deep-learning combination forecast. It averages stock-level return predictions from neural networks of varying complexity, trained on firm characteristics published after the original studies plus macroeconomic variables."
+      },
+      {
+       "speaker": "B",
+       "text": "And the performance?"
+      },
+      {
+       "speaker": "A",
+       "text": "An out-of-sample R-squared of 2.74 percent from 2000 to 2021, a period when standard aggregate predictors and their combinations largely fail to beat the historical average."
+      },
+      {
+       "speaker": "B",
+       "text": "Is it useful to investors?"
+      },
+      {
+       "speaker": "A",
+       "text": "A simple market-timing strategy based on it yields a net cumulative return more than double buy-and-hold, with gains concentrated during downturns and high-friction regimes."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: aggregating predictions rather than predictors makes deep learning noticeably more useful for forecasting the market."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Trump set to impose export controls on AI chips to China",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+     "fulltext": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+     "date": "2026-12-24",
+     "desc": "President Trump says he will not veto legislation imposing export controls on AI chips to China, even though he says it will cause lots of problems amid a fragile trade truce; the FT separately asks whether this is the end for Nvidia in China. [Financial Times, published 2026-12-24]"
+    },
+    {
+     "title": "How Super Micro, Nvidia's Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+     "fulltext": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+     "date": "2026-12-24",
+     "desc": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers. [NYT, published 2026-12-24]"
+    },
+    {
+     "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+     "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
+     "fulltext": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
+     "date": "2026-12-24",
+     "desc": "Megaspeed, a data-center company once partnered with Nvidia, faces criminal charges in Singapore and is also under investigation by US authorities over suspected chip smuggling. [WSJ, published 2026-12-24]"
+    },
+    {
+     "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+     "url": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+     "fulltext": "https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd",
+     "date": "2026-12-24",
+     "desc": "The world's second-largest memory-chip maker will put $10 billion into an AI and semiconductor fund next year, a sign of confidence in the sector behind its record profits. [WSJ, published 2026-12-24]"
+    },
+    {
+     "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
+     "url": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029",
+     "fulltext": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029",
+     "date": "2026-12-24",
+     "desc": "Bank of Japan Governor Kazuo Ueda stressed the importance of AI in policymaking as attention turns to the timing of the next rate hike, after the BOJ lifted its policy rate to a 31-year high last week. [WSJ, published 2026-12-24]"
+    },
+    {
+     "title": "Google Bets on AI Chips With Search Revenue Under Pressure",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+     "fulltext": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+     "date": "2026-12-24",
+     "desc": "Alphabet is looking for sales growth in AI chips while AI threatens its advertising business. [Bloomberg, published 2026-12-24]"
+    },
+    {
+     "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+     "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+     "fulltext": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+     "date": "2026-12-25",
+     "desc": "A NYT writer used an AI shopping agent from the start-up Instinct for gift ideas and delivery timing; it got many things right, though even the agent recommends keeping credit card details private. [NYT, published 2026-12-25]"
+    },
+    {
+     "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+     "fulltext": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+     "date": "2026-12-25",
+     "desc": "Amazon is partnering with AI agent Instinct to recommend its products and is discussing tie-ins with Meta and OpenAI, despite the threat such assistants pose to its advertising revenue. [Financial Times, published 2026-12-25]"
+    },
+    {
+     "title": "Thailand's Trade Deficit, Import Growth Hit Records on AI Boom",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-25/thailand-s-trade-deficit-import-growth-hit-records-on-ai-boom",
+     "date": "2026-12-25",
+     "desc": "Thailand's trade deficit hit an all-time high for a second straight month and imports grew at a record pace, reflecting how the global AI investment boom is reshaping the country's trade flows. [Bloomberg, published 2026-12-25]"
+    },
+    {
+     "title": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
+     "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+     "fulltext": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+     "date": "2026-12-25",
+     "desc": "A stalled SB Energy listing complicates how Masayoshi Son will bankroll his $500 billion Ohio data center project. [Bloomberg, published 2026-12-25]"
+    },
+    {
+     "title": "'Hacking has been democratised': banks face onslaught of AI-assisted attacks",
+     "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+     "fulltext": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b",
+     "date": "2026-12-25",
+     "desc": "Financial institutions are under particularly intense fire from AI-assisted cyber attacks amid soaring corporate breaches, because of the money they hold. [Financial Times, published 2026-12-25]"
+    },
+    {
+     "title": "China's robot takeover",
+     "url": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+     "fulltext": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11",
+     "date": "2026-12-24",
+     "desc": "Beijing is betting heavily on robotics, but concerns of a bubble are emerging. [Financial Times, published 2026-12-24]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, and Merry Christmas. This is the Daily AI Research Digest for December 25th, 2026. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today: new papers on AI benchmarks, young workers, and neural-network economics, plus a lot of news on chips and money."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a new arXiv economics paper on AI leaderboards. The authors study whether developers optimize for benchmarks once a popular index, Artificial Analysis, starts rewarding them."
+  },
+  {
+   "speaker": "B",
+   "text": "What did they find?"
+  },
+  {
+   "speaker": "A",
+   "text": "Models released after a benchmark enters the index score about 0.37 standard deviations higher on it than comparable models, and the effect is confined to reasoning models. But the authors say they can't prove the index causes it."
+  },
+  {
+   "speaker": "B",
+   "text": "Next, a Korean labor market paper. The youth share of employment fell about one point more in AI-exposed occupations after 2023."
+  },
+  {
+   "speaker": "A",
+   "text": "But the decomposition shows prime-age employment changes did most of the work, and prime-age workers have become better educated. So the falling share doesn't clearly mean AI is displacing the young."
+  },
+  {
+   "speaker": "B",
+   "text": "A caution I like. There's also a Management Science paper on forecasting the equity risk premium with deep learning from the bottom up."
+  },
+  {
+   "speaker": "A",
+   "text": "Right. It averages neural network predictions across individual stocks and gets an out-of-sample R-squared of 2.74 percent from 2000 to 2021, while a simple timing strategy more than doubles the buy-and-hold return."
+  },
+  {
+   "speaker": "B",
+   "text": "And one for economic modelers: deep learning solvers for dynamic models can show small errors yet land on wrong allocations, so the authors propose constraints and a Newton step to repair them."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the news. The New York Times reports that Super Micro has been pulled into investigations of 2.5 billion dollars in sales of servers and restricted chips to Chinese buyers."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Wall Street Journal says Megaspeed, once an Nvidia partner, faces criminal charges in Singapore. Meanwhile the Financial Times reports President Trump says he won't veto legislation imposing export controls on AI chips to China."
+  },
+  {
+   "speaker": "A",
+   "text": "On the money side, SK Hynix will put 10 billion dollars into an AI and semiconductor fund, and Bloomberg reports Thailand's trade deficit and imports hit records because of the AI boom."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg also says Masayoshi Son's 500 billion dollar Ohio data center plan is complicated by a paused SB Energy IPO."
+  },
+  {
+   "speaker": "A",
+   "text": "On the consumer side, a New York Times writer had an AI agent do holiday shopping, and the Financial Times says Amazon is partnering with the agent Instinct despite the threat to its ad revenue."
+  },
+  {
+   "speaker": "B",
+   "text": "And the Financial Times reports banks face an onslaught of AI-assisted cyber attacks."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest. Full details and the archive are on the web page. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "Happy holidays, everyone."
+  }
+ ],
+ "footnote": "Window: 2026-12-24 (last run) → 2026-12-25. SSRN searches returned no postings with a verifiable in-window date, so no SSRN items this run. No forwarded newsletters in the window. All other sources reached."
+}
