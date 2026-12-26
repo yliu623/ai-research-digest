@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-26",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+     "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+     "fulltext": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+     "date": "2026-12-25",
+     "desc": "Multimanager hedge funds such as Balyasny, Hudson Bay and Walleye were caught off guard by this year's AI-driven market swings, though they tell investors they are adjusting their approach. [WSJ, published 2026-12-25]"
+    },
+    {
+     "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+     "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+     "fulltext": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+     "date": "2026-12-25",
+     "desc": "The Journal argues Apple's disciplined approach to AI investment, share buybacks and day-to-day spending has set it apart from rivals, and investors have rewarded it. [WSJ, published 2026-12-25]"
+    },
+    {
+     "title": "Small businesses fuel rise in AI slop on the high street",
+     "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+     "fulltext": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+     "date": "2026-12-25",
+     "desc": "Surveys indicate more small businesses are using generative AI for promotional material, while customers increasingly react badly to it. [Financial Times, published 2026-12-25]"
+    },
+    {
+     "title": "Mexico’s drive to build a chip sector on back of AI boom",
+     "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+     "fulltext": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
+     "date": "2026-12-26",
+     "desc": "US AI infrastructure spending is driving a surge in Mexican tech exports, and Mexico wants a larger share of the rewards by building a chip sector. [Financial Times, published 2026-12-26]"
+    },
+    {
+     "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+     "date": "2026-12-26",
+     "desc": "China plans to accelerate rules supporting the use of legally obtained data for AI training and inference, according to state broadcaster CCTV on Saturday. [Bloomberg, published 2026-12-26]"
+    },
+    {
+     "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+     "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+     "fulltext": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+     "date": "2026-12-25",
+     "desc": "The war is forcing the UAE and other Gulf states to defend their emerging AI infrastructure, while shifting US politics around access to American technology adds a further test. [NYT, published 2026-12-25]"
+    },
+    {
+     "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+     "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+     "fulltext": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+     "date": "2026-12-25",
+     "desc": "The Times reports on a US congressional chip crackdown that could buy time in the AI race with China; the feed gave only the headline. [NYT, published 2026-12-25]"
+    },
+    {
+     "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+     "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+     "fulltext": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+     "date": "2026-12-25",
+     "desc": "The Times describes China's use of spies, front companies and smugglers to obtain Taiwan's chips, including Nvidia products; the feed gave only the headline. [NYT, published 2026-12-25]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello and welcome to the Daily AI Research Digest for December twenty-sixth, twenty twenty-six. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. No new papers cleared our bar today, so this is a news-only edition, all about money, chips and markets."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with finance. The Wall Street Journal reports that multimanager hedge funds like Balyasny, Hudson Bay and Walleye were caught off guard by this year's AI-driven market swings."
+  },
+  {
+   "speaker": "B",
+   "text": "Funds built to be weatherproof still got hit. They tell investors they're responding, but it shows how much AI sentiment now moves the whole market."
+  },
+  {
+   "speaker": "A",
+   "text": "Also from the Journal, a contrast. Apple, it says, thought differently about AI investment, buybacks and day-to-day spending, and investors rewarded that discipline."
+  },
+  {
+   "speaker": "B",
+   "text": "So in a year when many firms were punished for volatility, restraint paid off for one of the biggest companies."
+  },
+  {
+   "speaker": "A",
+   "text": "Now to the chip supply chain. The New York Times has a piece on a US congressional chip crackdown that could buy time in the AI race with China."
+  },
+  {
+   "speaker": "B",
+   "text": "The Times also reports that China is using spies, front companies and smugglers to hunt for Taiwan's chips, including Nvidia products. Chips are clearly a strategic good now."
+  },
+  {
+   "speaker": "A",
+   "text": "And another Times story says the war is forcing the United Arab Emirates and other Gulf states to defend their emerging AI infrastructure, while US politics around access to American technology shifts."
+  },
+  {
+   "speaker": "B",
+   "text": "So data centers in the Gulf now carry geopolitical risk, not just construction cost."
+  },
+  {
+   "speaker": "A",
+   "text": "The Financial Times looks at Mexico. US infrastructure spending is fuelling a surge in Mexican tech exports, and the country wants a bigger share of the rewards by building its own chip sector."
+  },
+  {
+   "speaker": "B",
+   "text": "A good example of the AI boom spreading through supply chains."
+  },
+  {
+   "speaker": "A",
+   "text": "From Bloomberg, China plans to speed up rules that support using legally obtained data for AI training and inference, according to state broadcaster CCTV."
+  },
+  {
+   "speaker": "B",
+   "text": "Data is an input, and rules about it shape who can build models."
+  },
+  {
+   "speaker": "A",
+   "text": "Finally, the Financial Times reports that more small businesses are using generative AI for promotional material, but surveys suggest customers increasingly dislike it."
+  },
+  {
+   "speaker": "B",
+   "text": "A reminder that cheap production doesn't always mean customer approval."
+  },
+  {
+   "speaker": "A",
+   "text": "That's the digest for today. Find the full list and the archive on the web page linked in your email."
+  },
+  {
+   "speaker": "B",
+   "text": "Thanks for listening, and see you next time."
+  }
+ ],
+ "footnote": "Window: 2026-12-25 (last run) → 2026-12-26. No new papers qualified; no SSRN papers with a verified in-window posting date were found. News summaries are based on feed teasers; the NYT and FT search domains were not searchable, so details are limited to the teasers."
+}
