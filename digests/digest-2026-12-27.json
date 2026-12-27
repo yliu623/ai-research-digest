@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-27",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": []
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": []
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+     "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+     "fulltext": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+     "date": "2026-12-27",
+     "desc": "Stock analysts are betting on a reshuffled set of AI-linked winners for 2027, favoring Amazon and Alphabet but also SpaceX and Oracle over the old Magnificent Seven framing. [WSJ, published 2026-12-27]"
+    },
+    {
+     "title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
+     "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+     "fulltext": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+     "date": "2026-12-27",
+     "desc": "A WSJ careers piece asks why junior employees are losing ground on pay even as AI tools help them get more done, a question about how AI productivity gains are shared in the labor market. [WSJ, published 2026-12-27]"
+    },
+    {
+     "title": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+     "date": "2026-12-27",
+     "desc": "SK Hynix began mass-producing its next-generation HBM4E high-bandwidth memory ahead of schedule as it competes with Samsung to supply makers of AI accelerators. [Bloomberg, published 2026-12-27]"
+    },
+    {
+     "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+     "date": "2026-12-27",
+     "desc": "China's industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, per the National Bureau of Statistics, on sustained demand for AI-related equipment. [Bloomberg, published 2026-12-27]"
+    },
+    {
+     "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+     "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc",
+     "fulltext": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc",
+     "date": "2026-12-27",
+     "desc": "Defensive value stocks have outperformed growth by the widest margin in decades this year as the AI-driven rally has unwound. [Financial Times, published 2026-12-27]"
+    },
+    {
+     "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+     "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+     "fulltext": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+     "date": "2026-12-27",
+     "desc": "A year-end FT look at how businesses boasted about AI use, from monitoring livestock to improving staff relations. [Financial Times, published 2026-12-27]"
+    },
+    {
+     "title": "EU refuses to surrender frontier AI race to US and China",
+     "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+     "fulltext": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+     "date": "2026-12-27",
+     "desc": "The EU is pressing to stay in the frontier AI race, though some warn that focusing on applications risks repeating Europe's experience with cloud computing. [Financial Times, published 2026-12-27]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Good morning, this is your Daily AI Research Digest for December twenty-seventh, twenty twenty-six. It's a quiet weekend with no new papers that cleared our bar, so today is all news."
+  },
+  {
+   "speaker": "B",
+   "text": "Right, seven stories, mostly about markets, chips and jobs."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with markets. The Financial Times reports that Wall Street's value stocks have beaten growth by the widest margin in decades, as the AI rally has unwound."
+  },
+  {
+   "speaker": "B",
+   "text": "That's a big reversal. And the Wall Journal has a related piece: analysts are now crowning a different set of AI giants for twenty twenty-seven, favoring Amazon and Alphabet, but also SpaceX and Oracle, rather than the old Magnificent Seven grouping."
+  },
+  {
+   "speaker": "A",
+   "text": "On the hardware side, Bloomberg says SK Hynix has started mass production of its next-generation HBM4E memory ahead of schedule, in a race with Samsung to supply makers of AI accelerators."
+  },
+  {
+   "speaker": "B",
+   "text": "And demand for that equipment is showing up in the macro data. China's industrial profits rose fourteen point eight percent in the first eleven months of the year, with Bloomberg pointing to sustained demand for AI-related equipment."
+  },
+  {
+   "speaker": "A",
+   "text": "On labor, the Wall Street Journal asks why junior hires are losing ground on pay even though AI is helping them do more."
+  },
+  {
+   "speaker": "B",
+   "text": "Worth watching, since it speaks to who captures AI's productivity gains."
+  },
+  {
+   "speaker": "A",
+   "text": "Two more from the Financial Times. One looks at how companies embraced AI this year, from cow monitoring to a chief vibes officer. The other says the EU refuses to give up the frontier AI race to the US and China, though some warn that focusing on applications could repeat Europe's cloud computing experience."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest for today. Find the full list and archive on the web page. Thanks for listening."
+  },
+  {
+   "speaker": "A",
+   "text": "See you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-26 (last run) → 2026-12-27. No new papers qualified this run. SSRN and Washington Post backfill searches were not run; WSJ search was unavailable. News summaries are based on feed teasers. No forwarded newsletters this run."
+}
