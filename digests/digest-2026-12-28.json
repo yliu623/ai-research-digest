@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-28",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "AI for Scientific Discovery: How Researchers Use Claude",
+     "url": "https://www.nber.org/papers/w36184",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36184/w36184.pdf",
+     "date": "2026-12-28",
+     "desc": "Analyzes 207,000 Claude and Claude Code research sessions plus a survey of 528 scientists; usage follows how well AI can theoretically perform each task, and about 40% of active users expect AI to carry out full research projects by 2030. [NBER w36184, issued 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today a new NBER working paper asks how scientists actually use AI. It looks at about two hundred seven thousand research sessions on Claude and Claude Code, plus a survey of five hundred twenty eight scientists. We're working from the abstract only, so we'll keep this short."
+      },
+      {
+       "speaker": "B",
+       "text": "So what did they find about who uses it? Relative to the number of researchers, usage is higher in the formal sciences like computer science, mathematics and statistics, and lower in health and lab based physical sciences."
+      },
+      {
+       "speaker": "A",
+       "text": "And by task? Scientists lean on it more for data analysis and writing, and less for generating ideas or gathering data."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors build a measure of how well AI could theoretically perform each research task. Usage tracks it closely: the twenty percent of tasks AI does best get two to four times as much usage as researchers' time on them would predict."
+      },
+      {
+       "speaker": "A",
+       "text": "They also build a simple model of how much AI could speed up discovery. Potential is highest in computer science and statistics, and lower in chemistry and biology, where physical work remains a bottleneck."
+      },
+      {
+       "speaker": "B",
+       "text": "One striking survey result: among researchers who actively use AI, about forty percent expect models to carry out full research projects on their own by twenty thirty. The takeaway is that AI's scientific impact looks uneven, following what the tools do well and where physical work gets in the way."
+      }
+     ]
+    },
+    {
+     "title": "When Does AI's Bitter Lesson Hold?",
+     "url": "https://www.nber.org/papers/w36172",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36172/w36172.pdf",
+     "date": "2026-12-28",
+     "desc": "Models when dropping expert rules in favor of learning pays off, finding that cheaper compute retires rules that err in rare contexts and that firms' records can delay the first drop. [NBER w36172, issued 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one asks a classic question from AI: when does Sutton's bitter lesson hold? The paper is an NBER working paper, and we're working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The bitter lesson says built-in knowledge helps AI at first but later hinders it. The authors ask exactly when that happens."
+      },
+      {
+       "speaker": "A",
+       "text": "Their logic is that expert rules work in ordinary contexts but can err in rare ones. When a rare context changes which signals matter, dropping the rule and learning its decision fixes the errors, while keeping the rule caps performance."
+      },
+      {
+       "speaker": "B",
+       "text": "Cheaper compute retires such rules, but not knowledge that applies in every context."
+      },
+      {
+       "speaker": "A",
+       "text": "There's an interesting firm-level wrinkle. A firm only sees what dropping a rule would gain by actually dropping it, so its records never correct its pessimism. Because of that, cheaper learning of one decision can actually delay the first drop."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: falling compute costs won't replace all human knowledge, and firms may be slower to adopt learning than the economics suggest."
+      }
+     ]
+    },
+    {
+     "title": "Data-Center Backlash and Political Risk to the AI Build-Out",
+     "url": "https://www.nber.org/papers/w36180",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36180/w36180.pdf",
+     "date": "2026-12-28",
+     "desc": "County board members in places weighing data centers were 24–38 percentage points less likely to seek re-election or lost primaries in 2026, moratoria were 11 times as common, and developers in those counties' stocks underperform. [NBER w36180, issued 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Next, a paper on political risk to the AI build-out: data center backlash. It's an NBER working paper, and we're working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The question is whether community opposition to data centers is costly for local politicians. The authors look at county boards that decide land use, comparing members' electoral prospects with other county officials' in matched counties with and without twenty twenty four to twenty twenty five data center proposals."
+      },
+      {
+       "speaker": "A",
+       "text": "The headline: members of counties entertaining data centers were twenty four to thirty eight percentage points less likely to seek re-election or lost primary votes in twenty twenty six."
+      },
+      {
+       "speaker": "B",
+       "text": "And boards facing voters adopted moratoria that year eleven times as often as others."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does that matter for markets? Moratorium counties hold significant shares of proposed capacity and the best remaining sites, and stocks of developers building there underperform."
+      },
+      {
+       "speaker": "B",
+       "text": "So the takeaway is that local politics is becoming a real constraint on where, and how fast, AI infrastructure gets built."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Investment Tournaments",
+     "url": "https://www.nber.org/papers/w36195",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36195/w36195.pdf",
+     "date": "2026-12-28",
+     "desc": "Models fiber and AI infrastructure races as tournaments; firms build almost three times the efficient stock, with each excess dollar wasting about 23 cents for fiber but 61 cents for fast-depreciating AI hardware. [NBER w36195, issued 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is Investment Tournaments, an NBER working paper. We're working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The idea is that infrastructure for transformational technologies, like fiber optic networks and AI computing capacity, gets built in waves. The authors model this as a tournament."
+      },
+      {
+       "speaker": "A",
+       "text": "Firms build capital to raise their chance of winning and to operate if they do, and capital can be reallocated between winners and losers."
+      },
+      {
+       "speaker": "B",
+       "text": "The key result is overbuilding: firms don't internalize that their investment lowers rivals' chances, so they build too much. Quantitatively, almost three times the efficient stock in both the fiber and AI races."
+      },
+      {
+       "speaker": "A",
+       "text": "But excess investment is a poor proxy for welfare loss. Fiber, a durable asset, is eventually put to use, so each excess dollar wastes about twenty three cents."
+      },
+      {
+       "speaker": "B",
+       "text": "AI hardware depreciates about seven times faster, so more wears out before the race ends, and each excess dollar wastes sixty one cents. The takeaway: the AI build-out may be more wasteful than the fiber boom, per dollar of overbuilding."
+      }
+     ]
+    },
+    {
+     "title": "The Limits of AI Trading",
+     "url": "https://www.nber.org/papers/w36170",
+     "fulltext": "https://www.nber.org/system/files/working_papers/w36170/w36170.pdf",
+     "date": "2026-12-28",
+     "desc": "Shows Q-learning AI traders herd toward the rational-expectations benchmark yet can underperform naive level-k human traders when supply volatility is high or human signal precision is outside an intermediate range. [NBER w36170, issued 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is called The Limits of AI Trading, from NBER. We're working from the abstract only, so this is a short take."
+      },
+      {
+       "speaker": "B",
+       "text": "The setup is a competitive financial market where AI traders learn from realized profits using Q-learning, while human traders use level-k reasoning to work out how prices are formed."
+      },
+      {
+       "speaker": "A",
+       "text": "First result: algorithmic herding. AI traders with different learning rates and exploration intensities may trade differently, but the average demand schedule implied by their policies converges to the rational expectations benchmark."
+      },
+      {
+       "speaker": "B",
+       "text": "But here's the twist. Pricing correctly doesn't guarantee better profits. Without private signals, the AI traders underperform even naive humans when supply volatility is high, or when human signal precision falls outside an intermediate range."
+      },
+      {
+       "speaker": "A",
+       "text": "There's also a training effect: training with less sophisticated humans reduces the AI traders' own sophistication."
+      },
+      {
+       "speaker": "B",
+       "text": "So the takeaway is that learning algorithms can look rational in aggregate and still lose money to simple human traders in some market conditions."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "AI Supply Chain Firms Crowd Hong Kong's Year-End IPO Rush",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
+     "date": "2026-12-28",
+     "desc": "Chip suppliers Alkaidsemi Technologies and XTX Technology lead a pack of Hong Kong IPOs in the year's final trading week. [Bloomberg, published 2026-12-28]"
+    },
+    {
+     "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+     "date": "2026-12-28",
+     "desc": "Singapore became the first country to bring criminal charges against Megaspeed International over the transfer of servers containing Nvidia AI chips, signaling a crackdown on chip diversion. [Bloomberg, published 2026-12-28]"
+    },
+    {
+     "title": "India's Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+     "date": "2026-12-28",
+     "desc": "India's long streak of annual equity gains is at risk as its appeal as a hedge against the AI trade fades. [Bloomberg, published 2026-12-28]"
+    },
+    {
+     "title": "OpenAI's rocky road to IPO",
+     "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+     "fulltext": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
+     "date": "2026-12-28",
+     "desc": "Investors say OpenAI must increase revenue substantially to justify a potential valuation of a trillion dollars or more. [Financial Times, published 2026-12-28]"
+    },
+    {
+     "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
+     "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
+     "fulltext": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836",
+     "date": "2026-12-28",
+     "desc": "Argues that old-school analog chips, whose use is growing fast in cars, medical devices and smartphones, offer a lower-risk way to gain AI exposure. [WSJ, published 2026-12-28]"
+    },
+    {
+     "title": "AI debt insurance cost surges to record level",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "fulltext": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "date": "2026-12-27",
+     "desc": "The cost of credit default swaps tied to AI-related debt has risen throughout the year, reaching new highs in recent weeks. [Financial Times, published 2026-12-27]"
+    },
+    {
+     "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+     "fulltext": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+     "date": "2026-12-27",
+     "desc": "President Trump said he will not sign legislation curbing China's access to AI chips; Bloomberg separately reports he won't block it, which weighed on US stock futures. [NYT, published 2026-12-27]"
+    },
+    {
+     "title": "Can America beat China in open AI models?",
+     "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+     "fulltext": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+     "date": "2026-12-27",
+     "desc": "Amazon, Nvidia and others are taking up the fight against Chinese open AI models. [The Economist, published 2026-12-27]"
+    }
+   ]
+  }
+ ],
+ "footnote": "Window: 2026-12-27 (last run) → 2026-12-28. No in-window SSRN papers could be date-verified, so none are included; NBER PDFs could not be read this run (podcasts are abstract-based). News summaries rest on feed teasers and are kept brief.",
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, I'm Alex, and this is the AI Research Digest for December twenty eighth, twenty twenty six. Today we have fresh NBER papers on how scientists use AI, AI trading, and the economics of the AI build-out, plus a busy day of markets news."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Let's start with the paper on scientific discovery. It's a new NBER working paper analyzing about two hundred seven thousand research sessions on Claude and Claude Code, plus a survey of five hundred twenty eight scientists."
+  },
+  {
+   "speaker": "A",
+   "text": "What stood out to me is that usage follows how well AI can theoretically perform each task. The twenty percent of tasks AI does best get two to four times the usage you'd predict from researchers' time. Usage is highest in computer science, math and statistics."
+  },
+  {
+   "speaker": "B",
+   "text": "And the survey is striking: about forty percent of active AI users expect models to carry out full research projects on their own by twenty thirty. But the authors say chemistry and biology have lower acceleration potential because physical work remains a bottleneck."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, finance. A paper called The Limits of AI Trading models AI traders that learn through Q-learning alongside human traders using level-k reasoning. The AI traders end up herding toward the rational expectations benchmark."
+  },
+  {
+   "speaker": "B",
+   "text": "Yet pricing correctly doesn't guarantee profits. When supply volatility is high, the AI traders can underperform even naive humans. A nice reminder that learning algorithms aren't automatically winners."
+  },
+  {
+   "speaker": "A",
+   "text": "Then there's Investment Tournaments, a paper about booms in fiber optics and AI computing. Firms in the model build almost three times the efficient stock, because they ignore that their investment lowers rivals' chances."
+  },
+  {
+   "speaker": "B",
+   "text": "But the waste differs. For fiber, each excess dollar wastes about twenty three cents, since fiber is durable. For AI hardware, which depreciates about seven times faster, it's sixty one cents."
+  },
+  {
+   "speaker": "A",
+   "text": "Related, a third NBER paper looks at data center backlash. Local officials in counties weighing data centers were twenty four to thirty eight percentage points less likely to seek re-election or lost primaries, and moratoria were eleven times as common. Developers' stocks in those counties underperform."
+  },
+  {
+   "speaker": "B",
+   "text": "Now the news. Financial Times reports that the cost of credit default swaps on AI related debt has hit record levels, and also says OpenAI must raise revenue substantially to justify a valuation that could top a trillion dollars."
+  },
+  {
+   "speaker": "A",
+   "text": "On policy, the New York Times says President Trump will not sign legislation curbing China's access to AI chips, while Bloomberg says he won't block it, and US stock futures dipped. Meanwhile Singapore brought the first criminal charges against Megaspeed over Nvidia chip transfers."
+  },
+  {
+   "speaker": "B",
+   "text": "And in markets, Bloomberg notes AI supply chain firms crowding Hong Kong's year-end IPO rush, and that India's long winning streak is at risk as its AI hedge appeal fades."
+  },
+  {
+   "speaker": "A",
+   "text": "That's all for today. Find the full archive and audio on the digest's website. Thanks for listening."
+  },
+  {
+   "speaker": "B",
+   "text": "See you tomorrow."
+  }
+ ]
+}
