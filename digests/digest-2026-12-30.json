@@ -1,0 +1,644 @@
+{
+ "date": "2026-12-30",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Political Cycles in AI Safety Research",
+     "url": "https://arxiv.org/abs/2612.46833",
+     "fulltext": "https://arxiv.org/pdf/2612.46833",
+     "date": "2026-12-29",
+     "desc": "Using a January 2025 U.S. policy change as a natural experiment on 371,877 arXiv AI papers, the paper finds the share of safety research fell 0.86 percentage points more at institutions with high versus low NSF exposure, and fell 3.0 points relative to the U.K. [arXiv econ.GN, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex here. Today's paper asks whether AI safety research follows political cycles. This summary is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The idea is that safety is a public good, so developers underinvest and government funding matters. But government priorities change."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors treat a January 2025 U.S. policy change as a natural experiment. They built a corpus of about three hundred seventy-two thousand AI papers from arXiv."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And they compare the share of safety papers at institutions with more or less federal research funding, before and after."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Safety paper counts kept growing everywhere. But the safety share fell by about point eight six percentage points more at institutions at the seventy-fifth percentile of NSF exposure than at the twenty-fifth."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Across countries, the U.S. safety share dropped three points relative to the U.K., and one point three relative to Chinese universities, where it kept rising."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors say this is consistent with researchers responding quickly to science policy changes."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: public support for safety research is exposed to political swings."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "Nonlinear and State-Dependent Impulse Responses in Structural VARs: A Neural Network Approach",
+     "url": "https://arxiv.org/abs/2612.47131",
+     "fulltext": "https://arxiv.org/pdf/2612.47131",
+     "date": "2026-12-29",
+     "desc": "Proposes a Structural Monotonic Flow, a structural VAR where neural networks learn the form of nonlinearity while sign restrictions identify shocks; in nine advanced economies, inflation responds more than three times as strongly on impact after a year of high inflation as in average conditions. [arXiv econ.EM, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: This one is an econometrics paper using neural networks, and I'm working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Standard structural VARs assume a shock's effect is proportional to its size and the same in every state of the economy."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors propose a Structural Monotonic Flow, where neural networks learn the shape of the nonlinearity and sign restrictions provide the economic identification."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: So the sign restrictions hold for any shock size and in every state."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In simulated economies the method recovers the impulse responses well. Then they apply it to a panel of nine advanced economies."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And the responses are nonlinear in size and sign, and depend on the state."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: For example, after a year of high inflation, like mid twenty twenty two, inflation responds on impact more than three times as strongly as in average conditions."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: letting the data choose the nonlinearity can change the policy story."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "World Model Econometrics: With an Application to Yield Curve Pricing",
+     "url": "https://arxiv.org/abs/2612.45496",
+     "fulltext": "https://arxiv.org/pdf/2612.45496",
+     "date": "2026-12-28",
+     "desc": "A neural network learns agents' belief-updating rule once so structural models with learning can be estimated in milliseconds; applied to postwar U.S. rates, letting investors learn about volatility regimes cuts discrepancy across 29 survey and yield-curve statistics by 74.8%. [arXiv econ.GN, submitted 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A paper on estimating models where investors learn in real time. Abstract only for this one."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The problem is that every candidate parameter requires recomputing beliefs at every date, which is slow outside simple settings."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors train a neural network to learn the belief-updating rule once, while the economic laws of motion stay exact. Evaluation drops to milliseconds."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And final estimates are recomputed without the network."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In the application, bond investors learn about shifts between calm and volatile regimes in postwar U.S. interest rates."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: That cuts the mean squared discrepancy across twenty nine survey and yield-curve statistics by seventy four point eight percent."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In nineteen eighty Q four, investors raise expected ten-year average short rates by fifty nine basis points rather than two hundred forty three without regimes."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: neural networks can make richer learning models practical to estimate."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+     "url": "https://arxiv.org/abs/2612.45560",
+     "fulltext": "https://arxiv.org/pdf/2612.45560",
+     "date": "2026-12-28",
+     "desc": "CAUSA is an LLM multi-agent system that turns a natural-language question into a causal report and refuses to estimate when assumptions fail; on 628 labeled datasets its gate decides correctly 94.3% of the time with a 1.0% false-proceed rate. [arXiv cs.AI, submitted 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: Today, an LLM system for causal analysis, based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: The hard part of automating causal inference is that a correct estimate depends on assumptions the data may not support."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: CAUSA turns a natural-language question into a credibility-scored report, and it refuses to estimate when the data can't support identification."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Deterministic code, not the LLM, makes each statistical decision, and an independent reviewer checks the work."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: On six hundred twenty eight labeled datasets, the gate decides correctly ninety four point three percent of the time, with a one percent false-proceed rate."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: It beats a baseline called oci-agent, ninety seven point two versus seventy six point six percent on proceed or refuse decisions, and recovers all nine canonical published estimates within their confidence intervals."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Decisions are identical across three LLM backbones."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: knowing when not to estimate may matter as much as estimating."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
+     "url": "https://arxiv.org/abs/2612.42420",
+     "fulltext": "https://arxiv.org/pdf/2612.42420",
+     "date": "2026-12-25",
+     "desc": "A pooled seasonal autoregressive-neural hybrid forecaster for unemployment in 28 economies achieves the lowest four-quarter path error (0.399 percentage points) in 2023-2025, though statistically inseparable from a seasonal autoregression or boosting; intervals beyond one quarter were too wide. [arXiv cs.LG, submitted 2026-12-25]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A forecasting paper on unemployment, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Unemployment series are short and seasonal, which makes it hard to be both accurate and explainable."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors build a pooled hybrid of a seasonal autoregression and a neural network, with Shapley attributions and conformal intervals."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: They tested it on twenty eight economies against seven statistical, machine learning and neural baselines."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: For twenty twenty three to twenty twenty five, its four-quarter path error was lowest at point three nine nine percentage points."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: But that's statistically inseparable from a seasonal autoregression or boosting, and intervals beyond one quarter were too wide."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: So a competitive and decomposable forecast, not a clear win."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: explainability is the selling point."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "Can location data explain logistics clusters? Spatial feedback, correlated shocks and graph neural networks",
+     "url": "https://arxiv.org/abs/2612.43999",
+     "fulltext": "https://arxiv.org/pdf/2612.43999",
+     "date": "2026-12-27",
+     "desc": "Shows that spatial Durbin models and graph neural networks often cannot distinguish warehouse spillovers from correlated local shocks; in 623 Texas ZIP areas a model implies 0.17 extra warehouses per subsidized one, while a correlated-shocks model implies none and fits equally well. [arXiv econ.EM, submitted 2026-12-27]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A paper on why warehouses cluster, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Either firms benefit from each other, or neighboring zones share advantages the data don't record. Only feedback means a subsidy brings more warehouses."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors study when a spatial Durbin model or a graph neural network can tell these apart."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: And often they can't. The two mechanisms can produce the same distribution of outcomes."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: In six hundred twenty three Texas ZIP areas, the spatial model implies point one seven extra warehouses elsewhere per subsidized warehouse, while the correlated-shocks model implies none and fits equally well."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Even the most powerful test would confuse the two in about forty percent of such panels."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: So forecasts that take observed activity as given are safer than forecasts of induced development."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: be careful reading causation from location data."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+     "url": "https://arxiv.org/abs/2612.45911",
+     "fulltext": "https://arxiv.org/pdf/2612.45911",
+     "date": "2026-12-29",
+     "desc": "Across six memory methods, three LLMs and three market datasets, the paper finds that trading agents learn unreliable lessons from real experience, mistaking market moves for skill, and that stronger reasoning does not consistently improve returns. [arXiv cs.AI, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A paper on trading agents built on large language models, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: These agents keep a memory of past trades. The authors say even real experience can mislead, which they call experience mirage."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: During memory formation, returns mix market moves and the agent's actions, so it may remember a rebalance as a success even if holding would have earned more."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: During reuse, a lesson from an outperforming trade can lower the next decision's return."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: They tested six memory methods, three models and three market datasets over multiple years."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Stronger reasoning didn't consistently help; it sometimes avoided bad choices but missed profitable ones."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Takeaway: reliable financial memory needs correct evaluation of past actions."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: One caution before we wrap. We have only read the abstract, so we can't speak to robustness checks, data details or how sensitive the headline numbers are to the authors' choices. Anyone using these results should read the full paper before relying on them."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "A Survey of AI Agents in Financial Fraud Detection",
+     "url": "https://arxiv.org/abs/2612.42523",
+     "fulltext": "https://arxiv.org/pdf/2612.42523",
+     "date": "2026-12-26",
+     "desc": "Surveys reinforcement-learning and LLM agents in fraud detection with a taxonomy of 16 tasks across five domains, noting reported gains in accuracy and investigative efficiency but limited evidence on actual financial losses. [arXiv q-fin.GN, submitted 2026-12-26]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A survey of AI agents in fraud detection, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: It covers reinforcement learning and LLM agents, organized into sixteen tasks across five domains, from transaction fraud to illicit fund flows."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Agents help in two ways: within a case, using evidence to guide next steps, and across cases, using feedback to refine rules and models."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Reported gains include detection accuracy, intervention timing and investigative efficiency."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: But evidence of impact on actual financial losses remains limited."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: promising, but realistic evaluation is still missing."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    },
+    {
+     "title": "When Every Bank Falls at Once: Common Shocks, Training Seeds, and Graph Attention in Bank-Stock Panels",
+     "url": "https://arxiv.org/abs/2612.42836",
+     "fulltext": "https://arxiv.org/pdf/2612.42836",
+     "date": "2026-12-26",
+     "desc": "Shows that graph-attention monitors respond to market-wide shocks through a single scalar set by trained weights, so equally accurate models can read the same shock in opposite directions; tested on bank-stock panels. [arXiv cs.LG, submitted 2026-12-26]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A paper on attention-based risk monitors for bank stocks, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: People read graph attention weights as warning signals, but a market-wide fall hits every node at once."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: The authors show the response to such a common shock is governed by one scalar determined by the trained weights and the shock direction."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Training can reach either sign at comparable loss, so two models with similar forecast error can read the same shock oppositely."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Preregistered tests on server metrics and bank-stock panels support this in shallow models."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: validate attention monitors across seeds and shock directions, not just average accuracy."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+     "url": "https://arxiv.org/abs/2612.45694",
+     "fulltext": "https://arxiv.org/pdf/2612.45694",
+     "date": "2026-12-29",
+     "desc": "At a Brazilian mobility and payments platform, daily chatbot containment was higher after GenAI was introduced, and copilot use among 1,219 operators was linked to fewer repeat calls, with no significant change in handling time or satisfaction. [arXiv cs.HC, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Alex: A field study of generative AI in customer service, abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: It looks at two setups at a Brazilian mobility and payments platform: automating the chatbot, and augmenting human operators with a copilot."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: For the chatbot, mean daily containment was higher in the GenAI period across all comparison windows, though time-series estimates varied by window."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: For operators, they use a panel of about fifty six hundred operator-months covering twelve hundred nineteen operators."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: Copilot use was associated with lower rates of repeat calls for the same reason. Handling time and satisfaction showed no significant association."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Takeaway: judge GenAI on multiple operational outcomes, not one."
+      },
+      {
+       "speaker": "A",
+       "text": "Alex: To recap in a sentence: the abstract states the question, the method and the main numbers we just walked through, and the authors flag the limits we mentioned. If this topic is relevant to your own work, the full paper is the place to check details, and we will keep covering new papers in the daily digest."
+      },
+      {
+       "speaker": "B",
+       "text": "Sam: Thanks for listening, and see you on the next one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+     "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+     "fulltext": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55",
+     "date": "2026-12-30",
+     "desc": "The FT reports that Amazon, Alphabet, Meta, Microsoft and Oracle are expected to spend a combined $1.2 trillion in capital expenditure in 2027, more than the rest of the S&P 500 together. [Financial Times, published 2026-12-30]"
+    },
+    {
+     "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+     "date": "2026-12-30",
+     "desc": "Samsung Electronics had its worst quarterly share performance since 2000 as weakening sentiment on AI clouds the outlook for memory-chip profits. [Bloomberg, published 2026-12-30]"
+    },
+    {
+     "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+     "date": "2026-12-30",
+     "desc": "Huawei reached a record 1 trillion yuan (about $150 billion) in 2026 sales and committed to investing to overcome supply bottlenecks amid strong AI chip demand. [Bloomberg, published 2026-12-30]"
+    },
+    {
+     "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+     "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
+     "fulltext": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7",
+     "date": "2026-12-30",
+     "desc": "Investors worry that advances in AI and quantum computing could leave crypto wallets open to attack, leaving bitcoin headed for its worst year since the FTX collapse. [Financial Times, published 2026-12-30]"
+    },
+    {
+     "title": "Revisiting our estimates for the Fed's neutral rate",
+     "url": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+     "fulltext": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+     "date": "2026-12-30",
+     "desc": "The FT updates its neutral-rate estimates, finding that the rise in AI spending is pushing the U.S. equilibrium interest rate up. [Financial Times, published 2026-12-30]"
+    },
+    {
+     "title": "How software groups are gearing up for the AI era",
+     "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b",
+     "fulltext": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b",
+     "date": "2026-12-30",
+     "desc": "After earlier fears of a 'SaaSpocalypse', investors are assessing which software companies can survive radical technological change. [Financial Times, published 2026-12-30]"
+    },
+    {
+     "title": "America's Car Dealers Have Finally Run Into a Negotiator They Can't Wear Down",
+     "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
+     "fulltext": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
+     "date": "2026-12-30",
+     "desc": "Auto dealers find themselves up against AI bots that can't be worn down by the usual negotiating tactics. [WSJ, published 2026-12-30]"
+    },
+    {
+     "title": "How China's illicit Nvidia chip trade intersects with its AI industry",
+     "url": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+     "fulltext": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31",
+     "date": "2026-12-30",
+     "desc": "Corporate ties show that companies selling smuggled Nvidia chips are building legitimate technology businesses in China. [Financial Times, published 2026-12-30]"
+    },
+    {
+     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+     "fulltext": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+     "date": "2026-12-29",
+     "desc": "Internal documents show how an executive at the Singapore company Megaspeed turned it into a conduit for American AI chips to China. [NYT, published 2026-12-29]"
+    },
+    {
+     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+     "date": "2026-12-29",
+     "desc": "Italy is dropping a bid for EU funding for a major AI data center over doubts that demand justifies the investment, according to people familiar. [Bloomberg, published 2026-12-29]"
+    },
+    {
+     "title": "UK Jobs Are Being Devoured by AI's Advance, Recruiter Warns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
+     "date": "2026-12-29",
+     "desc": "One of the UK's top recruiters says British jobs are being 'devoured' by AI, which is having a large effect on the labor market. [Bloomberg, published 2026-12-29]"
+    },
+    {
+     "title": "From Firmus Debacle to CXMT Blockbuster: Asia's IPOs of 2026",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
+     "date": "2026-12-29",
+     "desc": "Asian IPOs raised the most money in four years on heavy AI supply-chain demand, before momentum faded as investors questioned the outlook for the AI trade. [Bloomberg, published 2026-12-29]"
+    },
+    {
+     "title": "Ant Group's Robbyant Raises Around $900 Million to Develop Humanoid Robot Tech",
+     "url": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b",
+     "fulltext": "https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b",
+     "date": "2026-12-29",
+     "desc": "Shanghai-based Robbyant, backed by Ant Group, raised about $900 million from more than 20 investors for humanoid robot technology. [WSJ, published 2026-12-29]"
+    },
+    {
+     "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
+     "date": "2026-12-29",
+     "desc": "Chief executives of OpenAI, Anthropic, Alphabet, Meta and SpaceX will testify before a House committee on Feb. 9 about AI safety. [Bloomberg, published 2026-12-29]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hi, this is Alex, with the Daily AI Research Digest for December thirtieth, twenty twenty six. Today: new research on AI in economics and finance, plus news on the AI spending boom."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Let's start with the money. The Financial Times reports that five tech giants, Amazon, Alphabet, Meta, Microsoft and Oracle, are expected to spend about one point two trillion dollars on capital expenditure in twenty twenty seven, more than the rest of the S and P five hundred combined."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: And the FT's neutral rate estimates say rising AI spending is pushing the equilibrium interest rate up. But there are doubts too. Bloomberg says Samsung had its worst quarter in twenty six years as AI doubts grow, and Italy dropped a bid for an EU AI data center over demand concerns."
+  },
+  {
+   "speaker": "B",
+   "text": "Sam: On the other side, Huawei reported a record one trillion yuan in sales and strong AI chip demand. And the New York Times detailed how a Singapore company became a conduit for Nvidia chips to China."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: Now the labor and business side. A top UK recruiter told Bloomberg that British jobs are being devoured by AI. And the Wall Street Journal says car dealers are meeting AI negotiating bots that can't be worn down."
+  },
+  {
+   "speaker": "B",
+   "text": "Sam: Turning to research. A new arXiv economics paper studies political cycles in AI safety research. Using a January twenty twenty five policy change and about three hundred seventy two thousand papers, it finds the safety share fell more at institutions with more federal funding exposure."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: Another econometrics paper uses neural networks to let the data choose the shape of impulse responses. After a year of high inflation, inflation responds more than three times as strongly on impact."
+  },
+  {
+   "speaker": "B",
+   "text": "Sam: In finance, a paper called Experience Mirage looks at trading agents built on language models. Even real trading experience can mislead them, because they confuse market moves with skill, and stronger reasoning didn't consistently improve returns."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: A survey of AI agents in fraud detection finds reported gains in accuracy, but limited evidence on actual financial losses."
+  },
+  {
+   "speaker": "B",
+   "text": "Sam: And for operations, a field study at a Brazilian payments platform found that a GenAI copilot was linked to fewer repeat calls, though not to faster handling or higher satisfaction."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: Also, a paper on warehouse clusters warns that spatial models and graph neural networks often can't tell real spillovers from shared local shocks."
+  },
+  {
+   "speaker": "B",
+   "text": "Sam: That's the digest. Full summaries and listen links are in the web archive."
+  },
+  {
+   "speaker": "A",
+   "text": "Alex: Thanks for listening, and see you tomorrow."
+  }
+ ],
+ "footnote": "Window: 2026-12-29 (last run) → 2026-12-30. All sources reachable. SSRN searches found only postings dated before the window, so none were included. Podcast scripts and news summaries are based on abstracts and feed teasers."
+}
