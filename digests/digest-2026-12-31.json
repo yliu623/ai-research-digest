@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-31",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Who Gets the Chips? Lease Guarantees and Equity Stakes in the AI Supply Chain",
+     "url": "https://arxiv.org/abs/2612.48485",
+     "fulltext": "https://arxiv.org/pdf/2612.48485",
+     "date": "2026-12-30",
+     "desc": "A game-theoretic model of a GPU supplier that rations chips in proportion to orders and can guarantee data-center lease rents for two AI cloud providers. It shows that guaranteeing only the riskier provider's lease can raise sales, and that a supplier with an equity stake in one provider may withhold the other's guarantee even if total sales fall. [arXiv econ.TH, submitted 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today a theory paper on a very current question: how can a chip supplier steer who gets scarce GPUs without touching its price or allocation rule?"
+      },
+      {
+       "speaker": "B",
+       "text": "Right. This summary is based on the paper's abstract only. The setup has two AI cloud providers that each lease space and power for every GPU they order, before they know how much supply there will be."
+      },
+      {
+       "speaker": "A",
+       "text": "And the supplier rations chips in proportion to orders. So the more you order, the bigger your share, but ordering also locks you into rent."
+      },
+      {
+       "speaker": "B",
+       "text": "Exactly, and that is the lever. If the supplier guarantees a provider's rent against default, landlords charge less, so that provider orders more."
+      },
+      {
+       "speaker": "A",
+       "text": "The first surprise is that the supplier may guarantee only the riskier provider's lease. The riskier firm saves more rent per GPU, so backing it can generate more sales."
+      },
+      {
+       "speaker": "B",
+       "text": "Second, a guarantee can raise total rent and shift chips toward the riskier provider, which earns less per GPU before rent. So the three firms' combined profit can actually fall."
+      },
+      {
+       "speaker": "A",
+       "text": "And third, at intermediate margins the supplier can beat optimal discounts with guarantees, because under rationing, ordering more may barely raise deliveries, so discounts have to be steep on every chip delivered."
+      },
+      {
+       "speaker": "B",
+       "text": "The last result is the spicy one. A supplier that partly owns a rival can withhold one provider's guarantee to steer chips toward its affiliate, even when total sales fall."
+      },
+      {
+       "speaker": "A",
+       "text": "A caveat is that this is a stylized model with two providers, so it illustrates mechanisms rather than measuring real markets."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: in a tight AI chip market, financing support and equity stakes can act as hidden allocation tools."
+      }
+     ]
+    },
+    {
+     "title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
+     "url": "https://arxiv.org/abs/2612.48529",
+     "fulltext": "https://arxiv.org/pdf/2612.48529",
+     "date": "2026-12-30",
+     "desc": "Uses a 2024 Eurobarometer survey of nearly 13,000 respondents in 27 EU countries and machine-learning methods (elastic net, random forest) to rank predictors of attitudes toward AI. Trust in the EU is the single strongest predictor, and people more favorable to AI also back stronger regulation. [arXiv econ.GN, submitted 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Next, a paper on what shapes public attitudes toward AI in Europe."
+      },
+      {
+       "speaker": "B",
+       "text": "This is based on the abstract only. The authors use a 2024 Eurobarometer survey with nearly thirteen thousand respondents across twenty-seven EU countries."
+      },
+      {
+       "speaker": "A",
+       "text": "And rather than a standard regression, they use machine learning, specifically elastic net and random forest, to compare how much different factors matter."
+      },
+      {
+       "speaker": "B",
+       "text": "The headline: trust in the EU is the single most important predictor of attitudes toward AI, ahead of trust in national institutions and a broad set of personal characteristics."
+      },
+      {
+       "speaker": "A",
+       "text": "Why would that be? They argue the EU's digital regulation provides a kind of structural assurance, so trusting the institution translates into comfort with the technology."
+      },
+      {
+       "speaker": "B",
+       "text": "There's also a pattern they call conditional optimism: people who like AI more also want it regulated more, not less."
+      },
+      {
+       "speaker": "A",
+       "text": "So regulation isn't seen as the enemy of adoption."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors suggest regulatory credibility may be a precondition for public acceptance, not just a reaction to AI spreading. As a caveat, this is survey evidence from one wave, so it shows association rather than cause."
+      }
+     ]
+    },
+    {
+     "title": "What do Temporal Fusion Transformers learn from a New Keynesian economy?",
+     "url": "https://arxiv.org/abs/2612.47251",
+     "fulltext": "https://arxiv.org/pdf/2612.47251",
+     "date": "2026-12-29",
+     "desc": "Simulates 10,000 artificial economies from a New Keynesian model to test whether a Temporal Fusion Transformer learns economically meaningful relationships. It beats a persistence forecast of inflation by 10.9-22.6% in RMSE and a pooled linear regression by under 3%, with interpretability patterns consistent with the model. [arXiv econ.EM, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one asks whether a deep learning forecaster actually learns economics, or just fits patterns."
+      },
+      {
+       "speaker": "B",
+       "text": "The summary is based on the abstract only. The authors use a New Keynesian model as a controlled lab, simulating ten thousand artificial economies with different structural parameters and shocks."
+      },
+      {
+       "speaker": "A",
+       "text": "They then train a Temporal Fusion Transformer to forecast inflation in economies it hasn't seen."
+      },
+      {
+       "speaker": "B",
+       "text": "It reduces forecast error by roughly eleven to twenty-three percent versus a simple persistence forecast, depending on horizon, but beats pooled linear regressions by less than three percent."
+      },
+      {
+       "speaker": "A",
+       "text": "So a modest edge over the linear benchmark. The more interesting part is interpretability: which parameters matter for accuracy."
+      },
+      {
+       "speaker": "B",
+       "text": "They find that natural-rate persistence separates well-predicted from poorly predicted economies. Inflation is more predictable when the shocks driving it last longer, and the network's behavior follows that switch."
+      },
+      {
+       "speaker": "A",
+       "text": "And giving the network the true structural parameters adds little beyond what it infers from observed histories."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway is that simulation can serve as a test bed for judging whether machine learning explanations reflect real economic mechanisms. The caveat is that this is a simulated world, not real data."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+     "url": "https://arxiv.org/abs/2612.47398",
+     "fulltext": "https://arxiv.org/pdf/2612.47398",
+     "date": "2026-12-29",
+     "desc": "Tests two language models on 65 option-valuation questions, with and without a reference document, separating knowledge gaps from practice gaps (which desk convention to use). The document fixes the weaker model's missing formulas but the stronger model's convention choices, suggesting stronger models need conventions rather than methods. [arXiv q-fin.ST, submitted 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Now a finance paper about language models doing options math, and why they get it wrong."
+      },
+      {
+       "speaker": "B",
+       "text": "Based on the abstract only. The authors separate two kinds of error: a knowledge gap, where the model doesn't know the method, and a practice gap, where several valid methods exist and the right one depends on trading desk convention."
+      },
+      {
+       "speaker": "A",
+       "text": "They test two models on sixty-five option-valuation questions covering volatility surfaces, lattice pricing and higher-order Greeks, each asked with and without a reference document."
+      },
+      {
+       "speaker": "B",
+       "text": "And the models need different things. For the smaller model, the document closes knowledge gaps on the Greeks questions."
+      },
+      {
+       "speaker": "A",
+       "text": "For the stronger model, the Greeks were already fine, but the document closed practice gaps on surface and lattice questions, where it knew the method but not which convention to use."
+      },
+      {
+       "speaker": "B",
+       "text": "Interesting detail: the stronger model's lattice failures were refusals. It spotted the gap in the question and named the standard fix, but only applied it once the document stated the convention."
+      },
+      {
+       "speaker": "A",
+       "text": "They also find a model's own numerical self-check catches a missing formula but often misses a misread question."
+      },
+      {
+       "speaker": "B",
+       "text": "The takeaway: as models get stronger, what they need from documentation shifts from methods to conventions. The limit is a small question set and just two models."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "Chatbot Adoption and Startup Employment: Evidence from High-Tech Firms",
+     "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.02205",
+     "fulltext": "https://pubsonline.informs.org/doi/10.1287/mnsc.2025.02205",
+     "date": "2026-12-31",
+     "desc": "Descriptive evidence from software startups that AI chatbot adoption correlates with higher employment, including in customer service and most strongly in sales. The pattern is hard to reconcile with worker displacement and fits growth-oriented reorganization. [Management Science, published online 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Our operations pick is a Management Science paper on chatbots and jobs at startups."
+      },
+      {
+       "speaker": "B",
+       "text": "This summary is based on the abstract only. The authors use data on high-tech software startups and ask how chatbot adoption relates to employment."
+      },
+      {
+       "speaker": "A",
+       "text": "Surprisingly, adoption correlates with more employment, across functions, including customer service, which is the function most directly exposed, with the largest estimates in sales."
+      },
+      {
+       "speaker": "B",
+       "text": "The effect is bigger for startups that are past the product stage, less well funded, serving business customers, or with stronger technological complementarities."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors are careful: the evidence is descriptive, but the patterns are hard to square with displacement and look more like growth-oriented reorganization."
+      },
+      {
+       "speaker": "B",
+       "text": "That could mean employees accomplish more, or savings from forgone support hiring get redeployed."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does it matter? The worry in the AI and labor debate is that automating tasks like customer support simply destroys jobs, and this is a direct look at firms that adopted the technology."
+      },
+      {
+       "speaker": "B",
+       "text": "But remember the limits. Adoption is not randomly assigned, so growing startups may simply be more likely to adopt chatbots in the first place."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: for young firms, chatbots may accompany expansion rather than layoffs, though this is correlation, not proof of cause."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+     "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+     "fulltext": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+     "date": "2026-12-31",
+     "desc": "The NSA and other cybersecurity agencies say AI has identified potential weaknesses in the math behind an encryption type used by web browsers and bitcoin, and urge a faster move to newer standards. [WSJ, published 2026-12-31]"
+    },
+    {
+     "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+     "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+     "fulltext": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+     "date": "2026-12-31",
+     "desc": "Investors and analysts still expect double-digit stock gains in 2027 despite a bruising quarter for the AI trade and expectations of cooler earnings growth. [WSJ, published 2026-12-31]"
+    },
+    {
+     "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline",
+     "date": "2026-12-31",
+     "desc": "A slowdown in China's high-tech manufacturing weighed on December factory activity, dimming the outlook for an economy increasingly reliant on the global AI trade. [Bloomberg, published 2026-12-31]"
+    },
+    {
+     "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+     "date": "2026-12-31",
+     "desc": "War in the Middle East and AI-related spending drove a 12% gain for Europe's benchmark index in 2026. [Bloomberg, published 2026-12-31]"
+    },
+    {
+     "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+     "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
+     "fulltext": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066",
+     "date": "2026-12-31",
+     "desc": "Hedge fund managers are on track for their worst year since the 2022 tech sell-off amid the AI-driven stock rout. [Financial Times, published 2026-12-31]"
+    },
+    {
+     "title": "Activist short sellers enjoy revival as AI trade unravels",
+     "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a",
+     "fulltext": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a",
+     "date": "2026-12-31",
+     "desc": "Shares of companies targeted by activist short sellers saw their biggest fall since 2022 as the AI trade unraveled. [Financial Times, published 2026-12-31]"
+    },
+    {
+     "title": "Humans are still needed as AI credit analysis accelerates",
+     "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+     "fulltext": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
+     "date": "2026-12-31",
+     "desc": "An FT column argues that even the best AI credit-analysis tools cannot replace an analyst's own understanding of local documents. [Financial Times, published 2026-12-31]"
+    },
+    {
+     "title": "AI doesn’t seem to have lifted productivity",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+     "fulltext": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+     "date": "2026-12-30",
+     "desc": "The Economist searched for productivity gains from AI and finds that even in the most promising places the technology's measurable impact appears limited. [The Economist, published 2026-12-30]"
+    },
+    {
+     "title": "This one number explains fears of the AI boom going bust",
+     "url": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/",
+     "fulltext": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/",
+     "date": "2026-12-30",
+     "desc": "The Post examines how much the country's leading firms are spending on their AI bets, and why that figure fuels fears of a bust. [Washington Post, published 2026-12-30]"
+    },
+    {
+     "title": "Fed officials worry cyberattacks could hurt the U.S. economy",
+     "url": "https://www.washingtonpost.com/business/2026/12/30/fed-minutes-officials-see-cyberattacks-risk-us-economy/",
+     "fulltext": "https://www.washingtonpost.com/business/2026/12/30/fed-minutes-officials-see-cyberattacks-risk-us-economy/",
+     "date": "2026-12-30",
+     "desc": "Minutes of the Fed's December meeting show officials discussing the need for vigilance on cyberattacks as an economic risk, after months of warnings about AI. [Washington Post, published 2026-12-30]"
+    },
+    {
+     "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+     "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
+     "fulltext": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2",
+     "date": "2026-12-30",
+     "desc": "NRG signed a 15-year power-purchase agreement with an investment-grade cloud and AI hyperscaler for roughly 1 gigawatt of new Texas data-center load. [WSJ, published 2026-12-30]"
+    },
+    {
+     "title": "How Big Is Texas’ Data-Center Plan? We’ll Show You",
+     "url": "https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565",
+     "fulltext": "https://www.wsj.com/tech/how-big-is-texas-data-center-plan-well-show-you-f5163565",
+     "date": "2026-12-30",
+     "desc": "Texas's proposed data centers would have the capacity to consume over 130 gigawatts of power, more than the U.K.'s power grid can produce. [WSJ, published 2026-12-30]"
+    },
+    {
+     "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-30/italy-startup-domyn-said-to-make-last-minute-ai-gigafactory-bid",
+     "date": "2026-12-30",
+     "desc": "Italian AI startup Domyn submitted a last-minute bid to build one of the EU's planned AI data centers in Italy, according to people familiar. [Bloomberg, published 2026-12-30]"
+    },
+    {
+     "title": "Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/tesla-stock-faces-rare-yearly-drop-as-ai-merger-hopes-atrophy",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-30/tesla-stock-faces-rare-yearly-drop-as-ai-merger-hopes-atrophy",
+     "date": "2026-12-30",
+     "desc": "Tesla shares are headed for their first yearly decline since 2022 as investor excitement fades over its AI products and a scuppered SpaceX merger. [Bloomberg, published 2026-12-30]"
+    },
+    {
+     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "fulltext": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "date": "2026-12-30",
+     "desc": "The NYT reports SpaceX engineers covertly used Anthropic's models to train Grok, after which Anthropic cut off access. [NYT, published 2026-12-30]"
+    },
+    {
+     "title": "The Fed, A.I. and Other Big Questions for 2027",
+     "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+     "fulltext": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+     "date": "2026-12-30",
+     "desc": "DealBook previews 2027 questions including how high interest rates go and whether AI upends the job market and digital security. [NYT, published 2026-12-30]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Welcome to the Daily AI Research Digest for December thirty-first, twenty twenty-six. Today: a chip-supply theory paper, AI and jobs at startups, language models on options math, and a news cycle dominated by an AI market wobble."
+  },
+  {
+   "speaker": "B",
+   "text": "Starting with research. An arXiv paper asks who gets scarce GPUs. A supplier that rations chips in proportion to orders can guarantee data-center lease rents, which lowers rent and pushes providers to order more."
+  },
+  {
+   "speaker": "A",
+   "text": "And the finding is that guaranteeing only the riskier provider can raise sales. A supplier that partly owns one provider might even withhold another's guarantee to steer chips to its affiliate, even if total sales fall."
+  },
+  {
+   "speaker": "B",
+   "text": "On jobs, a Management Science paper finds that chatbot adoption at software startups correlates with more employment, including in customer service, with the biggest estimates in sales. The authors stress it's descriptive evidence."
+  },
+  {
+   "speaker": "A",
+   "text": "That fits an Economist piece today saying AI doesn't seem to have lifted measured productivity, even in the most promising places."
+  },
+  {
+   "speaker": "B",
+   "text": "A finance paper tested language models on sixty-five option-valuation questions. A reference document fixed the smaller model's knowledge gaps, but for the stronger model it mainly fixed which desk convention to use."
+  },
+  {
+   "speaker": "A",
+   "text": "Another arXiv paper simulated ten thousand New Keynesian economies and found a Temporal Fusion Transformer cut inflation forecast error by eleven to twenty-three percent against a persistence forecast, but beat linear regressions by under three percent."
+  },
+  {
+   "speaker": "B",
+   "text": "And a survey study of nearly thirteen thousand Europeans finds trust in EU institutions is the strongest predictor of attitudes toward AI, with AI-friendly people also favoring more regulation."
+  },
+  {
+   "speaker": "A",
+   "text": "Now markets. The Wall Street Journal says analysts still expect double-digit stock gains in twenty twenty-seven despite a rough quarter for the AI trade."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times reports hedge funds are heading for their worst year since twenty twenty-two, and short sellers are enjoying a revival as the AI trade unravels."
+  },
+  {
+   "speaker": "A",
+   "text": "Bloomberg says China's factory activity ended the year in contraction as its high-tech manufacturing slowed, and that AI spending helped drive a twelve percent gain in European stocks."
+  },
+  {
+   "speaker": "B",
+   "text": "On infrastructure, the Journal reports that Texas's proposed data centers could draw over one hundred thirty gigawatts, more than the U.K. grid can produce, and NRG plans a three point two billion dollar gas plant for a hyperscaler."
+  },
+  {
+   "speaker": "A",
+   "text": "Also in the news, the NSA and other agencies urge a faster move off older encryption after AI found possible weaknesses, and the Fed minutes show officials worried about cyberattacks."
+  },
+  {
+   "speaker": "B",
+   "text": "The Post asks what single number explains fears of an AI bust: how much the leading firms are spending on the technology."
+  },
+  {
+   "speaker": "A",
+   "text": "And the New York Times reports SpaceX engineers covertly used Anthropic's models to train Grok, which led Anthropic to cut off access."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest. Full summaries and audio explainers are in the web archive. Happy New Year, and thanks for listening."
+  }
+ ],
+ "footnote": "Window: 2026-12-30 (last run) → 2026-12-31. All sources reachable; NBER returned no new papers. SSRN and Washington Post backfill searches and newsletter forwarding were not used this run (no newsletters in the inbox); podcast scripts are abstract-based. News summaries come from feed teasers."
+}
