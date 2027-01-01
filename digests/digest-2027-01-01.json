@@ -1,0 +1,532 @@
+{
+ "date": "2027-01-01",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Algorithmic Pricing When Customers Face Switching Costs",
+     "url": "https://arxiv.org/abs/2612.50124",
+     "fulltext": "https://arxiv.org/pdf/2612.50124",
+     "date": "2026-12-31",
+     "desc": "Shows that standard tests for algorithmic collusion fail when customers face switching costs. In U.S. retail deposits the static margin is about six times the corrected one, and Q-learning and deep Q-network pricers overcharge when learning together, while AI agents that remove switching costs could leave algorithmic prices flat or higher. [arXiv econ.GN, submitted 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Can we tell if pricing algorithms are colluding? This paper says the usual tests break when customers face switching costs. It's based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Static Nash prices exceed competitive prices in such markets, so the static benchmark hides overcharges."
+      },
+      {
+       "speaker": "A",
+       "text": "And the reaction to undercutting, usually read as punishment, also happens under plain competition."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors propose a correction based on customer persistence that gives a lower bound on the competitive price."
+      },
+      {
+       "speaker": "A",
+       "text": "In U.S. retail deposits, the static margin is about six times the corrected margin, close to a full dynamic model."
+      },
+      {
+       "speaker": "B",
+       "text": "In simulations, Q-learning and deep Q-network algorithms overcharge when they learn together, but not against a competitive rival."
+      },
+      {
+       "speaker": "A",
+       "text": "The overcharge shrinks when switching costs are higher."
+      },
+      {
+       "speaker": "B",
+       "text": "So if AI agents wipe out switching costs, prices fall under competition but stay the same or rise when algorithms set them."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: regulators need better benchmarks before calling algorithms collusive."
+      }
+     ]
+    },
+    {
+     "title": "A Model of Research Competition and AI",
+     "url": "https://arxiv.org/abs/2612.50900",
+     "fulltext": "https://arxiv.org/pdf/2612.50900",
+     "date": "2026-12-31",
+     "desc": "Models researchers who differ in idea and execution ability and compete for recognition with routine and innovative projects. AI expands output but fiercer competition can eventually discourage innovative research, and a cap on individual output complements AI. [arXiv econ.GN, submitted 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is a theory model of research competition in the age of AI. This one is based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "The premise is that AI makes executing research cheaper, but does much less to generate new ideas."
+      },
+      {
+       "speaker": "A",
+       "text": "So researchers choose portfolios of routine and innovative projects, and they compete for scientific recognition."
+      },
+      {
+       "speaker": "B",
+       "text": "What happens as AI improves?"
+      },
+      {
+       "speaker": "A",
+       "text": "AI expands research output, but the competition gets fiercer and distorts project choices. Early on AI may stimulate innovative work, but eventually it tends to discourage it."
+      },
+      {
+       "speaker": "B",
+       "text": "Individually, AI weakly lowers each researcher's share of innovative projects, though the overall innovative share can still rise if AI boosts the output of idea-rich researchers most."
+      },
+      {
+       "speaker": "A",
+       "text": "Researchers of intermediate idea ability look most vulnerable, and competition can leave people worse off despite productivity gains."
+      },
+      {
+       "speaker": "B",
+       "text": "The authors also find that a quota limiting individual output and AI complement each other in promoting innovation."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: cheaper execution is not automatically good for innovation once competition is priced in."
+      }
+     ]
+    },
+    {
+     "title": "Games with Reprogrammable Agents",
+     "url": "https://arxiv.org/abs/2612.50597",
+     "fulltext": "https://arxiv.org/pdf/2612.50597",
+     "date": "2026-12-31",
+     "desc": "Develops a game-theoretic framework for agents, such as AI systems, that can be reprogrammed by others or by themselves, and characterizes what a principal can achieve when an AI consents to reprogramming. [arXiv econ.TH, submitted 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper is a theory piece about AI systems that can be reprogrammed. We're working from the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Each player has a program: an objective, permitted moves, and a rule for being replaced."
+      },
+      {
+       "speaker": "A",
+       "text": "Reprogramming happens during play, and players judge changes using their current objectives."
+      },
+      {
+       "speaker": "B",
+       "text": "Suppose an AI decides whether to let a principal reprogram it. By committing to a lottery over programs and plans, the principal can reach the best payoff from randomizing, subject only to the AI's participation constraint."
+      },
+      {
+       "speaker": "A",
+       "text": "Without commitment, reprogramming can still make the principal's threats credible by changing how the AI responds if she deviates."
+      },
+      {
+       "speaker": "B",
+       "text": "Two examples show how information shapes human oversight: the timing of the AI's private information decides whether to change its objective or prescribe its action, and using a test to decide on reprogramming makes the test less informative but improves behavior at deployment."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: oversight design is a strategic problem, not just a technical one."
+      }
+     ]
+    },
+    {
+     "title": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
+     "url": "https://arxiv.org/abs/2612.49847",
+     "fulltext": "https://arxiv.org/pdf/2612.49847",
+     "date": "2026-12-31",
+     "desc": "Analyzes 187,098 public interviews an AI interviewer held with Claude users, linked to country measures in 81 countries. Wishes for less red tape and for less corruption rarely coincide: an integrity wish appears in 13.0% of interviews with a friction wish versus 28.2% without. [arXiv econ.GN, submitted 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This study uses 187,098 public interviews that an AI interviewer held with users of an AI assistant, to see how people want AI to deal with the state. Abstract only here."
+      },
+      {
+       "speaker": "B",
+       "text": "They link the interview tags to three country measures across 81 countries: compliance burden, online public services, and control of corruption."
+      },
+      {
+       "speaker": "A",
+       "text": "Six tests were specified before any model was run."
+      },
+      {
+       "speaker": "B",
+       "text": "One expectation is that red tape invites bribery, so people wanting less red tape should also want less corruption."
+      },
+      {
+       "speaker": "A",
+       "text": "The data don't show that: friction wishes and integrity wishes rarely come together. An integrity wish appears in 13.0 percent of interviews with a friction wish, and 28.2 percent of those without."
+      },
+      {
+       "speaker": "B",
+       "text": "When control of corruption rises by one standard deviation, the share with an integrity wish falls 5.8 points."
+      },
+      {
+       "speaker": "A",
+       "text": "The abstract also flags a second expectation, that people seek AI help where the state asks most of them, and says several findings go against or qualify earlier research."
+      },
+      {
+       "speaker": "B",
+       "text": "An exploratory analysis among interviews with a government wish finds the share wanting less corruption falls by 4.7 points per standard deviation of corruption control, while the share with a friction wish shows no clear association."
+      },
+      {
+       "speaker": "A",
+       "text": "That matters because millions of people now bring AI assistants to paperwork and public services, so these wishes are early evidence of what they expect AI to change."
+      },
+      {
+       "speaker": "B",
+       "text": "One caution: these are interviews with users of one AI assistant, so they describe that group, not every citizen."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: what people want from AI in government differs by how clean and burdensome their state already is."
+      }
+     ]
+    },
+    {
+     "title": "Markov Perfect Industry Dynamics with Deep Learning",
+     "url": "https://arxiv.org/abs/2612.49269",
+     "fulltext": "https://arxiv.org/pdf/2612.49269",
+     "date": "2026-12-30",
+     "desc": "Develops a deep learning method to solve Markov perfect equilibria in industries with hundreds of firms in minutes, then revisits carbon pricing in U.S. cement: extending to all 20 regional markets keeps policy rankings but raises estimated surplus losses by about half. [arXiv econ.GN, submitted 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Dynamic oligopoly models are hard to solve with many firms. This paper uses deep learning to fix that. Based on the abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Neural networks learn equilibrium value and policy functions across industry states, keeping the original strategic environment."
+      },
+      {
+       "speaker": "A",
+       "text": "In the canonical quality ladder model, the method approximates equilibria with hundreds of firms in minutes."
+      },
+      {
+       "speaker": "B",
+       "text": "First application: how much do firms need to know about competitors? Detailed information about the distribution of competitors still matters even with 200 firms."
+      },
+      {
+       "speaker": "A",
+       "text": "Second: carbon pricing in U.S. cement. Extending earlier work to all 20 regional markets preserves the ranking of policies but raises estimated aggregate surplus loss by about half."
+      },
+      {
+       "speaker": "B",
+       "text": "Why does this matter? Solving equilibrium with many heterogeneous firms has limited how often these models get used in empirical work."
+      },
+      {
+       "speaker": "A",
+       "text": "Being able to do it in minutes means researchers can test how competition and government policy shape market structure in realistic industries."
+      },
+      {
+       "speaker": "B",
+       "text": "The abstract describes the cement exercise as extending an earlier analysis, and it preserves that analysis' ranking of carbon policies."
+      },
+      {
+       "speaker": "A",
+       "text": "The caveat is that we only have the abstract, so details on accuracy and the method's limits are not covered here."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: deep learning makes realistic industry models tractable for policy analysis."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+     "url": "https://arxiv.org/abs/2612.50030",
+     "fulltext": "https://arxiv.org/pdf/2612.50030",
+     "date": "2026-12-31",
+     "desc": "Proposes a control architecture for commerce initiated by AI agents: separate identity from authority, bound delegation by purpose, counterparty, value and period, and allow payment only via short-lived single-use execution credentials, with human approval for out-of-limit proposals. [arXiv cs.CR (also q-fin.GN), submitted 2026-12-31]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper tackles a practical question: how do you let AI agents buy things while proving they acted within their authority? Abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "A valid signature or API request doesn't show an agent stayed within what a verified person or company allowed."
+      },
+      {
+       "speaker": "A",
+       "text": "The design separates what an agent is from what it may do, and permission to propose from authority to execute."
+      },
+      {
+       "speaker": "B",
+       "text": "Delegations are bounded by purpose, counterparties, transaction class, value and period."
+      },
+      {
+       "speaker": "A",
+       "text": "Only a short-lived, single-use credential, issued after a final allow and a reservation against shared limits, lets one exact transaction go through."
+      },
+      {
+       "speaker": "B",
+       "text": "Proposals beyond limits go to independent human approvers, and uncertain submissions are reconciled before any retry."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper extends these controls from payment to the wider commercial relationship, and lifecycle records are appended, never rewritten."
+      },
+      {
+       "speaker": "B",
+       "text": "Records are sealed at a defined terminal state, which gives merchants and auditors a trail to examine later."
+      },
+      {
+       "speaker": "A",
+       "text": "Why care? As agents start comparing terms and initiating payments, a business needs to know who authorized what, within which limits."
+      },
+      {
+       "speaker": "B",
+       "text": "This is a design proposal, and the abstract doesn't report empirical results, so treat it as an architecture rather than a tested finding."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: agentic commerce needs auditable authority, not just authentication."
+      }
+     ]
+    },
+    {
+     "title": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
+     "url": "https://arxiv.org/abs/2612.49434",
+     "fulltext": "https://arxiv.org/pdf/2612.49434",
+     "date": "2026-12-30",
+     "desc": "Uses a frozen tabular foundation model (Kumo Small) in a functional-ANOVA regression whose curves give exact Shapley values; allowing interactions improved California house value predictions, while unrestricted Kumo had lower test loss in both applications. [arXiv stat.ME (also q-fin.CP), submitted 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This paper builds an interpretable regression on top of a frozen tabular foundation model. Abstract only."
+      },
+      {
+       "speaker": "B",
+       "text": "Each call to the model uses one or two predictors, and functional ANOVA separates main effects from pairwise interactions."
+      },
+      {
+       "speaker": "A",
+       "text": "The fitted curves give each predictor's contribution, exact Shapley values, and variance shares."
+      },
+      {
+       "speaker": "B",
+       "text": "In simulations with correlated predictors, errors in individual curves often offset each other, so prediction error barely changed even when importance was misallocated."
+      },
+      {
+       "speaker": "A",
+       "text": "Allowing interactions improved California house value predictions, and made little difference on breast cancer data."
+      },
+      {
+       "speaker": "B",
+       "text": "But the unrestricted model had lower test loss in both applications."
+      },
+      {
+       "speaker": "A",
+       "text": "The idea is that a big pretrained model is used only as a building block, with each call looking at just one or two predictors."
+      },
+      {
+       "speaker": "B",
+       "text": "That keeps the final model readable as curves and surfaces rather than a black box, with exact Shapley values for individual scores."
+      },
+      {
+       "speaker": "A",
+       "text": "The comparison of joint estimation against successive fitting of residuals is another design choice the authors test."
+      },
+      {
+       "speaker": "B",
+       "text": "The limit is that the tests are simulations plus two datasets, house values and breast cancer, so broader finance use is not shown."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: interpretability here comes at a modest accuracy cost."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": []
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+     "url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+     "fulltext": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+     "date": "2027-01-01",
+     "desc": "Autonomous excavators are pitched as a fix for construction's static productivity, aging workforce and record-sized projects. [WSJ, published 2027-01-01]"
+    },
+    {
+     "title": "2026 was the year America’s biggest public companies were job destroyers",
+     "url": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6",
+     "fulltext": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6",
+     "date": "2027-01-01",
+     "desc": "Even without a much-feared wave of AI-driven layoffs, 2026 brought major upheaval for office workers at America's biggest public companies. [WSJ, published 2027-01-01]"
+    },
+    {
+     "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
+     "fulltext": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
+     "date": "2027-01-01",
+     "desc": "Adani plans to offer AI models and computing power as services, moving beyond data centers, as one of five 'generational bets'. [Bloomberg, published 2027-01-01]"
+    },
+    {
+     "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+     "fulltext": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+     "date": "2027-01-01",
+     "desc": "Bloomberg lays out the scenarios missing from Wall Street's 2027 forecasts, ranging from AI chaos to a debt crisis. [Bloomberg, published 2027-01-01]"
+    },
+    {
+     "title": "South Korea Exports Rise for 19th Month as Chip Boom Endures",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+     "fulltext": "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+     "date": "2027-01-01",
+     "desc": "South Korea's December exports rose for a 19th straight month, driven by chip demand as the AI investment boom showed no sign of fading. [Bloomberg, published 2027-01-01]"
+    },
+    {
+     "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+     "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13",
+     "fulltext": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13",
+     "date": "2027-01-01",
+     "desc": "An FT poll finds economists expect big economies to withstand AI job disruption in 2027, with younger workers vulnerable and a pullback in AI investment a risk to growth. [Financial Times, published 2027-01-01]"
+    },
+    {
+     "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+     "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41",
+     "fulltext": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41",
+     "date": "2027-01-01",
+     "desc": "Swiss banking unemployment hit a record high as the Credit Suisse collapse and AI adoption reshape the jobs market. [Financial Times, published 2027-01-01]"
+    },
+    {
+     "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+     "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+     "fulltext": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+     "date": "2026-12-31",
+     "desc": "The S&P 500 ended 2026 up 6.1 percent after nearly finishing in the red two weeks earlier as doubts about the A.I. trade intensified. [NYT, published 2026-12-31]"
+    },
+    {
+     "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+     "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+     "fulltext": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+     "date": "2026-12-31",
+     "desc": "The FAA agreement lets the U.S. government own up to 10% of Air Space Intelligence, provider of an AI air-traffic management tool. [WSJ, published 2026-12-31]"
+    },
+    {
+     "title": "The U.S. economy grew briskly in 2026, despite obstacles such as halted labor-force growth and increased interest rates, and is heading into the new year looking resilient, writes @greg.ip",
+     "url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+     "fulltext": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+     "date": "2026-12-31",
+     "desc": "The U.S. economy grew briskly in 2026 despite halted labor-force growth and higher rates, before AI's greatest benefits kicked in, which bodes well for the new year. [WSJ, published 2026-12-31]"
+    },
+    {
+     "title": "Xcel Strikes 20-Year Deal to Power Data Center for Hyperscaler",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
+     "date": "2026-12-31",
+     "desc": "Xcel Energy signed a 20-year deal to power a hyperscaler's data center, with about $8 billion of capital investment. [Bloomberg, published 2026-12-31]"
+    },
+    {
+     "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+     "fulltext": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+     "date": "2026-12-31",
+     "desc": "The FCC gave a second approval for an orbital data center network, letting Nvidia-backed Starcloud operate as many as 88,000 satellites. [Bloomberg, published 2026-12-31]"
+    },
+    {
+     "title": "Data centre developers pay up to win support from locals",
+     "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
+     "fulltext": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
+     "date": "2026-12-31",
+     "desc": "Data center developers are offering households cheques or local jobs to win community support. [Financial Times, published 2026-12-31]"
+    },
+    {
+     "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+     "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+     "fulltext": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+     "date": "2026-12-31",
+     "desc": "Groq seeks to dismiss a lawsuit over its $20bn Nvidia licensing deal, arguing the 'acqui-hire' was a windfall to which traditional M&A law does not apply. [Financial Times, published 2026-12-31]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Hello, this is the Daily AI Research Digest for January first, twenty twenty-seven. I'm Alex."
+  },
+  {
+   "speaker": "B",
+   "text": "And I'm Sam. Today we have new papers on AI and research competition, algorithmic pricing, and agentic commerce, plus year-end news on markets and data centers."
+  },
+  {
+   "speaker": "A",
+   "text": "Let's start with a new arXiv economics paper modeling research competition. AI makes executing research cheaper, but does less for generating ideas."
+  },
+  {
+   "speaker": "B",
+   "text": "The result is fiercer competition. AI may first stimulate innovative research but eventually tends to discourage it."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, a paper on algorithmic pricing when customers face switching costs. The authors say standard collusion tests fail."
+  },
+  {
+   "speaker": "B",
+   "text": "In U.S. retail deposits the static margin is about six times the corrected one, and Q-learning pricers overcharge when they learn together."
+  },
+  {
+   "speaker": "A",
+   "text": "Then there's a study of 187,098 interviews an AI interviewer held with Claude users across 81 countries about dealing with government."
+  },
+  {
+   "speaker": "B",
+   "text": "Wishes for less red tape and less corruption rarely coincide."
+  },
+  {
+   "speaker": "A",
+   "text": "Another paper uses deep learning to solve industry dynamics with hundreds of firms in minutes, and revisits carbon pricing in cement."
+  },
+  {
+   "speaker": "B",
+   "text": "In finance-adjacent work, a paper proposes controls so AI agents can make purchases only within verified authority, using single-use execution credentials."
+  },
+  {
+   "speaker": "A",
+   "text": "Turning to the news, the New York Times reports the S and P 500 ended 2026 up 6.1 percent after nearly finishing in the red amid doubts about the A.I. trade."
+  },
+  {
+   "speaker": "B",
+   "text": "Bloomberg says South Korea's exports rose for a nineteenth month on the chip boom."
+  },
+  {
+   "speaker": "A",
+   "text": "And Xcel Energy signed a twenty-year deal to power a hyperscaler data center, about eight billion dollars of capital investment."
+  },
+  {
+   "speaker": "B",
+   "text": "The Financial Times ran a poll where economists expect big economies to withstand AI job disruption in 2027, with a pullback in AI investment as a risk."
+  },
+  {
+   "speaker": "A",
+   "text": "The Wall Street Journal notes the U.S. economy grew briskly in 2026 before AI's greatest benefits kicked in."
+  },
+  {
+   "speaker": "B",
+   "text": "Also from the Financial Times, Swiss banking unemployment hit a record as AI adoption and the Credit Suisse collapse reshape jobs."
+  },
+  {
+   "speaker": "A",
+   "text": "That's all for today. Find the full list and archive on the web site. Happy New Year."
+  },
+  {
+   "speaker": "B",
+   "text": "Happy New Year, everyone."
+  }
+ ],
+ "footnote": "Window: 2026-12-31 (last run) → 2027-01-01. NBER and The Economist returned no items. No newsletters in the inbox. News summaries are based on feed teasers; podcast scripts for papers are based on abstracts. No SSRN or Washington Post searches were run this time."
+}
