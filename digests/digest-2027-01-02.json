@@ -1,0 +1,450 @@
+{
+ "date": "2027-01-02",
+ "sections": [
+  {
+   "name": "📊 Economics (NBER / SSRN / arXiv)",
+   "items": [
+    {
+     "title": "Capping Untrusted Evidence: Optimal Scoring When Some Agents Manipulate Freely",
+     "url": "https://arxiv.org/abs/2612.49302",
+     "fulltext": "https://arxiv.org/pdf/2612.49302",
+     "date": "2026-12-30",
+     "desc": "A theory paper on scoring when generative AI makes self-produced evidence (take-home work, stated income) cheap to inflate; the Bayes-optimal rule caps the efficient estimate at the trusted signal's estimate plus a calibrated allowance, cutting mean squared error 16–29% versus the best linear rule in a calibrated example. [arXiv cs.GT, submitted 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Welcome back. Today's paper asks a question every hiring manager and loan officer now faces. What do you do when generative AI makes it cheap to polish the evidence people hand you?"
+      },
+      {
+       "speaker": "B",
+       "text": "Right. Think of a take-home work sample, or income stated on a loan application. Those used to be informative because they took effort. Now an AI tool can inflate them at almost no cost."
+      },
+      {
+       "speaker": "A",
+       "text": "The paper is a theory study by Wai-Lun Lam. It imagines a principal who combines a trusted signal, like an on-site interview or audited income, with a manipulable one, like the take-home sample or stated income."
+      },
+      {
+       "speaker": "B",
+       "text": "And some share of agents can inflate the manipulable signal for free. The usual response is to reweight, counting the trusted evidence more. The author argues that's the wrong tool if you want a guarantee."
+      },
+      {
+       "speaker": "A",
+       "text": "Why? Because any rule that is linear in the untrusted signal rewards inflation at a constant rate. So the total gain from cheating has no natural limit."
+      },
+      {
+       "speaker": "B",
+       "text": "The main result is that the best rule is a cap. You use the efficient estimate that blends both signals, but you never let it exceed what the trusted signal alone implies by more than a set allowance."
+      },
+      {
+       "speaker": "A",
+       "text": "And that allowance has sensible behavior. It shrinks as manipulation spreads, and it grows when the untrusted evidence is more informative. The author says it can be calibrated from data."
+      },
+      {
+       "speaker": "B",
+       "text": "There's a second result about worst-case guarantees. If you bound every agent's possible gain from manipulating, you get a band rule, which clips the estimate to a window around the trusted signal. It works like a Huber-type robust estimator."
+      },
+      {
+       "speaker": "A",
+       "text": "In a calibrated example on a bounded scale, the cap lowers mean squared error by sixteen to twenty-nine percent compared with the best linear reweighting rule."
+      },
+      {
+       "speaker": "B",
+       "text": "Caveats: this is a stylized model, and the numbers come from a calibrated example, not from real hiring or lending data."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: when AI makes some evidence cheap to fake, a nonlinear cap on how far it can lift a score beats simply trusting it less."
+      }
+     ]
+    },
+    {
+     "title": "Minimax-Optimal Estimation and Debiased Inference for Sparse Neural Network Regression",
+     "url": "https://arxiv.org/abs/2612.45246",
+     "fulltext": "https://arxiv.org/pdf/2612.45246",
+     "date": "2026-12-28",
+     "desc": "Shows that L1-penalized sparse neural networks attain the minimax rate for nonparametric regression and uses the debiased Lasso to derive asymptotic normality, pointwise intervals and uniform confidence bands for the fitted function. [arXiv stat.ML, submitted 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Today's paper is from econometrics and machine learning. Can we put honest confidence bands around a neural network's fitted function?"
+      },
+      {
+       "speaker": "B",
+       "text": "That matters for economists, because they want to know how certain an estimate is, not just the prediction."
+      },
+      {
+       "speaker": "A",
+       "text": "The author, Masahiro Kato, studies nonparametric regression with sparse neural networks. Only a few weights and biases are nonzero, while the total parameter count may exceed the sample size."
+      },
+      {
+       "speaker": "B",
+       "text": "The networks are trained with an L1 penalty, the same idea as the Lasso."
+      },
+      {
+       "speaker": "A",
+       "text": "First result: when the true function is a composition of smooth functions, the trained network reaches the minimax rate for squared error, up to logarithmic factors. That is the best rate anyone could hope for in that class."
+      },
+      {
+       "speaker": "B",
+       "text": "Then comes the inference part. The paper applies the debiased Lasso, treating the derivatives of the network with respect to its parameters like the basis functions in series regression."
+      },
+      {
+       "speaker": "A",
+       "text": "From that it derives pointwise and uniform convergence rates, shows the debiased estimator is asymptotically normal at each point, and approximates its error by a Gaussian process over a compact set of covariate values."
+      },
+      {
+       "speaker": "B",
+       "text": "In practice that yields pointwise confidence intervals and uniform confidence bands, computed with a multiplier bootstrap. It also covers linear functionals such as partial derivatives and weighted average derivatives."
+      },
+      {
+       "speaker": "A",
+       "text": "Limits: it is a theory paper, and the minimax result is stated for a global minimizer, which real training may not find."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: it gives a path to rigorous uncertainty statements for neural network regression, which is what empirical economists need."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "💵 Finance (SSRN / NBER / arXiv q-fin)",
+   "items": [
+    {
+     "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
+     "url": "https://arxiv.org/abs/2612.45670",
+     "fulltext": "https://arxiv.org/pdf/2612.45670",
+     "date": "2026-12-28",
+     "desc": "A vendor white paper proposing a sealed evidence record linking a verified principal, delegated authority and the executed instruction to resolve card chargebacks, with emphasis on agent-initiated purchases; no results yet, a pilot is outlined. [arXiv cs.CR, submitted 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "Here's a paper about what happens when an AI agent buys something for you, and the purchase is later disputed."
+      },
+      {
+       "speaker": "B",
+       "text": "It's a white paper from ChainIT Pay, and the authors are the company's executives, so it's a proposal from a vendor, not independent research."
+      },
+      {
+       "speaker": "A",
+       "text": "The problem is chargebacks. By the time one reaches the merchant's bank, the purchase may be weeks old, and the records sit in checkout, payment, fulfillment and customer service systems."
+      },
+      {
+       "speaker": "B",
+       "text": "They cite Mastercard research forecasting three hundred fifty-nine million chargebacks a year worldwide by 2029. When responding costs more than the sale, contesting becomes an economic decision."
+      },
+      {
+       "speaker": "A",
+       "text": "Their proposal, called Provable Purchase, links a verified person or company, the right to use the account, current authority, the approved purchase, the executed instruction and the recorded outcome."
+      },
+      {
+       "speaker": "B",
+       "text": "The purchase becomes a canonical transaction object with a digest, and the lifecycle records get sealed at a terminal state. A proposed Dispute Evidence Package would share them through participating acquirers."
+      },
+      {
+       "speaker": "A",
+       "text": "Agents make this more pressing. Someone must show the source and limits of a delegation, and whether it covered the actual purchase."
+      },
+      {
+       "speaker": "B",
+       "text": "They say the record is neutral. It can help a merchant who did the job, or show a transaction exceeded its authority."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveats: the package isn't generally available or network-approved, and there are no results yet. They describe a pilot that would measure evidence completeness, response time and dispute economics."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: as agents start buying things, disputes will need verifiable proof of delegated authority."
+      }
+     ]
+    },
+    {
+     "title": "Émery generative adversarial networks",
+     "url": "https://arxiv.org/abs/2612.44938",
+     "fulltext": "https://arxiv.org/pdf/2612.44938",
+     "date": "2026-12-28",
+     "desc": "Develops a GAN framework with neural-network generators and discriminators for approximating semimartingales (asset-price-type processes) in the Émery topology, with optimal-projection results and a stochastic volatility illustration. [arXiv math.PR, submitted 2026-12-28]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is pure mathematical finance. Can neural networks generate price-like random processes that preserve how information flows over time?"
+      },
+      {
+       "speaker": "B",
+       "text": "The paper is by Aleksandar Arandjelovic, and it builds a generative adversarial network framework for semimartingales, the standard mathematical model for asset prices."
+      },
+      {
+       "speaker": "A",
+       "text": "A GAN has a generator that makes synthetic paths and a discriminator that tries to tell them from the target. The hard part is choosing the distance between them."
+      },
+      {
+       "speaker": "B",
+       "text": "The author uses the Emery topology, which is tied to stochastic integration, so it respects trading strategies. He builds two families of metrics inducing it, one based only on terminal values of stochastic integrals."
+      },
+      {
+       "speaker": "A",
+       "text": "The supremum defining each metric can be taken over one countable family of simple discriminators whose coefficients are feedforward neural networks. Such networks can also build a dense sequence of generators."
+      },
+      {
+       "speaker": "B",
+       "text": "Under extra assumptions, there is a linear projection that is optimal for all these metrics at once, and the irreducible approximation error is characterized by total variation."
+      },
+      {
+       "speaker": "A",
+       "text": "There are also formulas for what happens when the information available to the generator is enlarged, expressing the distances as averages of conditional ones."
+      },
+      {
+       "speaker": "B",
+       "text": "For evidence, the paper runs numerical experiments with a stochastic volatility model, showing how approximation error depends on the information available and the filtration."
+      },
+      {
+       "speaker": "A",
+       "text": "Caveat: it's largely theoretical, with a numerical illustration rather than a real market application."
+      },
+      {
+       "speaker": "B",
+       "text": "Takeaway: it puts GAN training for financial processes on firmer mathematical ground."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📦 Operations & Supply Chain (INFORMS: Management Science, M&SOM, Operations Research)",
+   "items": [
+    {
+     "title": "A Computational Method for Solving the Stochastic Joint Replenishment Problem in High Dimensions",
+     "url": "https://doi.org/10.1287/mnsc.2025.05068",
+     "fulltext": "https://doi.org/10.1287/mnsc.2025.05068",
+     "date": "2026-12-30",
+     "desc": "Uses simulation-based deep neural networks to solve a high-dimensional impulse-control approximation of stochastic joint replenishment, yielding an ordering policy that matches or beats the best benchmarks and is feasible up to at least 50 SKUs. [Management Science, published online 2026-12-30]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is based on the abstract only. A Management Science paper on inventory control with many products."
+      },
+      {
+       "speaker": "B",
+       "text": "The stochastic joint replenishment problem is hard in high dimensions, because ordering many items together shares fixed costs but explodes the state space."
+      },
+      {
+       "speaker": "A",
+       "text": "The authors approximate it with a continuous-time impulse control problem, use connections to backward stochastic differential equations with jumps, and solve it with simulation-based deep neural networks."
+      },
+      {
+       "speaker": "B",
+       "text": "From that solution they derive an implementable ordering policy for the original discrete-time problem."
+      },
+      {
+       "speaker": "A",
+       "text": "Against the best benchmarks they found, it matches or beats them, and in high-dimensional cases it does significantly better, especially with moderate to large penalties or demand variability. It is computationally feasible up to at least fifty product dimensions."
+      },
+      {
+       "speaker": "A",
+       "text": "Why does this matter? Retailers and manufacturers order hundreds of products from shared suppliers, and coordinating those orders can save on fixed costs like shipping."
+      },
+      {
+       "speaker": "B",
+       "text": "But the number of possible inventory states grows explosively with each product, which is why earlier methods struggled beyond small problems."
+      },
+      {
+       "speaker": "A",
+       "text": "Using neural networks to solve the continuous-time approximation sidesteps that, and the authors then convert the result back into a policy a planner could actually implement."
+      },
+      {
+       "speaker": "B",
+       "text": "Because this is based on the abstract, we don't have the test-problem details or the exact benchmark names. Readers should check the paper."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: deep learning can make joint inventory policies practical at a scale where classical methods struggle."
+      }
+     ]
+    },
+    {
+     "title": "Learning Optimal Classification Trees Robust to Distribution Shifts",
+     "url": "https://doi.org/10.1287/opre.2024.0711",
+     "fulltext": "https://doi.org/10.1287/opre.2024.0711",
+     "date": "2026-12-29",
+     "desc": "Combines mixed-integer and robust optimization to build interpretable classification trees that hold up under distribution shift, improving worst-case accuracy by up to 12.48 percentage points across data sets. [Operations Research, published online 2026-12-29]",
+     "podcast": [
+      {
+       "speaker": "A",
+       "text": "This one is based on the abstract only. It's an Operations Research paper on making classification trees robust when data shifts."
+      },
+      {
+       "speaker": "B",
+       "text": "Classification trees are popular in public health and social services because they're interpretable. But a model trained on survey data can lose reliability when data collection changes."
+      },
+      {
+       "speaker": "A",
+       "text": "Framing, timing and respondent comfort can all shift the distribution. The authors combine mixed-integer optimization with robust optimization to build trees that guard against such shifts."
+      },
+      {
+       "speaker": "B",
+       "text": "Across multiple data sets and shift types, the robust trees improved worst-case accuracy by up to twelve point four eight percentage points, and average accuracy by up to four point eight five points."
+      },
+      {
+       "speaker": "B",
+       "text": "It matters because these trees often sit behind decisions about who gets services, so a model that quietly degrades when a survey changes could misallocate resources."
+      },
+      {
+       "speaker": "A",
+       "text": "The approach is to make the tree itself account for plausible shifts when it's being built, rather than patching it afterward. That is what the mixed-integer formulation allows."
+      },
+      {
+       "speaker": "B",
+       "text": "Since this is from the abstract, we can't say how large the shifts tested were or how the method scales to big data sets. Those would be worth checking in the full paper."
+      },
+      {
+       "speaker": "A",
+       "text": "Takeaway: you can keep the interpretability of a tree and still get resilience, by optimizing for the shift."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "📰 News (NYT / WSJ / Bloomberg / FT / Washington Post / Economist)",
+   "items": [
+    {
+     "title": "Brands and political groups turn to AI to predict consumer sentiment",
+     "url": "https://www.ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d",
+     "fulltext": "https://www.ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d",
+     "date": "2027-01-02",
+     "desc": "Start-ups such as Aaru and Electric Twin say AI-simulated polling groups are faster and more accurate than traditional surveys, per the FT's teaser. [Financial Times, published 2027-01-02]"
+    },
+    {
+     "title": "Penguin Random House owner targets AI earnings boost",
+     "url": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f",
+     "fulltext": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f",
+     "date": "2027-01-02",
+     "desc": "Bertelsmann's outgoing CEO Thomas Rabe expects AI to deliver large cost savings at the publishing and media group. [Financial Times, published 2027-01-02]"
+    },
+    {
+     "title": "Peter Hargreaves' Blue Whale fund to reduce Nvidia holding",
+     "url": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7",
+     "fulltext": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7",
+     "date": "2027-01-02",
+     "desc": "Uncertainty over the chipmaker's future performance has prompted the UK fund to reassess its Nvidia position. [Financial Times, published 2027-01-02]"
+    },
+    {
+     "title": "The wall of worries ahead for markets in 2027",
+     "url": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf",
+     "fulltext": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf",
+     "date": "2027-01-02",
+     "desc": "The FT lists potential causes of another drab or disastrous market year, including inflation, robots and debt. [Financial Times, published 2027-01-02]"
+    },
+    {
+     "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+     "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+     "fulltext": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+     "date": "2027-01-02",
+     "desc": "The Times reports on cash regaining appeal in Canada as AI-assisted hacking attacks multiply. [NYT, published 2027-01-02]"
+    },
+    {
+     "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+     "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+     "fulltext": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+     "date": "2027-01-01",
+     "desc": "The WSJ says AI work, from copyright disputes to data-center deals, is boosting law firms, with one lawyer calling it an all-you-can-eat buffet, though some warning signs remain. [WSJ, published 2027-01-01]"
+    },
+    {
+     "title": "Venture Capitalists' Road Ahead: Consolidation, Consumer AI and a Robotics Boom",
+     "url": "https://www.wsj.com/pro/venture-capital/venture-capitalists-road-ahead-consolidation-consumer-ai-and-a-robotics-boom-24b0526c",
+     "fulltext": "https://www.wsj.com/pro/venture-capital/venture-capitalists-road-ahead-consolidation-consumer-ai-and-a-robotics-boom-24b0526c",
+     "date": "2027-01-01",
+     "desc": "WSJ Pro outlines venture capital's expected 2027 themes: consolidation, consumer AI and robotics. [WSJ, published 2027-01-01]"
+    },
+    {
+     "title": "UN tax chief pushes for global deal on digital services",
+     "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410",
+     "fulltext": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410",
+     "date": "2027-01-01",
+     "desc": "UN tax official Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies, and presses for a global digital services tax deal. [Financial Times, published 2027-01-01]"
+    }
+   ]
+  }
+ ],
+ "briefing": [
+  {
+   "speaker": "A",
+   "text": "Good morning, this is the Daily AI Research Digest for January second, twenty twenty-seven. Today we have new papers on AI and evidence manipulation, neural network inference, and inventory control, plus some New Year news on AI and the economy."
+  },
+  {
+   "speaker": "B",
+   "text": "Let's start with a theory paper on scoring. Generative AI has made self-produced evidence, like take-home work samples or stated income on a loan application, cheap to inflate."
+  },
+  {
+   "speaker": "A",
+   "text": "The author shows the best rule is a cap. You use the efficient estimate, but never let it exceed what the trusted signal implies by more than a calibrated allowance."
+  },
+  {
+   "speaker": "B",
+   "text": "In a calibrated example, that cuts mean squared error by sixteen to twenty-nine percent compared with the best linear reweighting rule."
+  },
+  {
+   "speaker": "A",
+   "text": "Next, an econometrics paper on neural networks. It shows sparse networks trained with an L1 penalty reach the best possible convergence rate, and it derives confidence bands for the fitted function."
+  },
+  {
+   "speaker": "B",
+   "text": "That's useful because economists want uncertainty, not just predictions."
+  },
+  {
+   "speaker": "A",
+   "text": "Then there's a white paper from a payments company about agent-initiated purchases. It proposes a sealed evidence record linking a verified principal, delegated authority and the executed instruction, so card disputes can be resolved faster."
+  },
+  {
+   "speaker": "B",
+   "text": "It's a vendor proposal, with a pilot outlined but no results yet."
+  },
+  {
+   "speaker": "A",
+   "text": "In operations, a Management Science paper uses deep neural networks to solve joint inventory replenishment with many products. It matches or beats the best benchmarks, and does much better in high dimensions, up to at least fifty products."
+  },
+  {
+   "speaker": "B",
+   "text": "And an Operations Research paper builds classification trees that stay reliable when data shifts, improving worst-case accuracy by up to twelve point four eight percentage points."
+  },
+  {
+   "speaker": "A",
+   "text": "Now the news. The Financial Times reports that start-ups like Aaru and Electric Twin say AI-simulated polling groups are faster and more accurate than traditional surveys."
+  },
+  {
+   "speaker": "B",
+   "text": "The Wall Street Journal says law firms, which feared an AI bust, are getting a boom instead, from copyright disputes to data-center work, though some warning signs remain."
+  },
+  {
+   "speaker": "A",
+   "text": "The FT also reports that Bertelsmann's outgoing chief executive expects big AI-driven cost savings, and that a UK fund is reducing its Nvidia holding amid uncertainty about the chipmaker's future."
+  },
+  {
+   "speaker": "B",
+   "text": "And a UN tax official warns most countries risk becoming export markets for American and Chinese AI companies, pushing for a global deal on digital services."
+  },
+  {
+   "speaker": "A",
+   "text": "A note on coverage: the window was short, and several items are teasers only, so we kept details to what the outlets published."
+  },
+  {
+   "speaker": "A",
+   "text": "One more thought on the papers. Three of today's four arXiv items are about machine learning as a method, and one is about how AI changes the incentives around evidence."
+  },
+  {
+   "speaker": "B",
+   "text": "That second theme, AI making some information cheap to fake, shows up in both the scoring paper and the agent purchase dispute proposal."
+  },
+  {
+   "speaker": "A",
+   "text": "And for operations, both INFORMS papers show learning methods being tuned for robustness and scale, not just accuracy."
+  },
+  {
+   "speaker": "B",
+   "text": "That's the digest. Full summaries and audio explainers are in the web archive. Until tomorrow."
+  }
+ ],
+ "footnote": "Window: 2027-01-01 (last run) → 2027-01-02. SSRN searches returned no papers with a verifiable in-window posting date, so none are included. News summaries are based on feed teasers."
+}
